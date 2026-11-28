@@ -9,7 +9,7 @@ app_icon: /assets/home/showcaseme.webp
 
 # Conditions d'utilisation
 
-**Dernière mise à jour :** 25 octobre 2026 · [English version](/showcaseme/terms.html)
+**Dernière mise à jour :** 28 novembre 2026 · [English version](/showcaseme/terms.html)
 
 Ces conditions encadrent l'utilisation de Showcase.me, l'app pour iPhone et iPad et les pages web qui affichent les portfolios partagés (ensemble, le « service »), édité par Charles-Adrien Fournier, développeur indépendant (« nous »). En créant un compte ou en utilisant le service, vous acceptez ces conditions. Le [contrat de licence utilisateur final d'Apple](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) s'applique également à l'app.
 
@@ -26,6 +26,10 @@ L'app nécessite un compte (e-mail et mot de passe, ou Se connecter avec Apple).
 Vous conservez tous vos droits sur les photos et textes que vous ajoutez. Pour faire fonctionner le service, vous nous accordez une licence non exclusive, mondiale et gratuite pour stocker, copier, redimensionner (par exemple les miniatures et les copies avec filigrane) et afficher votre contenu, à vous et aux personnes avec qui vous le partagez, tant qu'il est dans le service.
 
 Vous devez détenir les droits sur tout ce que vous publiez, et ne pas utiliser le service pour un contenu illégal, portant atteinte aux droits d'autrui, haineux, violent, pédopornographique ou destiné à harceler. Nous pouvons supprimer un tel contenu, désactiver des liens et suspendre les comptes qui enfreignent ces règles.
+
+## Tolérance zéro pour les contenus inappropriés et les utilisateurs abusifs
+
+Aucun contenu inapproprié ni comportement abusif n'est toléré sur Showcase.me. Toute personne qui consulte un projet partagé, dans l'app ou dans un navigateur, peut le signaler ; dans l'app, vous pouvez aussi bloquer son propriétaire pour que ses liens ne s'ouvrent plus sur votre appareil. Nous examinons chaque signalement sous 24 heures. Quand un contenu enfreint ces conditions, nous le supprimons ou désactivons son lien, et nous pouvons fermer le compte qui l'a publié, sans préavis. Vous pouvez aussi signaler un contenu en écrivant à [feedback@cafournier.com](mailto:feedback@cafournier.com).
 
 ## Liens de partage
 
