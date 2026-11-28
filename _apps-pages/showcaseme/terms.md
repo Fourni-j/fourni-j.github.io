@@ -9,7 +9,7 @@ app_icon: /assets/home/showcaseme.webp
 
 # Terms of Use
 
-**Last updated:** October 25, 2026 · [Version française](/showcaseme/conditions.html)
+**Last updated:** November 28, 2026 · [Version française](/showcaseme/conditions.html)
 
 These terms govern your use of Showcase.me, the iPhone and iPad app and the web pages that display shared portfolios (together, the "service"), published by Charles-Adrien Fournier, an independent developer ("we", "us"). By creating an account or using the service, you accept these terms. Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies to the app.
 
@@ -26,6 +26,10 @@ You need an account (email and password, or Sign in with Apple) to use the app. 
 You keep all rights to the photos and text you add. To run the service, you grant us a non-exclusive, worldwide, royalty-free license to store, copy, resize (for example thumbnails and watermarked copies) and display your content to you and to the people you share it with, for as long as it is in the service.
 
 You must have the rights to everything you upload, and you must not use the service for content that is illegal, infringes someone else's rights, or is hateful, violent, sexually explicit involving minors, or meant to harass. We may remove such content, disable links and suspend accounts that break these rules.
+
+## Zero tolerance for objectionable content and abusive users
+
+There is no tolerance for objectionable content or abusive users on Showcase.me. Anyone who views a shared project, in the app or in a browser, can report it; in the app, you can also block its owner so that their links no longer open on your device. We review every report within 24 hours. When content breaks these terms, we remove it or disable its link, and we may close the account that published it, without notice. You can also report content by writing to [feedback@cafournier.com](mailto:feedback@cafournier.com).
 
 ## Share links
 
