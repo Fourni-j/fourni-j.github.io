@@ -6,7 +6,7 @@ include_in_header: false
 app_name: LaterMark
 ---
 
-**Last Updated:** 
+**Last Updated:** November 30, 2026
 
 ## Introduction
 
@@ -20,9 +20,13 @@ By using our app, you confirm that you have read, understood, and agreed to be b
 
 This app is designed for personal, non-commercial use. You agree not to misuse the app or use it for any illegal or unauthorized purposes.
 
+## Feature Requests and Comments
+
+LaterMark includes a feature request board, powered by WishKit, where users can post requests, comments and votes that other users can see. There is no tolerance for objectionable content or abusive users on this board. Do not post content that is obscene, hateful, harassing, illegal, infringing or that contains personal information. New requests are reviewed before other users can see them. To report a request or comment, use Contact Us in the app's profile or write to [feedback@cafournier.com](mailto:feedback@cafournier.com). We review every report within 24 hours and remove content that breaks these terms.
+
 ## Subscription & Payments
 
-While the basic version of the app is free, additional features and customization options can be unlocked through a subscription model. All payments, subscriptions, and related transactions are handled by the Apple App Store, not by us. 
+While the basic version of the app is free, additional features and customization options can be unlocked through a subscription model. All payments, subscriptions, and related transactions are handled by the Apple App Store, not by us. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. You can manage or cancel them in your App Store account settings.
 
 ## Termination
 
