@@ -9,7 +9,7 @@ app_icon: /assets/home/showcaseme.webp
 
 # Terms of Use
 
-**Last updated:** November 28, 2026 · [Version française](/showcaseme/conditions.html)
+**Last updated:** December 5, 2026 · [Version française](/showcaseme/conditions.html)
 
 These terms govern your use of Showcase.me, the iPhone and iPad app and the web pages that display shared portfolios (together, the "service"), published by Charles-Adrien Fournier, an independent developer ("we", "us"). By creating an account or using the service, you accept these terms. Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies to the app.
 
@@ -19,7 +19,7 @@ Showcase.me lets you gather your photos into projects, present them as a portfol
 
 ## Your account
 
-You need an account (email and password, or Sign in with Apple) to use the app. Keep your sign-in details secure: you are responsible for what happens under your account. You can delete your account at any time from the app (Account › Delete Account); this permanently deletes your projects, photos, share links and profile.
+You need an account (email and password, or Sign in with Apple) to use the app. Keep your sign-in details secure: you are responsible for what happens under your account. You can delete your account at any time from the app (Account › Delete Account); this permanently deletes your projects, photos, share links and profile. An account that isn't used for 12 months may be deleted, as described in the [Privacy Policy](/showcaseme/privacypolicy.html).
 
 ## Your content
 

@@ -9,7 +9,7 @@ app_icon: /assets/home/showcaseme.webp
 
 # Politique de confidentialité
 
-**Dernière mise à jour :** 25 octobre 2026 · [English version](/showcaseme/privacypolicy.html)
+**Dernière mise à jour :** 5 décembre 2026 · [English version](/showcaseme/privacypolicy.html)
 
 Cette politique explique quelles données Showcase.me (l'app pour iPhone et iPad et les pages web qui affichent les portfolios partagés) traite, pourquoi, et ce que vous pouvez faire. Showcase.me est édité par Charles-Adrien Fournier, développeur indépendant, responsable du traitement. Contact : [feedback@cafournier.com](mailto:feedback@cafournier.com).
 
@@ -55,6 +55,8 @@ Le contenu que vous partagez par un lien est visible par toute personne qui poss
 ## Combien de temps nous les conservons
 
 Nous conservons vos données tant que votre compte existe. Quand vous supprimez votre compte depuis l'app (Compte › Supprimer le compte), vos projets, photos et leurs copies, liens de partage, profil et identifiants de connexion sont supprimés. Les historiques d'achats conservés par Apple et RevenueCat suivent leurs propres durées de conservation, y compris les obligations comptables légales ; vous pouvez nous demander de supprimer votre dossier chez RevenueCat.
+
+Si votre compte n'est pas utilisé pendant 12 mois (l'app n'est pas ouverte avec votre compte et aucun de vos liens de partage n'est consulté), nous le supprimons, avec ses projets, photos, liens de partage et profil. Les comptes qui ont acheté des projets ou Showcase.me Pro ne sont pas concernés. Nous conservons une sauvegarde des comptes supprimés pendant 12 mois, uniquement pour restaurer un compte à la demande de son propriétaire : écrivez à [feedback@cafournier.com](mailto:feedback@cafournier.com). Passé ce délai, la sauvegarde est définitivement effacée.
 
 ## Vos droits
 

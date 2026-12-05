@@ -9,7 +9,7 @@ app_icon: /assets/home/showcaseme.webp
 
 # Conditions d'utilisation
 
-**Dernière mise à jour :** 28 novembre 2026 · [English version](/showcaseme/terms.html)
+**Dernière mise à jour :** 5 décembre 2026 · [English version](/showcaseme/terms.html)
 
 Ces conditions encadrent l'utilisation de Showcase.me, l'app pour iPhone et iPad et les pages web qui affichent les portfolios partagés (ensemble, le « service »), édité par Charles-Adrien Fournier, développeur indépendant (« nous »). En créant un compte ou en utilisant le service, vous acceptez ces conditions. Le [contrat de licence utilisateur final d'Apple](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) s'applique également à l'app.
 
@@ -19,7 +19,7 @@ Showcase.me vous permet de rassembler vos photos en projets, de les présenter s
 
 ## Votre compte
 
-L'app nécessite un compte (e-mail et mot de passe, ou Se connecter avec Apple). Gardez vos identifiants en sécurité : vous êtes responsable de ce qui est fait avec votre compte. Vous pouvez supprimer votre compte à tout moment depuis l'app (Compte › Supprimer le compte) ; vos projets, photos, liens de partage et profil sont alors définitivement supprimés.
+L'app nécessite un compte (e-mail et mot de passe, ou Se connecter avec Apple). Gardez vos identifiants en sécurité : vous êtes responsable de ce qui est fait avec votre compte. Vous pouvez supprimer votre compte à tout moment depuis l'app (Compte › Supprimer le compte) ; vos projets, photos, liens de partage et profil sont alors définitivement supprimés. Un compte inutilisé pendant 12 mois peut être supprimé, comme décrit dans la [politique de confidentialité](/showcaseme/confidentialite.html).
 
 ## Votre contenu
 
