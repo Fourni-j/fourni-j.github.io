@@ -9,7 +9,7 @@ app_icon: /assets/home/showcaseme.webp
 
 # Privacy Policy
 
-**Last updated:** October 25, 2026 · [Version française](/showcaseme/confidentialite.html)
+**Last updated:** December 5, 2026 · [Version française](/showcaseme/confidentialite.html)
 
 This policy explains what data Showcase.me (the iPhone and iPad app and the web pages that display shared portfolios) handles, why, and what you can do about it. Showcase.me is published by Charles-Adrien Fournier, an independent developer, who is the data controller. Contact: [feedback@cafournier.com](mailto:feedback@cafournier.com).
 
@@ -55,6 +55,8 @@ Content you put behind a share link is visible to anyone who has that link, unti
 ## How long we keep it
 
 We keep your data as long as your account exists. When you delete your account from the app (Account › Delete Account), your projects, photos and their copies, share links, profile and sign-in are deleted. Purchase records kept by Apple and RevenueCat follow their own retention, including legal accounting obligations; you can ask us to delete your RevenueCat record.
+
+If your account isn't used for 12 months (the app isn't opened while you're signed in and none of your share links is viewed), we delete it, with its projects, photos, share links and profile. Accounts that bought projects or Showcase.me Pro are not affected. We keep a backup of deleted accounts for 12 months, only to restore an account if its owner asks: write to [feedback@cafournier.com](mailto:feedback@cafournier.com). After that, the backup is deleted for good.
 
 ## Your rights
 
