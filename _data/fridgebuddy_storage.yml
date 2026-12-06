@@ -15,6 +15,10 @@ hubs:
 
 categories: [poultry, meat, deli, seafood, eggs, cooked]
 
+# English guides whose search title and description promise the date checker,
+# to compare their click-through rate with the others (started 2026-12-06).
+snippet_test: [shrimp, cooked-ham, hot-dogs, whole-turkey, pork-chops, crab, ground-beef, soup, deli-meat, quiche]
+
 foods:
   - id: raw-chicken
     category: poultry
@@ -367,6 +371,37 @@ text:
     related_tracker_desc: "Get reminded before food in your kitchen expires."
     related_food_desc: "Fridge and freezer storage times."
     tracker_url: /fridgebuddy/food-expiration-tracker/
+    page_title_checker: "How long %{does} %{name} last? Fridge, freezer and date check"
+    meta_checker: "%{fridge_cap} in the fridge, %{freezer_short} in the freezer (USDA). Enter the day it went in to see your exact date and add a reminder."
+    answer_fridge: Fridge
+    answer_fridge_detail: "40°F (4°C) or below"
+    answer_freezer: Freezer
+    answer_freezer_detail: "Best quality at 0°F (−18°C)"
+    answer_freezer_keyword_detail: "USDA advice"
+    checker_summary: "When does mine expire?"
+    checker_type: "Which one?"
+    checker_when: "When did it go in the fridge?"
+    checker_today: Today
+    checker_yesterday: Yesterday
+    checker_days_ago: "{n} days ago"
+    checker_other: "Other date"
+    checker_eat_by: "Eat it by"
+    checker_left_many: "{n} days left"
+    checker_left_one: "Last day tomorrow"
+    checker_left_zero: "Today is the last day"
+    checker_left_past: "Past the safe window: throw it out"
+    checker_rule: "Counted from the shortest time of the USDA range ({range})."
+    checker_use_by: "If the package shows a use-by date that comes sooner, follow the label."
+    checker_calendar: "Add a reminder for {day}"
+    checker_calendar_today: "Add a reminder to my calendar"
+    checker_calendar_note: "Adds a reminder to your calendar, no app needed."
+    checker_event_title: "Use up the %{name} by {date}"
+    checker_event_note: "From the FridgeBuddy food storage guide."
+    app_subtitle: "Free to download on iPhone and iPad"
+    app_features:
+      - "Scan the barcode and the printed date"
+      - "Get a reminder before food expires"
+      - "See what to use first across fridge, freezer and pantry"
     categories:
       poultry:
         name: Poultry
@@ -473,6 +508,35 @@ text:
     related_tracker_desc: "Soyez prévenu avant que vos aliments n'expirent."
     related_food_desc: "Durées de conservation au frigo et au congélateur."
     tracker_url: /fridgebuddy/fr/suivi-date-peremption/
+    answer_fridge: Réfrigérateur
+    answer_fridge_detail: "À 4\u00a0°C ou moins"
+    answer_freezer: Congélateur
+    answer_freezer_detail: "Meilleure qualité à −18\u00a0°C"
+    answer_freezer_keyword_detail: "Conseil de l'USDA"
+    checker_summary: "Calculer ma date limite"
+    checker_type: "Quel type ?"
+    checker_when: "Date de mise au réfrigérateur"
+    checker_today: "Aujourd'hui"
+    checker_yesterday: Hier
+    checker_days_ago: "Il y a {n} jours"
+    checker_other: "Autre date"
+    checker_eat_by: "À consommer au plus tard le"
+    checker_left_many: "Encore {n} jours"
+    checker_left_one: "Dernier jour demain"
+    checker_left_zero: "Dernier jour aujourd'hui"
+    checker_left_past: "Délai dépassé : à jeter"
+    checker_rule: "Calculé sur la durée la plus courte de la fourchette de l'USDA ({range})."
+    checker_use_by: "Si l'emballage indique une date limite plus proche, suivez l'étiquette."
+    checker_calendar: "Ajouter un rappel pour {day}"
+    checker_calendar_today: "Ajouter un rappel à mon calendrier"
+    checker_calendar_note: "Ajoute un rappel à votre calendrier, sans application."
+    checker_event_title: "Finir %{name} (au plus tard le {date})"
+    checker_event_note: "D'après le guide de conservation FridgeBuddy."
+    app_subtitle: "Téléchargement gratuit sur iPhone et iPad"
+    app_features:
+      - "Scannez le code-barres et la date imprimée"
+      - "Recevez un rappel avant la date"
+      - "Voyez quoi consommer en premier, du frigo aux placards"
     categories:
       poultry:
         name: Volaille
@@ -579,6 +643,35 @@ text:
     related_tracker_desc: "Lassen Sie sich erinnern, bevor Lebensmittel ablaufen."
     related_food_desc: "Lagerzeiten im Kühlschrank und Gefrierschrank."
     tracker_url: /fridgebuddy/de/mhd-tracker/
+    answer_fridge: Kühlschrank
+    answer_fridge_detail: "Bei 4\u00a0°C oder kälter"
+    answer_freezer: Gefrierschrank
+    answer_freezer_detail: "Beste Qualität bei −18\u00a0°C"
+    answer_freezer_keyword_detail: "USDA-Empfehlung"
+    checker_summary: "Bis wann hält es noch?"
+    checker_type: "Welche Art?"
+    checker_when: "Wann kam es in den Kühlschrank?"
+    checker_today: Heute
+    checker_yesterday: Gestern
+    checker_days_ago: "Vor {n} Tagen"
+    checker_other: "Anderes Datum"
+    checker_eat_by: "Aufbrauchen bis"
+    checker_left_many: "Noch {n} Tage"
+    checker_left_one: "Morgen ist der letzte Tag"
+    checker_left_zero: "Heute ist der letzte Tag"
+    checker_left_past: "Zeit überschritten: wegwerfen"
+    checker_rule: "Berechnet mit der kürzesten Zeit der USDA-Spanne ({range})."
+    checker_use_by: "Steht auf der Packung ein früheres Verbrauchsdatum, gilt das Etikett."
+    checker_calendar: "Erinnerung für {day} eintragen"
+    checker_calendar_today: "Erinnerung im Kalender eintragen"
+    checker_calendar_note: "Trägt eine Erinnerung in Ihren Kalender ein, ganz ohne App."
+    checker_event_title: "%{name_cap} aufbrauchen (bis {date})"
+    checker_event_note: "Aus dem FridgeBuddy-Haltbarkeitsratgeber."
+    app_subtitle: "Kostenlos für iPhone und iPad"
+    app_features:
+      - "Barcode und aufgedrucktes Datum scannen"
+      - "Vor Ablauf erinnert werden"
+      - "Sehen, was zuerst weg muss: Kühlschrank, Gefrierschrank, Vorrat"
     categories:
       poultry:
         name: Geflügel

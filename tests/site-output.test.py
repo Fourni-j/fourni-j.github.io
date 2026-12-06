@@ -129,6 +129,21 @@ class SiteOutputTests(unittest.TestCase):
                 self.assertIn(page.canonicals[0], self.locations)
                 self.assertTrue(page.canonicals[0].startswith(ORIGIN + "/"))
 
+    def test_storage_guides_answer_first_and_tag_store_links(self):
+        hubs = [ROOT / "fridgebuddy/food-storage", ROOT / "fridgebuddy/fr/conservation-aliments", ROOT / "fridgebuddy/de/haltbarkeit"]
+        guides = [path for hub in hubs for path in hub.glob("*/index.html")]
+        self.assertEqual(len(guides), 72)
+        for path in guides:
+            with self.subTest(page=path.relative_to(ROOT)):
+                html = path.read_text(encoding="utf-8")
+                self.assertEqual(html.count('class="fb-answer-tile"'), 2)
+                self.assertIn('id="storage-checker"', html)
+                self.assertIn('name="checker-type"', html)
+                self.assertIn("/assets/js/storage-checker.js", html)
+                self.assertNotIn("ct=cafournier", html)
+                for placement in ("guide-banner", "guide-header", "guide-card", "guide-bottom"):
+                    self.assertEqual(html.count(f"ct={placement}"), 1, placement)
+
     def test_fridgebuddy_translations_are_reciprocal(self):
         pages = [page for page in self.pages if page.path.is_relative_to(ROOT / "fridgebuddy")]
         self.assertGreaterEqual(len(pages), 24)
