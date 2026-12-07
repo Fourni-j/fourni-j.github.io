@@ -322,7 +322,6 @@ text:
     hub_page_title: "Food storage chart: fridge and freezer times | FridgeBuddy"
     hub_meta: "How long raw meat, poultry, fish, eggs, deli meat and leftovers keep in the fridge and freezer, based on the USDA cold food storage chart."
     hub_intro: "Fridge and freezer times for the foods people most often forget, taken from the USDA cold food storage chart. Pick a food for storage tips and freezing advice."
-    hub_crumb: Food storage guide
     title: "How long %{does} %{name} last in the fridge and freezer?"
     does: { singular: does, plural: do }
     keeps: { singular: keeps, plural: keep }
@@ -459,7 +458,6 @@ text:
     hub_page_title: "Durées de conservation au frigo et au congélateur | FridgeBuddy"
     hub_meta: "Combien de temps se conservent viande, volaille, poisson, œufs, charcuterie et restes au réfrigérateur et au congélateur, d'après le tableau de l'USDA."
     hub_intro: "Les durées de conservation au réfrigérateur et au congélateur des aliments que l'on oublie le plus souvent, tirées du tableau de conservation au froid de l'USDA. Choisissez un aliment pour ses conseils de stockage et de congélation."
-    hub_crumb: Guide de conservation
     title: "Combien de temps %{does} %{name} au réfrigérateur et au congélateur ?"
     does: { singular: se conserve, plural: se conservent }
     keeps: { singular: se conserve, plural: se conservent }
@@ -594,7 +592,6 @@ text:
     hub_page_title: "Haltbarkeit im Kühlschrank und Gefrierschrank | FridgeBuddy"
     hub_meta: "Wie lange rohes Fleisch, Geflügel, Fisch, Eier, Aufschnitt und Essensreste im Kühlschrank und Gefrierschrank haltbar sind, laut der Lagertabelle des USDA."
     hub_intro: "Lagerzeiten im Kühlschrank und Gefrierschrank für die Lebensmittel, die am häufigsten vergessen werden, aus der Kühllagertabelle des US-Landwirtschaftsministeriums (USDA). Wählen Sie ein Lebensmittel für Tipps zu Lagerung und Einfrieren."
-    hub_crumb: Haltbarkeits-Guide
     title: "Wie lange %{does} %{name} im Kühlschrank und Gefrierschrank haltbar?"
     does: { singular: ist, plural: sind }
     keeps: { singular: ist, plural: sind }

@@ -23,11 +23,6 @@ date_modified_display: "30. August 2026"
 competitor_itemlist: true
 competitor_data: fridgebuddy_competitors_de
 competitor_itemlist_name: "Apps für Vorratsverwaltung und Mindesthaltbarkeit im Vergleich"
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/de/
-  - name: App-Vergleich
-    url: /fridgebuddy/de/vergleich/
 related_links:
   - title: "Guide zur Vorratsverwaltung"
     description: "Ein Bestand, der nach der Einrichtung nützlich bleibt."

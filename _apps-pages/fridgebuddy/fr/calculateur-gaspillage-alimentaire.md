@@ -22,11 +22,6 @@ hide_hero_cta: true
 date_published: 2026-08-30
 date_modified: 2026-08-30
 date_modified_display: "30 août 2026"
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/fr/
-  - name: Calculateur de gaspillage
-    url: /fridgebuddy/fr/calculateur-gaspillage-alimentaire/
 related_links:
   - title: "Suivi des dates de péremption"
     description: "Transformez les dates en rappels pendant qu'il est temps d'agir."

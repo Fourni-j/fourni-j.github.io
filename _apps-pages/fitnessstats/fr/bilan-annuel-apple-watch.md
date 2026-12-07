@@ -17,11 +17,6 @@ social_image: /assets/app-pages/fitnessstats-icon.png
 date_published: 2026-11-06
 date_modified: 2026-11-06
 date_modified_display: "6 novembre 2026"
-breadcrumbs:
-  - name: FitnessStats
-    url: /fitnessstats/
-  - name: Bilan annuel
-    url: /fitnessstats/fr/bilan-annuel-apple-watch/
 related_links:
   - title: "FitnessStats"
     description: "Toutes les statistiques, cartes de tracés et trophées que l'app tire d'Apple Santé (en anglais)."

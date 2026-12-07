@@ -12,11 +12,6 @@ ios_app_id: 1500190823
 app_name: FridgeBuddy
 app_icon: /assets/app-pages/fridgebuddy-icon.png
 social_image: /assets/app-pages/fridgebuddy-icon.png
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/
-  - name: Shared pantry app
-    url: /fridgebuddy/shared-pantry-app/
 related_links:
   - title: "Pantry inventory app"
     description: "Build a reliable inventory across every storage location."

@@ -16,11 +16,6 @@ app_name: FitnessStats
 social_image: /assets/app-pages/fitnessstats-icon.png
 date_published: 2026-11-06
 date_modified: 2026-11-06
-breadcrumbs:
-  - name: FitnessStats
-    url: /fitnessstats/
-  - name: Year in review
-    url: /fitnessstats/apple-watch-year-in-review/
 related_links:
   - title: "FitnessStats"
     description: "Every statistic, route map and trophy the app builds from Apple Health."

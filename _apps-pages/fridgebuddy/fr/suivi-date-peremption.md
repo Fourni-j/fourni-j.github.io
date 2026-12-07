@@ -20,11 +20,6 @@ social_image: /assets/app-pages/fridgebuddy-icon.png
 date_published: 2026-08-30
 date_modified: 2026-08-30
 date_modified_display: "30 août 2026"
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/fr/
-  - name: Suivi des dates de péremption
-    url: /fridgebuddy/fr/suivi-date-peremption/
 related_links:
   - title: "Durées de conservation"
     description: "Combien de temps viande, poisson, œufs et restes se gardent au frigo et au congélateur."

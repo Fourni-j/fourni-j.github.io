@@ -23,11 +23,6 @@ date_modified_display: "30 août 2026"
 competitor_itemlist: true
 competitor_data: fridgebuddy_competitors_fr
 competitor_itemlist_name: "Applications d'inventaire de cuisine et de suivi de péremption comparées"
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/fr/
-  - name: Comparatif d'applications
-    url: /fridgebuddy/fr/comparatif/
 related_links:
   - title: "Guide de l'inventaire de cuisine"
     description: "Construire un inventaire qui reste utile après la mise en place."
