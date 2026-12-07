@@ -496,3 +496,298 @@
         scroll-behavior: auto !important;
     }
 }
+
+/* Food storage guides: answer tiles, date checker and app card */
+.fb-answer {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin: 0 0 16px;
+}
+
+.fb-answer-tile {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px;
+    border-radius: 16px;
+    background: var(--modern-bg-secondary);
+    border: 1px solid var(--modern-border);
+}
+
+.fb-answer-label {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--modern-text-tertiary);
+}
+
+.fb-answer-value {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--modern-text-primary);
+}
+
+.fb-answer-value span {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.fb-answer + .fb-page-intro {
+    font-size: 16px;
+}
+
+.fb-answer-value-text {
+    font-size: 20px;
+    line-height: 1.25;
+}
+
+.fb-answer-detail {
+    font-size: 13px;
+    color: var(--modern-text-tertiary);
+}
+
+.fb-checker {
+    margin: 24px 0 16px;
+    border: 1px solid var(--modern-border);
+    border-radius: 16px;
+}
+
+.fb-checker-summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 56px;
+    padding: 0 16px;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--modern-text-primary);
+    cursor: pointer;
+    list-style: none;
+}
+
+.fb-checker-summary::-webkit-details-marker {
+    display: none;
+}
+
+.fb-checker-summary::after {
+    content: "";
+    margin-left: auto;
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid var(--modern-text-tertiary);
+    border-bottom: 2px solid var(--modern-text-tertiary);
+    transform: rotate(45deg);
+    transition: transform 0.2s ease;
+}
+
+.fb-checker[open] .fb-checker-summary::after {
+    transform: rotate(-135deg);
+}
+
+.fb-checker-body {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 0 16px 16px;
+}
+
+.fb-checker-group {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    min-width: 0;
+}
+
+.fb-checker-group legend {
+    margin-bottom: 8px;
+    padding: 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--modern-text-tertiary);
+}
+
+.fb-checker-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.fb-chip {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.fb-chip input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.fb-chip span {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    box-sizing: border-box;
+    padding: 8px 16px;
+    line-height: 1.3;
+    border-radius: 22px;
+    border: 1px solid var(--modern-border-medium);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--modern-text-primary);
+}
+
+.fb-chip input[type="radio"]:checked + span {
+    background: var(--modern-text-primary);
+    border-color: var(--modern-text-primary);
+    color: var(--modern-bg);
+}
+
+.fb-chip input[type="radio"]:focus-visible + span {
+    outline: 2px solid var(--modern-primary);
+    outline-offset: 2px;
+}
+
+.fb-checker-date {
+    min-height: 44px;
+    padding: 0 10px;
+    border-radius: 12px;
+    border: 1px solid var(--modern-border-medium);
+    background: transparent;
+    color: var(--modern-text-primary);
+    font: inherit;
+    font-size: 15px;
+}
+
+.fb-checker-result {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 16px;
+    border-radius: 14px;
+    background: var(--modern-bg-secondary);
+}
+
+.fb-checker-label,
+.fb-checker-rule,
+.fb-checker-use-by {
+    font-size: 13px;
+    color: var(--modern-text-tertiary);
+}
+
+.fb-checker-date-out {
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 1.15;
+    color: var(--modern-text-primary);
+}
+
+.fb-checker-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--modern-text-primary);
+}
+
+.fb-checker-status::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #30d158;
+}
+
+.fb-checker-status[data-state="soon"]::before {
+    background: #ffcc00;
+}
+
+.fb-checker-status[data-state="past"]::before {
+    background: #ff453a;
+}
+
+.modern-content .fb-checker-calendar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 50px;
+    border-radius: 14px;
+    border: 1px solid var(--modern-border-medium);
+    color: var(--modern-text-primary);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.modern-content .fb-checker-calendar[hidden] {
+    display: none;
+}
+
+.fb-checker-note {
+    margin: -8px 0 0;
+    font-size: 13px;
+    text-align: center;
+    color: var(--modern-text-tertiary);
+}
+
+.fb-app-card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 16px 0 32px;
+    padding: 20px;
+    border-radius: 18px;
+    background: var(--modern-bg-secondary);
+    border: 1px solid var(--modern-border);
+}
+
+.fb-app-card-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.fb-app-card-head img {
+    border-radius: 12px;
+    flex: none;
+}
+
+.fb-app-card-head div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.fb-app-card-head strong {
+    font-size: 18px;
+    color: var(--modern-text-primary);
+}
+
+.fb-app-card-head span {
+    font-size: 14px;
+    color: var(--modern-text-tertiary);
+}
+
+.modern-content .fb-app-card-features {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.modern-content .fb-app-card-features li {
+    margin: 0 0 6px;
+}
+
+.fb-app-card-btn {
+    align-self: flex-start;
+}
+
+.fb-app-card-btn img {
+    display: block;
+    height: 48px;
+    width: auto;
+}

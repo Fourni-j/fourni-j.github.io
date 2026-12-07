@@ -12,6 +12,64 @@
 </table>
 {% endfor %}
 {% else %}
+{% assign fb_t = site.data.fridgebuddy_i18n[fb_lang] %}
+{% assign checker = page.storage_checker %}
+{% if checker %}
+<details class="fb-checker" id="storage-checker" data-lang="{{ page.lang }}" data-event-title="{{ checker.event_title | escape }}" data-event-note="{{ checker.event_note | escape }}" data-page-url="{{ site.url }}{{ page.canonical_path }}" data-left-many="{{ sx.checker_left_many | escape }}" data-left-one="{{ sx.checker_left_one | escape }}" data-left-zero="{{ sx.checker_left_zero | escape }}" data-left-past="{{ sx.checker_left_past | escape }}" data-rule="{{ sx.checker_rule | escape }}" data-calendar="{{ sx.checker_calendar | escape }}" data-calendar-today="{{ sx.checker_calendar_today | escape }}">
+    <summary class="fb-checker-summary">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"></rect><path d="M8 3v4M16 3v4M3 10h18"></path></svg>
+        <span>{{ sx.checker_summary }}</span>
+    </summary>
+    <div class="fb-checker-body">
+        {% if checker.rows.size > 1 %}
+        <fieldset class="fb-checker-group">
+            <legend>{{ sx.checker_type }}</legend>
+            <div class="fb-checker-chips">
+                {% for row in checker.rows %}<label class="fb-chip"><input type="radio" name="checker-type" value="{{ forloop.index0 }}" data-amount="{{ row.amount }}" data-unit="{{ row.unit }}" data-range="{{ row.range | escape }}" data-use-by="{{ row.use_by }}"{% if forloop.first %} checked{% endif %}><span>{{ row.label }}</span></label>{% endfor %}
+            </div>
+        </fieldset>
+        {% else %}
+        {% assign row = checker.rows.first %}
+        <input type="radio" name="checker-type" value="0" data-amount="{{ row.amount }}" data-unit="{{ row.unit }}" data-range="{{ row.range | escape }}" data-use-by="{{ row.use_by }}" checked hidden>
+        {% endif %}
+        <fieldset class="fb-checker-group">
+            <legend>{{ sx.checker_when }}</legend>
+            <div class="fb-checker-chips">
+                <label class="fb-chip"><input type="radio" name="checker-day" value="0" checked><span>{{ sx.checker_today }}</span></label>
+                <label class="fb-chip"><input type="radio" name="checker-day" value="1"><span>{{ sx.checker_yesterday }}</span></label>
+                {% for day in checker.days_ago %}<label class="fb-chip"><input type="radio" name="checker-day" value="{{ day.value }}"><span>{{ day.label }}</span></label>{% endfor %}
+                <label class="fb-chip fb-chip-date"><input type="radio" name="checker-day" value="other"><span>{{ sx.checker_other }}</span><input type="date" class="fb-checker-date" aria-label="{{ sx.checker_other | escape }}"></label>
+            </div>
+        </fieldset>
+        <div class="fb-checker-result" aria-live="polite">
+            <span class="fb-checker-label">{{ sx.checker_eat_by }}</span>
+            <strong class="fb-checker-date-out"></strong>
+            <span class="fb-checker-status"></span>
+            <span class="fb-checker-rule"></span>
+            <span class="fb-checker-use-by" hidden>{{ sx.checker_use_by }}</span>
+        </div>
+        <a class="fb-checker-calendar" href="#" download="reminder.ics">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"></path></svg>
+            <span class="fb-checker-calendar-label">{{ sx.checker_calendar_today }}</span>
+        </a>
+        <p class="fb-checker-note">{{ sx.checker_calendar_note }}</p>
+    </div>
+</details>
+{% endif %}
+
+<div class="fb-app-card">
+    <div class="fb-app-card-head">
+        <img src="{{ site.data.fridgebuddy.icon | relative_url }}" width="52" height="52" alt="">
+        <div><strong>FridgeBuddy</strong><span>{{ sx.app_subtitle }}</span></div>
+    </div>
+    <ul class="fb-app-card-features">
+        {% for feature in sx.app_features %}<li>{{ feature }}</li>{% endfor %}
+    </ul>
+    <a class="fb-app-card-btn" href="{{ fb_t.app_store_url | replace: 'ct=cafournier', 'ct=guide-card' | escape }}" target="_blank" rel="noopener">
+        <img src="/assets/app-pages/appstore.svg" alt="{{ fb_t.download_alt | escape }}">
+    </a>
+</div>
+
 <h2>{{ sx.times_heading }}</h2>
 <table class="fb-storage-table">
     <thead><tr><th scope="col">{{ sx.col_variant }}</th><th scope="col">{{ sx.col_fridge }}</th><th scope="col">{{ sx.col_freezer }}</th></tr></thead>

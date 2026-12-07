@@ -29,10 +29,16 @@ module FridgeBuddy
       freeze_answer = primary["freezer_keyword"] ? t["faq_freeze_no"] : t["faq_freeze_yes"]
       siblings = foods.select { |other| other["category"] == food["category"] && other != food }.first(4)
 
+      snippet_test = lang == "en" && @data.fetch("snippet_test", []).include?(food["id"])
+      meta_key = "meta_checker" if snippet_test && !primary["freezer_keyword"]
+
       build(site, food_url(food, lang), lang, food.fetch("id"),
         "title" => fill(t["title"], vars),
-        "page_title" => page_title(t, vars),
+        "page_title" => snippet_test ? page_title(t, vars, "page_title_checker") : page_title(t, vars),
         "meta_description" => fill(t[meta_key], vars),
+        "storage_answer" => answer(food, lang, t),
+        "storage_checker" => checker(food, lang, t, vars),
+        "calculator_script" => "/assets/js/storage-checker.js",
         "intro" => fill(t["intro"], vars.merge("freezer_sentence" => intro_freezer)),
         "storage_rows" => rows,
         "storage_category" => food["category"],
@@ -99,9 +105,42 @@ module FridgeBuddy
     end
 
     # Drop the "fridge and freezer" suffix when it would push the title past what search results show.
-    def page_title(t, vars)
-      full = fill(t["page_title"], vars)
+    def page_title(t, vars, key = "page_title")
+      full = fill(t[key], vars)
       full.length > 62 ? fill(t["page_title_short"], vars) : full
+    end
+
+    # The two figures shown first: the primary row's fridge and freezer times, compact.
+    def answer(food, lang, t)
+      row = food.fetch("rows").first
+      freezer_keyword = t["durations"].key?(row["freezer"])
+      {
+        "fridge" => short_duration(row["fridge"], t),
+        "freezer" => freezer_keyword ? { "number" => t["durations_short"][row["freezer"]], "unit" => "" } : short_duration(row["freezer"], t),
+        "freezer_keyword" => freezer_keyword
+      }
+    end
+
+    # Data for the "When does mine expire?" checker: the shortest fridge time of each row.
+    def checker(food, lang, t, vars)
+      rows = food.fetch("rows").filter_map do |row|
+        match = row.fetch("fridge").match(/\A(\d+)(?:-\d+)? (day|week|month)\z/) or next
+        { "label" => row.dig("variant", lang), "amount" => match[1].to_i, "unit" => match[2],
+          "range" => duration(row["fridge"], t), "use_by" => row["or_use_by"] ? true : false }
+      end
+      return nil if rows.empty?
+
+      { "rows" => rows,
+        "days_ago" => [2, 3].map { |n| { "value" => n, "label" => t["checker_days_ago"].sub("{n}", n.to_s) } },
+        "event_title" => fill(t["checker_event_title"], vars), "event_note" => fill(t["checker_event_note"], vars) }
+    end
+
+    # "3-5 day" -> { "number" => "3–5", "unit" => "days" } for the answer tiles.
+    def short_duration(value, t)
+      match = value.match(/\A(\d+)(?:-(\d+))? (day|week|month|year)\z/) or return { "number" => duration(value, t), "unit" => "" }
+      min, max, unit = match.captures
+      singular, plural = t["units"].fetch(unit)
+      { "number" => max ? "#{min}–#{max}" : min, "unit" => (max || min).to_i == 1 ? singular : plural }
     end
 
     def crumbs(lang, t)

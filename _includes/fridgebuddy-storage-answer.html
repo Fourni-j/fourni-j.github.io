@@ -1,0 +1,13 @@
+{% assign sx = site.data.fridgebuddy_storage.text[fb_lang] %}
+<div class="fb-answer">
+    <div class="fb-answer-tile">
+        <span class="fb-answer-label">{{ sx.answer_fridge }}</span>
+        <strong class="fb-answer-value">{{ page.storage_answer.fridge.number }} <span>{{ page.storage_answer.fridge.unit }}</span></strong>
+        <span class="fb-answer-detail">{{ sx.answer_fridge_detail }}</span>
+    </div>
+    <div class="fb-answer-tile">
+        <span class="fb-answer-label">{{ sx.answer_freezer }}</span>
+        <strong class="fb-answer-value{% if page.storage_answer.freezer_keyword %} fb-answer-value-text{% endif %}">{% if page.storage_answer.freezer_keyword %}{{ page.storage_answer.freezer.number | capitalize }}{% else %}{{ page.storage_answer.freezer.number }}{% endif %} <span>{{ page.storage_answer.freezer.unit }}</span></strong>
+        <span class="fb-answer-detail">{% if page.storage_answer.freezer_keyword %}{{ sx.answer_freezer_keyword_detail }}{% else %}{{ sx.answer_freezer_detail }}{% endif %}</span>
+    </div>
+</div>

@@ -21,6 +21,7 @@
                     <p class="fb-page-byline">{{ t.byline_prefix }} <a href="https://cafournier.com">Charles-Adrien Fournier</a>, {{ t.byline_role }} · {{ t.byline_updated }} <time datetime="{{ page.date_modified }}">{% if page.date_modified_display %}{{ page.date_modified_display }}{% else %}{{ page.date_modified | date: "%B %-d, %Y" }}{% endif %}</time></p>
                     {% endif %}
                     <div class="modern-content">
+                        {% if page.storage_answer %}{% include fridgebuddy-storage-answer.html %}{% endif %}
                         {% if page.intro %}<p class="fb-page-intro">{{ page.intro }}</p>{% endif %}
                         {{ content }}
 
@@ -45,7 +46,8 @@
                     {% unless page.hide_hero_cta %}
                     <div class="fb-page-cta">
                         <p>{{ t.cta_text }}</p>
-                        <a class="modern-download-btn" href="{{ t.app_store_url | escape }}" target="_blank" rel="noopener">
+                        {% assign cta_store_url = t.app_store_url %}{% if page.storage_guide %}{% assign cta_store_url = t.app_store_url | replace: 'ct=cafournier', 'ct=guide-bottom' %}{% endif %}
+                        <a class="modern-download-btn" href="{{ cta_store_url | escape }}" target="_blank" rel="noopener">
                             <img src="/assets/app-pages/appstore.svg" alt="{{ t.download_alt }}">
                         </a>
                     </div>
