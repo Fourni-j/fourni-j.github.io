@@ -191,3 +191,57 @@ quiche:
     body: "Une quiche cuite se congèle bien pendant 2 à 3 mois. Laissez-la refroidir complètement, emballez-la bien serrée dans du film alimentaire puis du papier aluminium, et congelez-la entière ou en parts. Décongelez-la au réfrigérateur pendant la nuit."
   - heading: "La réchauffer"
     body: "Réchauffez la quiche au four jusqu'à 74 °C à cœur pour garder une pâte croustillante ; les parts sorties du congélateur peuvent être réchauffées directement. La quiche se mange aussi froide, sans risque, à la sortie du réfrigérateur."
+
+capon:
+  - heading: "Qu'est-ce qu'un chapon ?"
+    body: "Le chapon est un coq castré, élevé plus longtemps qu'un poulet, ce qui le rend plus gros et plus gras. Il est surtout vendu entier pour les repas de fêtes. Au réfrigérateur, il se garde comme toute volaille crue : 1 à 2 jours. Achetez-le frais juste avant le repas, ou surgelé."
+  - heading: "Décongeler un chapon"
+    body: "Décongelez un chapon entier au réfrigérateur, en comptant environ une journée par tranche de 2 kg. Une fois décongelé, faites-le cuire dans les 1 à 2 jours. Si vous êtes pressé, plongez-le emballé dans de l'eau froide, changez l'eau toutes les 30 minutes et faites-le cuire dès qu'il est décongelé."
+  - heading: "Cuisson et restes"
+    body: "Faites rôtir le chapon jusqu'à ce que le cœur de la cuisse et du blanc atteigne 74 °C. Découpez la viande de la carcasse et mettez les restes au réfrigérateur dans les 2 heures : comme toute volaille cuite, ils se conservent 3 à 4 jours."
+
+goose-duck:
+  - heading: "Acheter une oie ou un canard frais"
+    body: "L'oie et le canard crus ne se gardent que 1 à 2 jours au réfrigérateur : achetez-les frais au plus deux jours avant de les cuisiner. Au congélateur, une oie ou un canard entier garde sa meilleure qualité environ 6 mois. Laissez-les dans leur emballage, sur un plat, en bas du réfrigérateur."
+  - heading: "Décongeler une oie ou un canard"
+    body: "Comptez environ une journée au réfrigérateur par tranche de 2 kg : un canard décongèle en un jour environ, une oie en deux à trois jours. Faites-les cuire dans les 1 à 2 jours qui suivent, jusqu'à 74 °C à cœur."
+  - heading: "Garder la graisse de cuisson"
+    body: "L'oie et le canard rendent beaucoup de graisse à la cuisson. Filtrez-la dans un bocal propre une fois un peu refroidie, fermez-le et gardez-le au réfrigérateur : elle se conserve environ un mois selon les données FoodKeeper de l'USDA. Jetez-la si elle sent le rance."
+
+smoked-salmon:
+  - heading: "Une fois le paquet ouvert"
+    body: "Les durées ci-dessus concernent les paquets fermés, à compter de l'achat. Une fois le paquet ouvert, le saumon est exposé à l'air et aux bactéries : respectez la durée indiquée sur l'étiquette après ouverture, emballez bien les restes et consommez-les rapidement. Dans le doute, jetez-le."
+  - heading: "Poisson fumé et listeria"
+    body: "Le saumon fumé à froid n'est pas cuit, et la listeria peut se développer lentement même au réfrigérateur. Les femmes enceintes, les personnes âgées et les personnes immunodéprimées doivent éviter le poisson fumé, sauf s'il est cuit dans un plat, comme une quiche ou un gratin, jusqu'à être bien chaud."
+  - heading: "Congeler le saumon fumé"
+    body: "Le saumon fumé se congèle bien. Congelez-le dans son emballage sous vide non ouvert, ou en petites portions bien emballées, et consommez-le dans les 9 à 12 mois pour une qualité optimale. Décongelez-le une nuit au réfrigérateur ; sa texture peut être un peu plus molle, ce qui compte moins dans un plat cuisiné."
+
+oysters:
+  - heading: "Garder les huîtres vivantes"
+    body: "Conservez les huîtres vivantes côté creux vers le bas, dans leur bourriche ou un récipient ouvert couvert d'un linge humide, dans la partie la plus froide du réfrigérateur. Ne les enfermez jamais dans un sac plastique et ne les plongez pas dans l'eau douce : elles ont besoin d'air et mourraient. Vérifiez la date de colisage sur la bourriche à l'achat et consommez-les au début de la période de 5 à 10 jours."
+  - heading: "Reconnaître une huître encore bonne"
+    body: "Une huître vivante reste bien fermée ou se referme quand on la tapote. Jetez celles dont la coquille est cassée ou qui restent ouvertes. Une fois ouverte, une huître fraîche sent la mer et sa chair est charnue et brillante. Jetez-la si elle sent mauvais, paraît sèche ou rétractée, ou n'a plus d'eau."
+  - heading: "Huîtres crues et risques pour la santé"
+    body: "Les huîtres crues peuvent contenir des bactéries Vibrio et des norovirus, que le froid ne détruit pas. Les femmes enceintes, les personnes âgées et les personnes atteintes d'une maladie du foie ou immunodéprimées ne doivent manger les huîtres que bien cuites."
+
+cooked-turkey:
+  - heading: "Découper la dinde avant de la mettre au frais"
+    body: "Ne mettez pas une dinde rôtie entière au réfrigérateur. Dans les 2 heures qui suivent la cuisson, découpez la viande de la carcasse, répartissez-la dans des récipients peu profonds pour qu'elle refroidisse vite, et gardez la farce et la sauce à part. Les restes de dinde se conservent 3 à 4 jours, à compter du jour de la cuisson."
+  - heading: "Congeler ce que vous ne mangerez pas avant le quatrième jour"
+    body: "Si vous ne la finissez pas en 3 à 4 jours, congelez la dinde en tranches, par portions, avec un peu de bouillon ou de sauce pour qu'elle reste moelleuse. Elle reste sûre au congélateur et garde sa meilleure qualité pendant 2 à 6 mois. Décongelez-la au réfrigérateur."
+  - heading: "Réchauffer les restes de dinde"
+    body: "Réchauffez les tranches de dinde jusqu'à 74 °C à cœur et portez la sauce à ébullition. Couvrez la viande pendant qu'elle chauffe pour qu'elle ne se dessèche pas, et ne réchauffez que la portion que vous allez manger."
+
+pies:
+  - heading: "Les tartes à la citrouille et à la crème vont au frigo"
+    body: "Les tartes à base d'œufs et de lait, comme la tarte à la citrouille, aux noix de pécan, à la crème ou les chiffon pies, doivent être mises au réfrigérateur dans les 2 heures qui suivent la cuisson. Une fois refroidies et couvertes, elles se conservent 3 à 4 jours."
+  - heading: "Congeler une tarte"
+    body: "Les tartes à la citrouille et aux noix de pécan cuites se congèlent bien pendant 1 à 2 mois : laissez-les refroidir, emballez-les bien et décongelez-les une nuit au réfrigérateur. Les tartes à la crème et les chiffon pies ne se congèlent pas : la garniture rend de l'eau et se sépare à la décongélation."
+
+eggnog:
+  - heading: "Lait de poule du commerce ou maison"
+    body: "Le lait de poule du commerce se conserve 3 à 5 jours au réfrigérateur, le lait de poule maison 2 à 4 jours. Si l'emballage indique une date plus proche, suivez l'étiquette. Gardez-le au frais et servez-en la quantité voulue plutôt que de laisser la bouteille sur la table."
+  - heading: "Préparer un lait de poule maison sans risque"
+    body: "Les œufs crus peuvent contenir des salmonelles. Utilisez des œufs pasteurisés, ou faites chauffer le mélange d'œufs et de lait jusqu'à 71 °C, puis laissez-le refroidir au réfrigérateur. Ajouter de l'alcool ne suffit pas à rendre les œufs crus sûrs."
+  - heading: "Peut-on congeler le lait de poule ?"
+    body: "Le lait de poule du commerce se congèle jusqu'à 6 mois ; il peut se séparer, alors secouez-le ou fouettez-le après l'avoir décongelé au réfrigérateur. Ne congelez pas le lait de poule maison."

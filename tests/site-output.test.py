@@ -7,6 +7,7 @@ Uses only Python's standard library; run after a production Jekyll build.
 import json
 import math
 import sys
+import re
 import unittest
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
@@ -131,8 +132,9 @@ class SiteOutputTests(unittest.TestCase):
 
     def test_storage_guides_answer_first_and_tag_store_links(self):
         hubs = [ROOT / "fridgebuddy/food-storage", ROOT / "fridgebuddy/fr/conservation-aliments", ROOT / "fridgebuddy/de/haltbarkeit"]
-        guides = [path for hub in hubs for path in hub.glob("*/index.html")]
-        self.assertEqual(len(guides), 72)
+        seasonal = {"christmas-dinner", "repas-de-noel", "weihnachtsessen"}
+        guides = [path for hub in hubs for path in hub.glob("*/index.html") if path.parent.name not in seasonal]
+        self.assertEqual(len(guides), 93)
         for path in guides:
             with self.subTest(page=path.relative_to(ROOT)):
                 html = path.read_text(encoding="utf-8")
@@ -143,6 +145,21 @@ class SiteOutputTests(unittest.TestCase):
                 self.assertNotIn("ct=cafournier", html)
                 for placement in ("guide-banner", "guide-header", "guide-card", "guide-bottom"):
                     self.assertEqual(html.count(f"ct={placement}"), 1, placement)
+
+    def test_christmas_dinner_page_lists_and_is_linked(self):
+        pages = {
+            "fridgebuddy/food-storage": "christmas-dinner",
+            "fridgebuddy/fr/conservation-aliments": "repas-de-noel",
+            "fridgebuddy/de/haltbarkeit": "weihnachtsessen",
+        }
+        for hub, slug in pages.items():
+            with self.subTest(hub=hub):
+                url = f"/{hub}/{slug}/"
+                html = (ROOT / hub / slug / "index.html").read_text(encoding="utf-8")
+                self.assertEqual(html.count('class="fb-storage-table"'), 3)
+                linked = set(re.findall(rf'href="/{hub}/([^"/]+)/"', html)) - {slug}
+                self.assertEqual(len(linked), 13)
+                self.assertIn(url, (ROOT / hub / "index.html").read_text(encoding="utf-8"))
 
     def test_fridgebuddy_translations_are_reciprocal(self):
         pages = [page for page in self.pages if page.path.is_relative_to(ROOT / "fridgebuddy")]
