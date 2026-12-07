@@ -191,3 +191,57 @@ quiche:
     body: "Gebackene Quiche lässt sich 2 bis 3 Monate gut einfrieren. Lassen Sie sie vollständig abkühlen, wickeln Sie sie fest in Frischhalte- und Alufolie und frieren Sie sie im Ganzen oder in Stücken ein. Tauen Sie sie über Nacht im Kühlschrank auf."
   - heading: "Aufwärmen"
     body: "Wärmen Sie Quiche im Ofen auf 74 °C auf, damit der Boden knusprig bleibt; Stücke aus dem Gefrierschrank können direkt aufgewärmt werden. Quiche kann auch kalt direkt aus dem Kühlschrank gegessen werden."
+
+capon:
+  - heading: "Was ist ein Kapaun?"
+    body: "Ein Kapaun ist ein kastrierter Hahn, der länger gemästet wird als ein Hähnchen und dadurch größer und fetter ist. Er wird meist im Ganzen für Festessen verkauft. Im Kühlschrank hält er sich wie jedes rohe Geflügel 1 bis 2 Tage. Kaufen Sie ihn also frisch kurz vor dem Essen oder tiefgekühlt."
+  - heading: "Einen gefrorenen Kapaun auftauen"
+    body: "Tauen Sie einen ganzen Kapaun im Kühlschrank auf und rechnen Sie etwa einen Tag pro 2 kg. Nach dem Auftauen innerhalb von 1 bis 2 Tagen garen. Wenn es schnell gehen muss, legen Sie ihn verpackt in kaltes Wasser, wechseln das Wasser alle 30 Minuten und garen ihn sofort nach dem Auftauen."
+  - heading: "Braten und Reste"
+    body: "Braten Sie den Kapaun, bis die dickste Stelle von Keule und Brust 74 °C erreicht. Lösen Sie das Fleisch vom Knochen und kühlen Sie Reste innerhalb von 2 Stunden; wie anderes gegartes Geflügel halten sie sich 3 bis 4 Tage im Kühlschrank."
+
+goose-duck:
+  - heading: "Frische Gans oder Ente kaufen"
+    body: "Rohe Gans und Ente halten sich im Kühlschrank nur 1 bis 2 Tage. Kaufen Sie frisches Geflügel deshalb höchstens zwei Tage vor dem Braten. Tiefgekühlt behält eine ganze Gans oder Ente ihre beste Qualität etwa 6 Monate. Lagern Sie sie verpackt auf einem Teller im untersten Fach."
+  - heading: "Gans oder Ente auftauen"
+    body: "Rechnen Sie etwa einen Tag im Kühlschrank pro 2 kg: Eine Ente taut in rund einem Tag auf, eine Gans in zwei bis drei Tagen. Nach dem Auftauen innerhalb von 1 bis 2 Tagen auf eine Kerntemperatur von 74 °C garen."
+  - heading: "Das Bratfett aufheben"
+    body: "Gans und Ente geben beim Braten viel Fett ab. Gießen Sie es etwas abgekühlt durch ein Sieb in ein sauberes Glas, verschließen Sie es und bewahren Sie es im Kühlschrank auf: Laut den FoodKeeper-Daten des USDA hält es sich dort etwa einen Monat. Riecht es ranzig, wegwerfen."
+
+smoked-salmon:
+  - heading: "Nach dem Öffnen"
+    body: "Die Zeiten oben gelten für ungeöffnete Packungen ab dem Einkauf. Nach dem Öffnen ist der Lachs Luft und Bakterien ausgesetzt: Halten Sie sich an die Angabe auf dem Etikett für geöffnete Packungen, verpacken Sie Reste gut und essen Sie sie bald. Im Zweifel wegwerfen."
+  - heading: "Räucherfisch und Listerien"
+    body: "Kalt geräucherter Lachs ist nicht gegart, und Listerien können sich auch im Kühlschrank langsam vermehren. Schwangere, ältere Menschen und Menschen mit geschwächtem Immunsystem sollten gekühlten Räucherfisch meiden, außer er wird in einem Gericht wie Quiche oder Auflauf durcherhitzt."
+  - heading: "Räucherlachs einfrieren"
+    body: "Räucherlachs lässt sich gut einfrieren. Frieren Sie ihn ungeöffnet in der Vakuumpackung oder in kleinen, gut verpackten Portionen ein und verbrauchen Sie ihn für die beste Qualität innerhalb von 9 bis 12 Monaten. Über Nacht im Kühlschrank auftauen; die Konsistenz kann etwas weicher werden, was in gekochten Gerichten weniger auffällt."
+
+oysters:
+  - heading: "Lebende Austern lebend halten"
+    body: "Lagern Sie lebende Austern mit der gewölbten Seite nach unten in einem offenen Gefäß unter einem feuchten Tuch im kältesten Bereich des Kühlschranks. Nie in einem verschlossenen Plastikbeutel oder in Süßwasser aufbewahren: Sie brauchen Luft und würden sterben. Achten Sie beim Kauf auf das Verpackungsdatum und essen Sie sie früh innerhalb der 5 bis 10 Tage."
+  - heading: "So erkennen Sie, ob eine Auster noch gut ist"
+    body: "Eine lebende Auster bleibt fest geschlossen oder schließt sich beim Antippen. Werfen Sie Austern mit zerbrochener Schale oder solche, die offen bleiben, weg. Geöffnet riecht eine frische Auster nach Meer, ihr Fleisch ist prall und glänzend. Riecht sie unangenehm, wirkt sie trocken oder eingeschrumpft oder fehlt das Wasser, wegwerfen."
+  - heading: "Rohe Austern und Gesundheitsrisiken"
+    body: "Rohe Austern können Vibrionen und Noroviren enthalten, die Kälte nicht abtötet. Schwangere, ältere Menschen sowie Menschen mit Lebererkrankungen oder geschwächtem Immunsystem sollten Austern nur durchgegart essen."
+
+cooked-turkey:
+  - heading: "Die Pute vor dem Kühlen zerlegen"
+    body: "Stellen Sie keine ganze gebratene Pute in den Kühlschrank. Lösen Sie das Fleisch innerhalb von 2 Stunden nach dem Garen vom Knochen, verteilen Sie es auf flache Behälter, damit es schnell abkühlt, und lagern Sie Füllung und Soße getrennt. Putenreste halten sich 3 bis 4 Tage, gerechnet ab dem Tag des Garens."
+  - heading: "Einfrieren, was bis zum vierten Tag übrig bleibt"
+    body: "Wenn Sie die Pute nicht in 3 bis 4 Tagen aufessen, frieren Sie das Fleisch in Scheiben portionsweise ein, mit etwas Brühe oder Soße, damit es saftig bleibt. Eingefroren bleibt es sicher und schmeckt innerhalb von 2 bis 6 Monaten am besten. Im Kühlschrank auftauen."
+  - heading: "Putenreste aufwärmen"
+    body: "Erhitzen Sie Putenscheiben, bis sie im Kern 74 °C erreichen, und lassen Sie die Soße sprudelnd aufkochen. Decken Sie das Fleisch beim Aufwärmen ab, damit es nicht austrocknet, und wärmen Sie nur die Portion auf, die Sie essen."
+
+pies:
+  - heading: "Kürbis- und Puddingkuchen gehören in den Kühlschrank"
+    body: "Kuchen mit Eiern und Milch, etwa Kürbis-, Pekannuss-, Pudding- oder Chiffonkuchen, müssen innerhalb von 2 Stunden nach dem Backen in den Kühlschrank. Abgekühlt und abgedeckt halten sie sich dort 3 bis 4 Tage."
+  - heading: "Kuchen einfrieren"
+    body: "Gebackener Kürbis- und Pekannusskuchen lässt sich 1 bis 2 Monate gut einfrieren: abkühlen lassen, gut verpacken und über Nacht im Kühlschrank auftauen. Pudding- und Chiffonkuchen nicht einfrieren: Die Füllung verliert beim Auftauen Wasser und trennt sich."
+
+eggnog:
+  - heading: "Gekauft oder selbst gemacht"
+    body: "Gekaufter Eggnog hält sich im Kühlschrank 3 bis 5 Tage, selbst gemachter 2 bis 4 Tage. Steht auf der Packung ein früheres Datum, gilt dieses. Halten Sie ihn kühl und schenken Sie nur aus, was Sie brauchen, statt die Packung auf dem Tisch stehen zu lassen."
+  - heading: "Eggnog sicher selbst machen"
+    body: "Rohe Eier können Salmonellen enthalten. Verwenden Sie pasteurisierte Eier oder erhitzen Sie die Ei-Milch-Mischung auf 71 °C und kühlen Sie sie dann. Alkohol macht rohe Eier nicht zuverlässig sicher."
+  - heading: "Kann man Eggnog einfrieren?"
+    body: "Gekaufter Eggnog lässt sich bis zu 6 Monate einfrieren; er kann sich trennen, also nach dem Auftauen im Kühlschrank schütteln oder aufschlagen. Selbst gemachten Eggnog nicht einfrieren."

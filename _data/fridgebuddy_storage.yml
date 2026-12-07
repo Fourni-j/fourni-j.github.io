@@ -6,14 +6,29 @@ source:
   url: https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
   last_reviewed: "2023-09-19"
 date_published: "2026-11-01"
-date_modified: "2026-11-01"
+date_modified: "2026-12-07"
 
+# Foods missing from the cold storage chart come from the USDA FoodKeeper data
+# (foodkeeper.json, read 2026-12-07); those foods set `source: foodkeeper`.
+foodkeeper:
+  url: https://www.foodsafety.gov/keep-food-safe/foodkeeper-app
+
+# Seasonal page listing the foods of a holiday meal, linked from the hub and those guides.
+seasonal:
+  slug: { en: christmas-dinner, fr: repas-de-noel, de: weihnachtsessen }
+  groups:
+    - id: mains
+      foods: [whole-turkey, capon, goose-duck, cooked-ham, steak]
+    - id: seafood
+      foods: [oysters, smoked-salmon, shrimp, crab]
+    - id: after
+      foods: [cooked-turkey, leftovers, pies, eggnog]
 hubs:
   en: /fridgebuddy/food-storage/
   fr: /fridgebuddy/fr/conservation-aliments/
   de: /fridgebuddy/de/haltbarkeit/
 
-categories: [poultry, meat, deli, seafood, eggs, cooked]
+categories: [poultry, meat, deli, seafood, eggs, cooked, sweets]
 
 # English guides whose search title and description promise the date checker,
 # to compare their click-through rate with the others (started 2026-12-06).
@@ -46,6 +61,32 @@ foods:
         fridge: 1-2 day
         freezer: 9 month
 
+  - id: capon
+    category: poultry
+    source: foodkeeper
+    slug: { en: capon, fr: chapon, de: kapaun }
+    label: { en: Raw capon, fr: Chapon cru, de: Roher Kapaun }
+    name: { en: raw capon, fr: le chapon cru, de: roher Kapaun }
+    name_acc: { de: rohen Kapaun }
+    rows:
+      - variant: { en: Whole capon, fr: Chapon entier, de: Ganzer Kapaun }
+        fridge: 1-2 day
+        freezer: 1 year
+
+  - id: goose-duck
+    category: poultry
+    source: foodkeeper
+    slug: { en: goose-and-duck, fr: oie-canard, de: gans-ente }
+    label: { en: Raw goose and duck, fr: Oie et canard crus, de: Rohe Gans und Ente }
+    name: { en: raw goose and duck, fr: l'oie et le canard crus, de: rohe Gans und Ente }
+    plural: { en: true, fr: true, de: true }
+    rows:
+      - variant: { en: Whole goose, fr: Oie entière, de: Ganze Gans }
+        fridge: 1-2 day
+        freezer: 6 month
+      - variant: { en: Whole duck, fr: Canard entier, de: Ganze Ente }
+        fridge: 1-2 day
+        freezer: 6 month
   - id: ground-beef
     category: meat
     slug: { en: ground-beef, fr: viande-hachee, de: hackfleisch }
@@ -168,6 +209,29 @@ foods:
         fridge: 1-3 day
         freezer: 2-3 month
 
+  - id: smoked-salmon
+    category: seafood
+    source: foodkeeper
+    slug: { en: smoked-salmon, fr: saumon-fume, de: raeucherlachs }
+    label: { en: Smoked salmon, fr: Saumon fumé, de: Räucherlachs }
+    name: { en: smoked salmon, fr: le saumon fumé, de: Räucherlachs }
+    answer_note: { en: "Unopened pack, or the use-by date", fr: "Paquet fermé, ou jusqu'à la DLC", de: "Ungeöffnet, oder bis zum Verbrauchsdatum" }
+    rows:
+      - variant: { en: "Cold-smoked (salmon, lox), vacuum-packed", fr: "Fumé à froid (saumon), sous vide", de: "Kalt geräuchert (Lachs), vakuumverpackt" }
+        fridge: 21-30 day
+        or_use_by: true
+        unopened: true
+        freezer: 9-12 month
+      - variant: { en: "Cold-smoked, other packaging", fr: "Fumé à froid, autre emballage", de: "Kalt geräuchert, andere Verpackung" }
+        fridge: 14-30 day
+        or_use_by: true
+        unopened: true
+        freezer: 9-12 month
+      - variant: { en: "Hot-smoked (trout, mackerel, kippered salmon)", fr: "Fumé à chaud (truite, maquereau)", de: "Heiß geräuchert (Forelle, Makrele, Stremellachs)" }
+        fridge: 14-45 day
+        or_use_by: true
+        unopened: true
+        freezer: 6-12 month
   - id: white-fish
     category: seafood
     slug: { en: raw-white-fish, fr: poisson-blanc-cru, de: roher-weissfisch }
@@ -224,6 +288,19 @@ foods:
         fridge: 3-10 day
         freezer: 3-4 month
 
+  - id: oysters
+    category: seafood
+    slug: { en: oysters, fr: huitres, de: austern }
+    label: { en: Oysters, fr: Huîtres, de: Austern }
+    name: { en: oysters, fr: les huîtres, de: Austern }
+    plural: { en: true, fr: true, de: true }
+    rows:
+      - variant: { en: Live oysters in the shell, fr: Huîtres vivantes dans leur coquille, de: Lebende Austern in der Schale }
+        fridge: 5-10 day
+        freezer: not_recommended
+      - variant: { en: Shucked oysters, fr: Huîtres décoquillées, de: Ausgelöste Austern }
+        fridge: 3-10 day
+        freezer: 3-4 month
   - id: eggs
     category: eggs
     slug: { en: eggs, fr: oeufs, de: eier }
@@ -259,6 +336,15 @@ foods:
         fridge: 3-4 day
         freezer: 2-6 month
 
+  - id: cooked-turkey
+    category: cooked
+    slug: { en: leftover-turkey, fr: restes-de-dinde, de: gebratene-pute }
+    label: { en: Leftover turkey, fr: Restes de dinde, de: Gebratene Pute und Putenreste }
+    name: { en: leftover turkey, fr: la dinde cuite, de: gebratene Pute }
+    rows:
+      - variant: { en: "Cooked turkey, sliced or on the bone", fr: "Dinde cuite, en tranches ou sur la carcasse", de: "Gegarte Pute, in Scheiben oder am Knochen" }
+        fridge: 3-4 day
+        freezer: 2-6 month
   - id: leftovers
     category: cooked
     slug: { en: leftovers, fr: restes, de: essensreste }
@@ -316,12 +402,38 @@ foods:
         fridge: 3-5 day
         freezer: 2-3 month
 
+  - id: pies
+    category: sweets
+    slug: { en: pumpkin-pie, fr: tarte-citrouille, de: kuerbiskuchen }
+    label: { en: Pumpkin and pecan pie, fr: Tarte à la citrouille et aux noix de pécan, de: Kürbiskuchen und Pekannusskuchen }
+    name: { en: pumpkin pie, fr: la tarte à la citrouille, de: Kürbiskuchen }
+    rows:
+      - variant: { en: "Pumpkin or pecan pie, baked", fr: "Tarte à la citrouille ou aux noix de pécan, cuite", de: "Kürbis- oder Pekannusskuchen, gebacken" }
+        fridge: 3-4 day
+        freezer: 1-2 month
+      - variant: { en: "Custard or chiffon pie, baked", fr: "Tarte à la crème ou chiffon pie, cuite", de: "Pudding- oder Chiffonkuchen, gebacken" }
+        fridge: 3-4 day
+        freezer: no_freeze
+
+  - id: eggnog
+    category: sweets
+    slug: { en: eggnog, fr: lait-de-poule, de: eggnog }
+    label: { en: Eggnog, fr: Lait de poule (eggnog), de: Eggnog }
+    name: { en: eggnog, fr: le lait de poule, de: Eggnog }
+    rows:
+      - variant: { en: Store-bought eggnog, fr: Lait de poule du commerce, de: Gekaufter Eggnog }
+        fridge: 3-5 day
+        freezer: 6 month
+      - variant: { en: Homemade eggnog, fr: Lait de poule maison, de: Selbst gemachter Eggnog }
+        fridge: 2-4 day
+        freezer: no_freeze
+
 text:
   en:
     hub_title: "How long food lasts in the fridge and freezer"
     hub_page_title: "Food storage chart: fridge and freezer times | FridgeBuddy"
-    hub_meta: "How long raw meat, poultry, fish, eggs, deli meat and leftovers keep in the fridge and freezer, based on the USDA cold food storage chart."
-    hub_intro: "Fridge and freezer times for the foods people most often forget, taken from the USDA cold food storage chart. Pick a food for storage tips and freezing advice."
+    hub_meta: "How long raw meat, poultry, fish, eggs, deli meat and leftovers keep in the fridge and freezer, based on USDA guidance."
+    hub_intro: "Fridge and freezer times for the foods people most often forget, taken from USDA guidance (the cold food storage chart and the FoodKeeper data). Pick a food for storage tips and freezing advice."
     title: "How long %{does} %{name} last in the fridge and freezer?"
     does: { singular: does, plural: do }
     keeps: { singular: keeps, plural: keep }
@@ -337,6 +449,7 @@ text:
     col_fridge: "Fridge (40°F / 4°C)"
     col_freezer: "Freezer (0°F / −18°C)"
     or_use_by: "or the use-by date"
+    unopened_or_use_by: "unopened, or the use-by date"
     durations:
       no_freeze: Do not freeze
       poor_freeze: Does not freeze well
@@ -359,6 +472,10 @@ text:
     track_body: "The hard part is rarely knowing the rule; it is remembering when you put the food away. [FridgeBuddy](%{tracker_url}) lets you scan the barcode and printed date, choose how early you want a reminder, and see what to use first across your fridge, freezer and pantry."
     source: "Source: [USDA cold food storage chart on FoodSafety.gov](%{url}), last reviewed by the agency on %{date}. This guide is for general information; always follow the label and your local food-safety authority."
     source_date: "September 19, 2023"
+    source_foodkeeper: "Source: [USDA FoodKeeper data on FoodSafety.gov](%{url}), consulted on %{date}. This guide is for general information; always follow the label and your local food-safety authority."
+    source_both: "Sources: [USDA cold food storage chart](%{url}), last reviewed by the agency on %{date}, and [USDA FoodKeeper data](%{foodkeeper_url}), consulted on %{foodkeeper_date}. This guide is for general information; always follow the label and your local food-safety authority."
+    foodkeeper_date: "December 7, 2026"
+    faq_fridge_a_foodkeeper: "%{fridge_cap} at 40°F (4°C) or below, according to the USDA FoodKeeper data."
     faq_fridge_q: "How long %{does} %{name} last in the fridge?"
     faq_fridge_a: "%{fridge_cap} at 40°F (4°C) or below, according to the USDA cold food storage chart."
     faq_freeze_q: "Can you freeze %{name}?"
@@ -401,6 +518,23 @@ text:
       - "Scan the barcode and the printed date"
       - "Get a reminder before food expires"
       - "See what to use first across fridge, freezer and pantry"
+    seasonal:
+      title: "How long Christmas dinner keeps in the fridge and freezer"
+      page_title: "Christmas dinner leftovers: how long they keep | FridgeBuddy"
+      meta: "Turkey, capon, goose, ham, oysters, smoked salmon, pie and eggnog: fridge and freezer times for the holiday meal and its leftovers, from USDA guidance."
+      intro: "Fridge and freezer times for the holiday meal, from the raw bird to the last slice of pie. Pick a food for its full guide and the date checker."
+      link_desc: "Fridge and freezer times for the whole holiday meal."
+      groups:
+        mains: "Roasts and the main course"
+        seafood: "Starters and seafood"
+        after: "Leftovers, desserts and drinks"
+      tips:
+        - heading: "Plan the shopping around the fridge"
+          body: "Raw poultry keeps only 1 to 2 days in the refrigerator. Buy a fresh turkey, capon or goose no more than two days before the meal, or buy it frozen and plan the thaw backward: about one day in the refrigerator for every 4 to 5 pounds (2 kg)."
+        - heading: "The 2-hour rule at the table"
+          body: "Food that stays at room temperature for more than 2 hours should be thrown out. Clear the table soon after the meal, carve the meat off the bone and refrigerate leftovers in shallow containers so they cool quickly."
+        - heading: "Leftovers keep 3 to 4 days"
+          body: "Cooked turkey, stuffing and side dishes keep 3 to 4 days in the refrigerator, counted from the day of the meal. Freeze what you will not eat by then, and reheat leftovers to 165°F (74°C) before serving them again."
     categories:
       poultry:
         name: Poultry
@@ -453,11 +587,19 @@ text:
           - "Divide large batches into shallow containers so they cool quickly."
           - "Label containers with the date you cooked the food."
           - "Reheat leftovers to 165°F (74°C), and bring soups and sauces back to a boil."
+      sweets:
+        name: Desserts and drinks
+        heading: "How to store pies and eggnog"
+        tips:
+          - "Refrigerate pies made with eggs and milk, and eggnog, within 2 hours."
+          - "Let pies cool, then cover them loosely with foil or plastic wrap before refrigerating."
+          - "Count the days from the day the pie was baked, not the day it was cut."
+          - "Keep eggnog on a shelf in the main body of the refrigerator, not in the door, where the temperature changes most."
   fr:
     hub_title: "Combien de temps se conservent les aliments au frigo et au congélateur ?"
     hub_page_title: "Durées de conservation au frigo et au congélateur | FridgeBuddy"
-    hub_meta: "Combien de temps se conservent viande, volaille, poisson, œufs, charcuterie et restes au réfrigérateur et au congélateur, d'après le tableau de l'USDA."
-    hub_intro: "Les durées de conservation au réfrigérateur et au congélateur des aliments que l'on oublie le plus souvent, tirées du tableau de conservation au froid de l'USDA. Choisissez un aliment pour ses conseils de stockage et de congélation."
+    hub_meta: "Combien de temps se conservent viande, volaille, poisson, œufs, charcuterie et restes au réfrigérateur et au congélateur, d'après les recommandations de l'USDA."
+    hub_intro: "Les durées de conservation au réfrigérateur et au congélateur des aliments que l'on oublie le plus souvent, tirées des recommandations de l'USDA (tableau de conservation au froid et données FoodKeeper). Choisissez un aliment pour ses conseils de stockage et de congélation."
     title: "Combien de temps %{does} %{name} au réfrigérateur et au congélateur ?"
     does: { singular: se conserve, plural: se conservent }
     keeps: { singular: se conserve, plural: se conservent }
@@ -473,6 +615,7 @@ text:
     col_fridge: "Réfrigérateur (4\u00a0°C)"
     col_freezer: "Congélateur (−18\u00a0°C)"
     or_use_by: "ou jusqu'à la date limite de consommation"
+    unopened_or_use_by: "non ouvert, ou jusqu'à la date limite de consommation"
     durations:
       no_freeze: Ne pas congeler
       poor_freeze: Se congèle mal
@@ -495,6 +638,10 @@ text:
     track_body: "Le plus difficile n'est pas de connaître la règle, mais de se souvenir du jour où l'on a rangé l'aliment. [FridgeBuddy](%{tracker_url}) vous permet de scanner le code-barres et la date imprimée, de choisir quand être prévenu et de voir quoi consommer en premier, du frigo au congélateur en passant par les placards."
     source: "Source : [tableau de conservation au froid de l'USDA sur FoodSafety.gov](%{url}) (en anglais), revu par l'agence le %{date}. Ce guide est donné à titre informatif ; suivez toujours l'étiquette et les recommandations des autorités sanitaires de votre pays."
     source_date: "19 septembre 2023"
+    source_foodkeeper: "Source : [données FoodKeeper de l'USDA sur FoodSafety.gov](%{url}) (en anglais), consultées le %{date}. Ce guide est donné à titre informatif ; suivez toujours l'étiquette et les recommandations des autorités sanitaires de votre pays."
+    source_both: "Sources : [tableau de conservation au froid de l'USDA](%{url}) (en anglais), revu par l'agence le %{date}, et [données FoodKeeper de l'USDA](%{foodkeeper_url}), consultées le %{foodkeeper_date}. Ce guide est donné à titre informatif ; suivez toujours l'étiquette et les recommandations des autorités sanitaires de votre pays."
+    foodkeeper_date: "7 décembre 2026"
+    faq_fridge_a_foodkeeper: "%{fridge_cap} à 4 °C ou moins, selon les données FoodKeeper de l'USDA."
     faq_fridge_q: "Combien de temps %{does} %{name} au frigo ?"
     faq_fridge_a: "%{fridge_cap} à 4 °C ou moins, selon le tableau de conservation au froid de l'USDA."
     faq_freeze_q: "Peut-on congeler %{name} ?"
@@ -535,6 +682,23 @@ text:
       - "Scannez le code-barres et la date imprimée"
       - "Recevez un rappel avant la date"
       - "Voyez quoi consommer en premier, du frigo aux placards"
+    seasonal:
+      title: "Combien de temps se conserve le repas de Noël au frigo et au congélateur ?"
+      page_title: "Restes du repas de Noël : combien de temps ? | FridgeBuddy"
+      meta: "Dinde, chapon, oie, huîtres, saumon fumé, jambon et desserts : durées de conservation au frigo et au congélateur du repas de fêtes et de ses restes, selon l'USDA."
+      intro: "Les durées de conservation au réfrigérateur et au congélateur du repas de fêtes, de la volaille crue à la dernière part de dessert. Choisissez un aliment pour son guide complet et le calcul de sa date limite."
+      link_desc: "Durées de conservation pour tout le repas de fêtes."
+      groups:
+        mains: "Rôtis et plat principal"
+        seafood: "Entrées et fruits de mer"
+        after: "Restes, desserts et boissons"
+      tips:
+        - heading: "Faire les courses en pensant au frigo"
+          body: "La volaille crue ne se garde que 1 à 2 jours au réfrigérateur. Achetez une dinde, un chapon ou une oie frais au plus deux jours avant le repas, ou achetez-les surgelés et prévoyez la décongélation : environ une journée au réfrigérateur par tranche de 2 kg."
+        - heading: "La règle des 2 heures à table"
+          body: "Un plat resté plus de 2 heures à température ambiante doit être jeté. Débarrassez la table peu après le repas, découpez la viande de la carcasse et mettez les restes au frais dans des récipients peu profonds pour qu'ils refroidissent vite."
+        - heading: "Les restes se gardent 3 à 4 jours"
+          body: "La dinde cuite, la farce et les accompagnements se conservent 3 à 4 jours au réfrigérateur, à compter du jour du repas. Congelez ce que vous ne mangerez pas d'ici là, et réchauffez les restes à 74 °C à cœur avant de les servir."
     categories:
       poultry:
         name: Volaille
@@ -587,11 +751,19 @@ text:
           - "Répartissez les grandes quantités dans des récipients peu profonds pour qu'elles refroidissent vite."
           - "Notez la date de préparation sur chaque boîte."
           - "Réchauffez les restes jusqu'à 74 °C à cœur et portez soupes et sauces à ébullition."
+      sweets:
+        name: Desserts et boissons
+        heading: "Bien conserver les tartes et le lait de poule"
+        tips:
+          - "Mettez au réfrigérateur dans les 2 heures les tartes à base d'œufs et de lait, ainsi que le lait de poule."
+          - "Laissez refroidir la tarte, puis couvrez-la sans serrer d'aluminium ou de film alimentaire avant de la mettre au frais."
+          - "Comptez les jours à partir de la cuisson de la tarte, pas du moment où vous l'avez entamée."
+          - "Rangez le lait de poule sur une clayette du réfrigérateur, pas dans la porte, où la température varie le plus."
   de:
     hub_title: "Wie lange sind Lebensmittel im Kühlschrank und Gefrierschrank haltbar?"
     hub_page_title: "Haltbarkeit im Kühlschrank und Gefrierschrank | FridgeBuddy"
-    hub_meta: "Wie lange rohes Fleisch, Geflügel, Fisch, Eier, Aufschnitt und Essensreste im Kühlschrank und Gefrierschrank haltbar sind, laut der Lagertabelle des USDA."
-    hub_intro: "Lagerzeiten im Kühlschrank und Gefrierschrank für die Lebensmittel, die am häufigsten vergessen werden, aus der Kühllagertabelle des US-Landwirtschaftsministeriums (USDA). Wählen Sie ein Lebensmittel für Tipps zu Lagerung und Einfrieren."
+    hub_meta: "Wie lange rohes Fleisch, Geflügel, Fisch, Eier, Aufschnitt und Essensreste im Kühlschrank und Gefrierschrank haltbar sind, laut den Empfehlungen des USDA."
+    hub_intro: "Lagerzeiten im Kühlschrank und Gefrierschrank für die Lebensmittel, die am häufigsten vergessen werden, nach den Empfehlungen des US-Landwirtschaftsministeriums (USDA: Kühllagertabelle und FoodKeeper-Daten). Wählen Sie ein Lebensmittel für Tipps zu Lagerung und Einfrieren."
     title: "Wie lange %{does} %{name} im Kühlschrank und Gefrierschrank haltbar?"
     does: { singular: ist, plural: sind }
     keeps: { singular: ist, plural: sind }
@@ -607,6 +779,7 @@ text:
     col_fridge: "Kühlschrank (4\u00a0°C)"
     col_freezer: "Gefrierschrank (−18\u00a0°C)"
     or_use_by: "oder bis zum Verbrauchsdatum"
+    unopened_or_use_by: "ungeöffnet oder bis zum Verbrauchsdatum"
     durations:
       no_freeze: Nicht einfrieren
       poor_freeze: Lässt sich schlecht einfrieren
@@ -629,6 +802,10 @@ text:
     track_body: "Schwierig ist selten die Regel, sondern sich zu merken, wann man etwas eingeräumt hat. Mit [FridgeBuddy](%{tracker_url}) scannen Sie Barcode und aufgedrucktes Datum, legen fest, wie früh Sie erinnert werden, und sehen über Kühlschrank, Gefrierschrank und Vorratsschrank hinweg, was zuerst weg muss."
     source: "Quelle: [Kühllagertabelle des USDA auf FoodSafety.gov](%{url}) (englisch), zuletzt von der Behörde geprüft am %{date}. Dieser Leitfaden dient der allgemeinen Information; beachten Sie immer das Etikett und die Empfehlungen Ihrer Lebensmittelbehörde."
     source_date: "19. September 2023"
+    source_foodkeeper: "Quelle: [FoodKeeper-Daten des USDA auf FoodSafety.gov](%{url}) (englisch), abgerufen am %{date}. Dieser Leitfaden dient der allgemeinen Information; beachten Sie immer das Etikett und die Empfehlungen Ihrer Lebensmittelbehörde."
+    source_both: "Quellen: [Kühllagertabelle des USDA](%{url}) (englisch), zuletzt von der Behörde geprüft am %{date}, und [FoodKeeper-Daten des USDA](%{foodkeeper_url}), abgerufen am %{foodkeeper_date}. Dieser Leitfaden dient der allgemeinen Information; beachten Sie immer das Etikett und die Empfehlungen Ihrer Lebensmittelbehörde."
+    foodkeeper_date: "7. Dezember 2026"
+    faq_fridge_a_foodkeeper: "%{fridge_cap} bei höchstens 4 °C, laut den FoodKeeper-Daten des USDA."
     faq_fridge_q: "Wie lange %{does} %{name} im Kühlschrank haltbar?"
     faq_fridge_a: "%{fridge_cap} bei höchstens 4 °C, laut der Kühllagertabelle des USDA."
     faq_freeze_q: "Kann man %{name_acc} einfrieren?"
@@ -669,6 +846,23 @@ text:
       - "Barcode und aufgedrucktes Datum scannen"
       - "Vor Ablauf erinnert werden"
       - "Sehen, was zuerst weg muss: Kühlschrank, Gefrierschrank, Vorrat"
+    seasonal:
+      title: "Wie lange ist das Weihnachtsessen im Kühlschrank und Gefrierschrank haltbar?"
+      page_title: "Reste vom Weihnachtsessen: wie lange haltbar? | FridgeBuddy"
+      meta: "Gans, Ente, Pute, Kapaun, Räucherlachs, Austern, Schinken und Desserts: Lagerzeiten im Kühlschrank und Gefrierschrank für das Festessen und seine Reste, laut USDA."
+      intro: "Lagerzeiten im Kühlschrank und Gefrierschrank für das Festessen, vom rohen Geflügel bis zum letzten Stück Kuchen. Wählen Sie ein Lebensmittel für den ausführlichen Leitfaden und den Datumsrechner."
+      link_desc: "Lagerzeiten für das ganze Festessen."
+      groups:
+        mains: "Braten und Hauptgang"
+        seafood: "Vorspeisen und Meeresfrüchte"
+        after: "Reste, Desserts und Getränke"
+      tips:
+        - heading: "Den Einkauf nach dem Kühlschrank planen"
+          body: "Rohes Geflügel hält sich im Kühlschrank nur 1 bis 2 Tage. Kaufen Sie eine frische Gans, Pute oder einen Kapaun höchstens zwei Tage vor dem Essen, oder kaufen Sie tiefgekühlt und planen Sie das Auftauen rückwärts: etwa einen Tag im Kühlschrank pro 2 kg."
+        - heading: "Die 2-Stunden-Regel am Tisch"
+          body: "Was länger als 2 Stunden bei Raumtemperatur stand, gehört in den Müll. Räumen Sie bald nach dem Essen ab, lösen Sie das Fleisch vom Knochen und kühlen Sie Reste in flachen Behältern, damit sie schnell abkühlen."
+        - heading: "Reste halten 3 bis 4 Tage"
+          body: "Gegartes Geflügel, Füllung und Beilagen halten sich 3 bis 4 Tage im Kühlschrank, gerechnet ab dem Tag des Essens. Frieren Sie ein, was Sie bis dahin nicht essen, und erhitzen Sie Reste vor dem Servieren auf 74 °C."
     categories:
       poultry:
         name: Geflügel
@@ -721,3 +915,11 @@ text:
           - "Große Mengen auf flache Behälter verteilen, damit sie schnell abkühlen."
           - "Behälter mit dem Kochdatum beschriften."
           - "Reste auf 74 °C erhitzen, Suppen und Soßen noch einmal aufkochen."
+      sweets:
+        name: Desserts und Getränke
+        heading: "Kuchen und Eggnog richtig lagern"
+        tips:
+          - "Kuchen mit Eiern und Milch sowie Eggnog innerhalb von 2 Stunden kühlen."
+          - "Kuchen abkühlen lassen und dann locker mit Alufolie oder Frischhaltefolie abdecken, bevor er in den Kühlschrank kommt."
+          - "Die Tage ab dem Backtag zählen, nicht ab dem Anschneiden."
+          - "Eggnog auf einem Fach im Kühlschrank lagern, nicht in der Tür, wo die Temperatur am stärksten schwankt."

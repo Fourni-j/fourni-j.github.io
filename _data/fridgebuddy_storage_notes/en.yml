@@ -1,5 +1,5 @@
 # Food-specific sections for the storage guides, keyed by food id in
-# _data/fridgebuddy_storage.yml. Keep durations limited to the USDA chart.
+# _data/fridgebuddy_storage.yml. Keep durations limited to the USDA chart and FoodKeeper data.
 raw-chicken:
   - heading: "How to tell if raw chicken has gone bad"
     body: "Fresh raw chicken is pink with white or yellowish fat and has almost no smell. Throw it out if it smells sour or like ammonia, feels slimy or sticky even after the packaging liquid drains away, or has turned gray or green. Because 1 to 2 days is short, check the purchase date rather than the sell-by date when you plan meals."
@@ -191,3 +191,57 @@ quiche:
     body: "Baked quiche freezes well for 2 to 3 months. Cool it completely, wrap it tightly in plastic wrap and foil, and freeze whole or in slices. Thaw it overnight in the refrigerator."
   - heading: "Reheating"
     body: "Reheat quiche in the oven to 165°F (74°C) to keep the crust crisp; slices from the freezer can be reheated directly. Quiche is also safe to eat cold straight from the refrigerator."
+
+capon:
+  - heading: "What a capon is"
+    body: "A capon is a castrated rooster raised longer than a regular chicken, which makes it larger and fattier. It is usually sold whole for holiday meals. In the refrigerator it keeps like any raw poultry: 1 to 2 days, so buy it fresh just before the meal or buy it frozen."
+  - heading: "Thawing a frozen capon"
+    body: "Thaw a whole capon in the refrigerator, allowing about one day for every 4 to 5 pounds (2 kg). Once thawed, cook it within 1 to 2 days. In a hurry, submerge the wrapped bird in cold water, change the water every 30 minutes and cook it as soon as it is thawed."
+  - heading: "Roasting and leftovers"
+    body: "Roast the capon until the thickest part of the thigh and the breast reach 165°F (74°C). Carve the meat off the bone and refrigerate leftovers within 2 hours; like other cooked poultry, they keep 3 to 4 days in the fridge."
+
+goose-duck:
+  - heading: "Buying a fresh goose or duck"
+    body: "Raw goose and duck keep only 1 to 2 days in the refrigerator, so buy a fresh bird no more than two days before you cook it. Frozen, a whole goose or duck keeps its best quality for about 6 months. Keep it in its wrapping on a tray on the bottom shelf."
+  - heading: "Thawing a frozen goose or duck"
+    body: "Allow about one day in the refrigerator for every 4 to 5 pounds (2 kg): a duck usually thaws in a day or so, a goose in two to three days. Cook it within 1 to 2 days of thawing, to an internal temperature of 165°F (74°C)."
+  - heading: "Keep the rendered fat"
+    body: "Goose and duck release a lot of fat as they roast. Strain it into a clean jar once it has cooled a little, close it and keep it in the refrigerator, where it keeps about a month according to the USDA FoodKeeper data. Throw it out if it smells rancid."
+
+smoked-salmon:
+  - heading: "Once the pack is open"
+    body: "The times above are for unopened packs, counted from purchase. Once a pack is opened, the salmon is exposed to air and bacteria: follow the time printed on the label for opened packs, wrap leftovers tightly and use them quickly. When in doubt, throw it out."
+  - heading: "Smoked fish and Listeria"
+    body: "Cold-smoked salmon is not cooked, and Listeria can grow slowly even in the refrigerator. People who are pregnant, older adults and people with weakened immunity should avoid refrigerated smoked fish unless it is cooked into a dish, such as a quiche or a pasta bake, until steaming hot."
+  - heading: "Freezing smoked salmon"
+    body: "Smoked salmon freezes well. Freeze it unopened in its vacuum pack, or in small portions wrapped tightly, for best quality within 9 to 12 months. Thaw it overnight in the refrigerator; the texture may be slightly softer, which matters less in cooked dishes."
+
+oysters:
+  - heading: "Keep live oysters alive"
+    body: "Store live oysters cupped side down in an open container covered with a damp cloth, in the coldest part of the refrigerator. Never seal them in a plastic bag or soak them in fresh water: they need air and would die. Check the packing date on the box or tag when you buy them, and eat them early in the 5 to 10 days."
+  - heading: "How to tell an oyster is still good"
+    body: "A live oyster stays tightly closed or closes when tapped. Throw out any with a broken shell or that stays open. Once opened, a fresh oyster smells of the sea and its flesh is plump and shiny. Throw it out if it smells bad, looks dry or shrunken, or has no liquid."
+  - heading: "Raw oysters and health risks"
+    body: "Raw oysters can carry Vibrio bacteria and norovirus, which cold storage does not kill. People who are pregnant, older adults and people with liver disease or weakened immunity should eat oysters only when fully cooked."
+
+cooked-turkey:
+  - heading: "Carve the turkey before you refrigerate it"
+    body: "Do not put a whole roasted turkey in the refrigerator. Within 2 hours of cooking, carve the meat off the bone, put it in shallow containers so it cools quickly, and store stuffing and gravy in separate containers. Leftover turkey keeps 3 to 4 days, counted from the day it was cooked."
+  - heading: "Freeze what you will not eat by day four"
+    body: "If you will not finish it in 3 to 4 days, freeze sliced turkey in meal-sized portions, with a little broth or gravy to keep it moist. It stays safe frozen and tastes best within 2 to 6 months. Thaw it in the refrigerator."
+  - heading: "Reheating leftover turkey"
+    body: "Reheat turkey slices until they reach 165°F (74°C) in the center, and bring gravy to a rolling boil. Cover the meat while reheating so it does not dry out, and only reheat the portion you will eat."
+
+pies:
+  - heading: "Pumpkin and custard pies belong in the fridge"
+    body: "Pies made with eggs and milk, such as pumpkin, pecan, custard and chiffon pies, must be refrigerated within 2 hours of baking. Once cooled and covered, they keep 3 to 4 days in the refrigerator."
+  - heading: "Freezing pie"
+    body: "Baked pumpkin and pecan pies freeze well for 1 to 2 months: let them cool, wrap them tightly and thaw them in the refrigerator overnight. Custard and chiffon pies do not freeze: the filling weeps and separates when thawed."
+
+eggnog:
+  - heading: "Store-bought versus homemade"
+    body: "Store-bought eggnog keeps 3 to 5 days in the refrigerator and homemade eggnog 2 to 4 days. If the carton shows a date that comes sooner, follow the label. Keep it cold and pour what you need rather than leaving the carton on the table."
+  - heading: "Make homemade eggnog safely"
+    body: "Raw eggs can carry Salmonella. Use pasteurized eggs, or cook the egg and milk base until it reaches 160°F (71°C), then chill it. Adding alcohol is not a reliable way to make raw eggs safe."
+  - heading: "Can you freeze eggnog?"
+    body: "Store-bought eggnog can be frozen for up to 6 months; it may separate, so shake or whisk it after thawing in the refrigerator. Do not freeze homemade eggnog."

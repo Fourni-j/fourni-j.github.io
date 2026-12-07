@@ -11,6 +11,10 @@
     </tbody>
 </table>
 {% endfor %}
+{% for tip in page.storage_seasonal_tips %}
+<h2>{{ tip.heading }}</h2>
+<p>{{ tip.body }}</p>
+{% endfor %}
 {% else %}
 {% assign fb_t = site.data.fridgebuddy_i18n[fb_lang] %}
 {% assign checker = page.storage_checker %}

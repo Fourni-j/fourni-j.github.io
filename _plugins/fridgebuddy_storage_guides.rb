@@ -14,6 +14,7 @@ module FridgeBuddy
         t = @data.fetch("text").fetch(lang)
         foods.each { |food| site.pages << food_page(site, food, lang, t, foods) }
         site.pages << hub_page(site, lang, t, foods)
+        site.pages << seasonal_page(site, lang, t, foods) if @data["seasonal"]
       end
     end
 
@@ -42,10 +43,11 @@ module FridgeBuddy
         "storage_rows" => rows,
         "storage_category" => food["category"],
         "faq" => [
-          { "question" => fill(t["faq_fridge_q"], vars), "answer" => fill(t["faq_fridge_a"], vars) },
+          { "question" => fill(t["faq_fridge_q"], vars), "answer" => fill(t[food["source"] == "foodkeeper" ? "faq_fridge_a_foodkeeper" : "faq_fridge_a"], vars) },
           { "question" => fill(t["faq_freeze_q"], vars), "answer" => fill(freeze_answer, vars) }
         ],
-        "related_links" => siblings.map { |other|
+        "storage_source" => source_line(food, t),
+        "related_links" => seasonal_links(lang, t, food) + siblings.map { |other|
           { "title" => other["label"][lang], "description" => t["related_food_desc"], "url" => food_url(other, lang) }
         } + [
           { "title" => t["related_hub"], "description" => t["related_hub_desc"], "url" => @data["hubs"][lang] },
@@ -71,10 +73,59 @@ module FridgeBuddy
         "meta_description" => t["hub_meta"],
         "intro" => t["hub_intro"],
         "storage_groups" => groups,
-        "related_links" => [
+        "related_links" => seasonal_links(lang, t) + [
           { "title" => t["related_tracker"], "description" => t["related_tracker_desc"], "url" => t["tracker_url"] }
         ],
         "hreflang" => @data["hubs"].dup)
+    end
+
+    # A seasonal page (Christmas dinner) listing a hand-picked set of foods, grouped like the hub.
+    def seasonal_page(site, lang, t, foods)
+      st = t.fetch("seasonal")
+      groups = @data["seasonal"].fetch("groups").map do |group|
+        {
+          "name" => st["groups"].fetch(group["id"]),
+          "foods" => group.fetch("foods").map { |id|
+            food = foods.find { |f| f["id"] == id } or raise ArgumentError, "Unknown seasonal food: #{id}"
+            row = format_row(food["rows"].first, lang, t)
+            { "label" => food["label"][lang], "url" => food_url(food, lang), "fridge" => row["fridge"], "freezer" => row["freezer"] }
+          }
+        }
+      end
+
+      build(site, seasonal_url(lang), lang, "seasonal",
+        "title" => st["title"],
+        "page_title" => st["page_title"],
+        "meta_description" => st["meta"],
+        "intro" => st["intro"],
+        "storage_groups" => groups,
+        "storage_seasonal_tips" => st["tips"],
+        "storage_source" => fill(t["source_both"], "url" => @data["source"]["url"], "date" => t["source_date"],
+          "foodkeeper_url" => @data["foodkeeper"]["url"], "foodkeeper_date" => t["foodkeeper_date"]),
+        "related_links" => [
+          { "title" => t["related_hub"], "description" => t["related_hub_desc"], "url" => @data["hubs"][lang] },
+          { "title" => t["related_tracker"], "description" => t["related_tracker_desc"], "url" => t["tracker_url"] }
+        ],
+        "hreflang" => LANGS.keys.to_h { |code| [code, seasonal_url(code)] })
+    end
+
+    def seasonal_url(lang)
+      "#{@data['hubs'][lang]}#{@data['seasonal']['slug'][lang]}/"
+    end
+
+    # Link to the seasonal page from the hub and from every food it lists.
+    def seasonal_links(lang, t, food = nil)
+      season = @data["seasonal"] or return []
+      return [] if food && season["groups"].none? { |group| group["foods"].include?(food["id"]) }
+
+      [{ "title" => t["seasonal"]["title"], "description" => t["seasonal"]["link_desc"], "url" => seasonal_url(lang) }]
+    end
+
+    # Guides cite the USDA cold storage chart unless the food only appears in the USDA FoodKeeper data.
+    def source_line(food, t)
+      return fill(t["source"], "url" => @data["source"]["url"], "date" => t["source_date"]) unless food["source"] == "foodkeeper"
+
+      fill(t["source_foodkeeper"], "url" => @data["foodkeeper"]["url"], "date" => t["foodkeeper_date"])
     end
 
     def build(site, url, lang, id, data)
@@ -114,7 +165,8 @@ module FridgeBuddy
       {
         "fridge" => short_duration(row["fridge"], t),
         "freezer" => freezer_keyword ? { "number" => t["durations_short"][row["freezer"]], "unit" => "" } : short_duration(row["freezer"], t),
-        "freezer_keyword" => freezer_keyword
+        "freezer_keyword" => freezer_keyword,
+        "fridge_detail" => food.dig("answer_note", lang)
       }
     end
 
@@ -163,7 +215,7 @@ module FridgeBuddy
 
     def format_row(row, lang, t)
       fridge = duration(row.fetch("fridge"), t)
-      fridge = "#{fridge} #{t['or_use_by']}" if row["or_use_by"]
+      fridge = "#{fridge} #{t[row['unopened'] ? 'unopened_or_use_by' : 'or_use_by']}" if row["or_use_by"]
       keyword = t["durations"].key?(row.fetch("freezer"))
       {
         "variant" => row.dig("variant", lang),
