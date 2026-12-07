@@ -17,11 +17,6 @@ social_image: /assets/app-pages/fitnessstats-icon.png
 date_published: 2026-11-06
 date_modified: 2026-11-06
 date_modified_display: "6. November 2026"
-breadcrumbs:
-  - name: FitnessStats
-    url: /fitnessstats/
-  - name: Jahresrückblick
-    url: /fitnessstats/de/apple-watch-jahresrueckblick/
 related_links:
   - title: "FitnessStats"
     description: "Alle Statistiken, Routenkarten und Trophäen, die die App aus Apple Health macht (auf Englisch)."

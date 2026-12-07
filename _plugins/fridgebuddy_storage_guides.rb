@@ -5,7 +5,6 @@ module FridgeBuddy
     safe true
 
     LANGS = { "en" => "en-US", "fr" => "fr", "de" => "de" }.freeze
-    HOMES = { "en" => "/fridgebuddy/", "fr" => "/fridgebuddy/fr/", "de" => "/fridgebuddy/de/" }.freeze
 
     def generate(site)
       @data = site.data["fridgebuddy_storage"] or return
@@ -42,7 +41,6 @@ module FridgeBuddy
         "intro" => fill(t["intro"], vars.merge("freezer_sentence" => intro_freezer)),
         "storage_rows" => rows,
         "storage_category" => food["category"],
-        "breadcrumbs" => crumbs(lang, t) + [{ "name" => food["label"][lang], "url" => food_url(food, lang) }],
         "faq" => [
           { "question" => fill(t["faq_fridge_q"], vars), "answer" => fill(t["faq_fridge_a"], vars) },
           { "question" => fill(t["faq_freeze_q"], vars), "answer" => fill(freeze_answer, vars) }
@@ -73,7 +71,6 @@ module FridgeBuddy
         "meta_description" => t["hub_meta"],
         "intro" => t["hub_intro"],
         "storage_groups" => groups,
-        "breadcrumbs" => crumbs(lang, t),
         "related_links" => [
           { "title" => t["related_tracker"], "description" => t["related_tracker_desc"], "url" => t["tracker_url"] }
         ],
@@ -141,10 +138,6 @@ module FridgeBuddy
       min, max, unit = match.captures
       singular, plural = t["units"].fetch(unit)
       { "number" => max ? "#{min}–#{max}" : min, "unit" => (max || min).to_i == 1 ? singular : plural }
-    end
-
-    def crumbs(lang, t)
-      [{ "name" => "FridgeBuddy", "url" => HOMES[lang] }, { "name" => t["hub_crumb"], "url" => @data["hubs"][lang] }]
     end
 
     def food_url(food, lang)

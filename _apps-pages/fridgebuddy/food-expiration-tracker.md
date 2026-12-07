@@ -12,11 +12,6 @@ ios_app_id: 1500190823
 app_name: FridgeBuddy
 app_icon: /assets/app-pages/fridgebuddy-icon.png
 social_image: /assets/app-pages/fridgebuddy-icon.png
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/
-  - name: Food expiration tracker
-    url: /fridgebuddy/food-expiration-tracker/
 related_links:
   - title: "Food storage chart"
     description: "How long meat, fish, eggs and leftovers keep in the fridge and freezer."

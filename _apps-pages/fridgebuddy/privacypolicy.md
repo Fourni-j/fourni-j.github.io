@@ -15,11 +15,6 @@ hreflang:
   en: /fridgebuddy/privacypolicy
   fr: /fridgebuddy/fr/confidentialite/
   de: /fridgebuddy/de/datenschutz/
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/
-  - name: Privacy Policy
-    url: /fridgebuddy/privacypolicy
 ---
 
 **Last updated:** November 5, 2026

@@ -22,11 +22,6 @@ hide_hero_cta: true
 date_published: 2026-08-30
 date_modified: 2026-08-30
 date_modified_display: "30. August 2026"
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/de/
-  - name: Verschwendungs-Rechner
-    url: /fridgebuddy/de/lebensmittelverschwendung-rechner/
 related_links:
   - title: "MHD-Tracker"
     description: "Verwandeln Sie Daten in Erinnerungen, solange noch Zeit zum Handeln bleibt."

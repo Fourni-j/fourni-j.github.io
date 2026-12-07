@@ -20,11 +20,6 @@ social_image: /assets/app-pages/fridgebuddy-icon.png
 date_published: 2026-08-30
 date_modified: 2026-08-30
 date_modified_display: "30. August 2026"
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/de/
-  - name: MHD-Tracker
-    url: /fridgebuddy/de/mhd-tracker/
 related_links:
   - title: "Haltbarkeitstabelle"
     description: "Wie lange Fleisch, Fisch, Eier und Essensreste im Kühlschrank und Gefrierschrank halten."

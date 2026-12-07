@@ -12,11 +12,6 @@ ios_app_id: 1500190823
 app_name: FridgeBuddy
 app_icon: /assets/app-pages/fridgebuddy-icon.png
 social_image: /assets/app-pages/fridgebuddy-icon.png
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/
-  - name: Pantry inventory app
-    url: /fridgebuddy/pantry-inventory-app/
 related_links:
   - title: "Food expiration tracker"
     description: "Turn package dates into reminders and a use-first list."

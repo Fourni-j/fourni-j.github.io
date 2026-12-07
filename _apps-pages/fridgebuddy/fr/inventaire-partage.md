@@ -20,11 +20,6 @@ social_image: /assets/app-pages/fridgebuddy-icon.png
 date_published: 2026-08-30
 date_modified: 2026-08-30
 date_modified_display: "30 août 2026"
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/fr/
-  - name: Inventaire partagé
-    url: /fridgebuddy/fr/inventaire-partage/
 related_links:
   - title: "Suivi des dates de péremption"
     description: "Des rappels qui arrivent pendant qu'il est encore temps d'agir."

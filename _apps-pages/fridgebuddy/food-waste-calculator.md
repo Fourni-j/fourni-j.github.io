@@ -14,11 +14,6 @@ app_icon: /assets/app-pages/fridgebuddy-icon.png
 social_image: /assets/app-pages/fridgebuddy-icon.png
 calculator_script: /assets/js/food-waste-calculator.js
 hide_hero_cta: true
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/
-  - name: Food-waste calculator
-    url: /fridgebuddy/food-waste-calculator/
 related_links:
   - title: "Food expiration tracker"
     description: "Turn dates into reminders while there is time to act."

@@ -17,11 +17,6 @@ app_icon: /assets/app-pages/fridgebuddy-icon.png
 hide_hero_cta: true
 date_modified: 2026-11-05
 date_modified_display: "5 novembre 2026"
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/fr/
-  - name: Politique de confidentialité
-    url: /fridgebuddy/fr/confidentialite/
 ---
 
 **Dernière mise à jour :** 5 novembre 2026

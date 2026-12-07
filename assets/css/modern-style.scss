@@ -339,32 +339,6 @@ $modern-breakpoint-xl: 1280px;
     }
 }
 
-.modern-breadcrumb {
-    display: flex;
-    align-items: center;
-    font-size: $modern-font-size-sm;
-    color: $modern-text-light;
-}
-
-.modern-breadcrumb-link {
-    color: $modern-primary-color;
-    text-decoration: none;
-    transition: color 0.2s ease;
-    
-    &:hover {
-        color: $modern-primary-hover;
-    }
-}
-
-.modern-breadcrumb-separator {
-    margin: 0 $modern-spacing-2;
-    color: $modern-text-muted;
-}
-
-.modern-breadcrumb-current {
-    color: $modern-text-dark;
-}
-
 // Main content
 .modern-main {
     flex: 1;

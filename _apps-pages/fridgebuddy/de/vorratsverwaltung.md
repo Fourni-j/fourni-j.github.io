@@ -20,11 +20,6 @@ social_image: /assets/app-pages/fridgebuddy-icon.png
 date_published: 2026-08-30
 date_modified: 2026-08-30
 date_modified_display: "30. August 2026"
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/de/
-  - name: Vorratsverwaltung
-    url: /fridgebuddy/de/vorratsverwaltung/
 related_links:
   - title: "MHD-Tracker"
     description: "Verwandeln Sie aufgedruckte Daten in nützliche Erinnerungen."

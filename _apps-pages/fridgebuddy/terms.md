@@ -15,11 +15,6 @@ hreflang:
   en: /fridgebuddy/terms
   fr: /fridgebuddy/fr/conditions/
   de: /fridgebuddy/de/nutzungsbedingungen/
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/
-  - name: Terms of Use
-    url: /fridgebuddy/terms
 ---
 
 **Last updated:** August 31, 2026

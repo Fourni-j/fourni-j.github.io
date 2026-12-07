@@ -29,11 +29,6 @@
         <div class="modern-page-content">
             <div class="modern-container">
                 <article class="modern-article">
-                    {% if page.breadcrumbs %}
-                    <nav class="modern-breadcrumb" aria-label="Breadcrumb">
-                        {% for crumb in page.breadcrumbs %}{% if forloop.last %}<span class="modern-breadcrumb-current" aria-current="page">{{ crumb.name }}</span>{% else %}<a class="modern-breadcrumb-link" href="{{ crumb.url }}">{{ crumb.name }}</a><span class="modern-breadcrumb-separator" aria-hidden="true">/</span>{% endif %}{% endfor %}
-                    </nav>
-                    {% endif %}
                     <h1 class="modern-page-title">{{ page.title }}</h1>
                     {% if page.date_modified %}
                     <p class="fs-page-byline">{{ t.byline_prefix }} <a href="{{ '/' | relative_url }}">Charles-Adrien Fournier</a>, {{ t.byline_role }} · {{ t.byline_updated }} <time datetime="{{ page.date_modified | date: '%Y-%m-%d' }}">{% if page.date_modified_display %}{{ page.date_modified_display }}{% else %}{{ page.date_modified | date: "%B %-d, %Y" }}{% endif %}</time></p>
@@ -173,10 +168,6 @@
             .fs-recap-gallery .post-phone-figure {
                 width: 100%;
             }
-        }
-
-        .modern-breadcrumb {
-            margin-bottom: 16px;
         }
 
         .fs-page-byline {

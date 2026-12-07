@@ -20,11 +20,6 @@ social_image: /assets/app-pages/fridgebuddy-icon.png
 date_published: 2026-08-30
 date_modified: 2026-08-30
 date_modified_display: "30 août 2026"
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/fr/
-  - name: Inventaire de cuisine
-    url: /fridgebuddy/fr/inventaire-cuisine/
 related_links:
   - title: "Suivi des dates de péremption"
     description: "Transformez les dates imprimées en rappels utiles."

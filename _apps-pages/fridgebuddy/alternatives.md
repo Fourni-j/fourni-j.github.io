@@ -12,11 +12,6 @@ ios_app_id: 1500190823
 app_name: FridgeBuddy
 app_icon: /assets/app-pages/fridgebuddy-icon.png
 social_image: /assets/app-pages/fridgebuddy-icon.png
-breadcrumbs:
-  - name: FridgeBuddy
-    url: /fridgebuddy/
-  - name: Compare pantry apps
-    url: /fridgebuddy/alternatives/
 related_links:
   - title: "Pantry inventory guide"
     description: "Build an inventory that remains useful after setup."
