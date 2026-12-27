@@ -2,168 +2,100 @@
 layout: fitnessstats-page
 permalink: /fitnessstats/fr/bilan-annuel-apple-watch/
 lang: fr
-title: "Bilan Apple Watch 2026 : voir son année sportive"
-page_title: "Bilan Apple Watch 2026 : votre année sportive | FitnessStats"
-meta_description: "Pas de bilan annuel Apple Watch chez Apple ? Revoyez vos séances, kilomètres, dénivelé et séries de 2026 avec FitnessStats, gratuit jusqu'au 31 janvier."
-intro: "Apple ne propose pas de bilan annuel pour l'Apple Watch : l'app Forme n'a pas de « Wrapped ». Vous pouvez reconstituer quelques chiffres dans Santé et Forme, ou laisser FitnessStats transformer les entraînements déjà enregistrés dans Apple Santé en une histoire de deux minutes sur votre année 2026. Le récap 2026 est gratuit jusqu'au 31 janvier 2027."
-cta_text: "Revivez votre année 2026 en deux minutes."
-extra_css:
-  - /assets/css/post-demos.css
-extra_js:
-  - /assets/js/post-demos.js
+ct: guide-recap
+title: "Comment obtenir votre récap 2026 avec l’Apple Watch"
+page_title: "Bilan Apple Watch 2026 : obtenir le récap de votre année"
+meta_description: "Apple ne propose pas de bilan annuel pour l’Apple Watch. Retrouvez vos totaux 2026, votre meilleur mois et votre plus longue série avec vos séances déjà enregistrées."
+intro: "Apple ne propose pas de bilan annuel pour l’Apple Watch. Mais toutes vos séances sont restées dans Apple Santé, sur votre iPhone, et cela suffit pour en faire un. FitnessStats s’en charge en deux minutes, et votre récap 2026 est gratuit jusqu’au 31 janvier 2027."
+cta_title: "Votre année 2026 est déjà enregistrée."
+cta_text: "Autorisez Apple Santé et regardez-la défiler. Le récap de l’année est gratuit."
+hero_shot:
+  image: distance-fr.webp
+  video: recap-fr.mp4
+  alt: "Le récap d’une année d’exemple, carte après carte"
+  caption: "Lancer une année d’exemple"
+gallery:
+  - image: distance-fr.webp
+    alt: "Carte du récap avec la distance d’une année d’exemple, 1 482,7 km, soit environ 35 marathons"
+    caption: "La distance parcourue"
+  - image: elevation-fr.webp
+    alt: "Carte du récap avec le dénivelé d’une année d’exemple, 17 905 m, soit environ 3,7 monts Blanc"
+    caption: "Tout ce que vous avez grimpé"
+  - image: standout-fr.webp
+    alt: "Carte du récap avec la séance la plus longue, la plus lointaine et la plus grosse ascension d’une année d’exemple"
+    caption: "Les jours qui sortent du lot"
+  - image: summary-fr.webp
+    alt: "Dernière carte du récap : 118 entraînements, 123h 50min, 1 482,7 km, 62 364 kcal, 17 905 m et une meilleure série de 7 jours"
+    caption: "La carte à partager"
 ios_app_id: 6445907634
 app_name: FitnessStats
-social_image: /assets/app-pages/fitnessstats-icon.png
 date_published: 2026-11-06
-date_modified: 2026-11-06
-date_modified_display: "6 novembre 2026"
+date_modified: 2026-12-27
+date_modified_display: "27 décembre 2026"
 related_links:
+  - title: "Bilan annuel Strava sans abonnement"
+    description: "Ce que Strava montre gratuitement, et ce qu’Apple Santé peut ajouter."
+    url: /fitnessstats/fr/bilan-annuel-strava/
+  - title: "Bilan annuel Garmin sans Connect+"
+    description: "Vos totaux de l’année, et ce qui arrive sur votre iPhone."
+    url: /fitnessstats/fr/bilan-annuel-garmin/
   - title: "FitnessStats"
-    description: "Toutes les statistiques, cartes de tracés et trophées que l'app tire d'Apple Santé (en anglais)."
-    url: /fitnessstats/
-  - title: "FitnessStats 2.8 : partagez vos entraînements"
-    description: "Transformer une séance en image ou en vidéo où le tracé se dessine tout seul (en anglais)."
-    url: /fitnessstats-2-8
-  - title: "Sorties vélo autour de Paris"
-    description: "Les boucles gravel que je roule autour de Paris (en anglais)."
-    url: /rides/
+    description: "Toutes vos séances, ça donne quoi ?"
+    url: /fitnessstats/fr/
 faq:
-  - question: "L'Apple Watch a-t-elle un Wrapped ou un bilan annuel ?"
-    answer: "Pas de la part d'Apple. Santé et Forme affichent des graphiques, des tendances et des récompenses, mais aucun récapitulatif de votre année. Les apps qui lisent Apple Santé, comme FitnessStats, comblent ce manque."
-  - question: "Le bilan annuel de FitnessStats est-il gratuit ?"
-    answer: "Oui pour 2026. Le récap de l'année en cours est gratuit, et celui de 2026 le reste jusqu'au 31 janvier 2027. Les récaps des années précédentes font partie de FitnessStats Premium, un achat unique."
-  - question: "Faut-il une Apple Watch ?"
-    answer: "Non. FitnessStats lit les entraînements enregistrés dans Apple Santé : les séances enregistrées avec une app iPhone, une montre Garmin ou un autre appareil comptent dès qu'elles arrivent dans Santé. L'app fonctionne sur iPhone."
-  - question: "Est-ce que ça marche avec Strava ou Garmin ?"
-    answer: "Oui, tant que Strava ou Garmin Connect enregistre vos activités dans Apple Santé. FitnessStats lit Apple Santé, pas ces services directement."
+  - question: "Existe-t-il un Wrapped de l’Apple Watch ?"
+    answer: "Pas chez Apple. Santé affiche des graphiques, Forme des tendances et des récompenses, mais aucune des deux ne raconte votre année. Une app qui lit Apple Santé, comme FitnessStats, peut le faire."
+  - question: "Le récap de FitnessStats est-il gratuit ?"
+    answer: "Oui pour l’année en cours. Votre récap 2026 reste gratuit jusqu’au 31 janvier 2027. Les récaps des années précédentes font partie de FitnessStats Premium, un achat unique."
+  - question: "Puis-je voir 2025 ou les années d’avant ?"
+    answer: "Oui, si ces séances sont encore dans Apple Santé. FitnessStats retrouve chaque année qu’elle peut lire. Les années passées font partie de Premium."
+  - question: "Je viens d’installer l’app. Est-ce trop tard pour 2026 ?"
+    answer: "Non. FitnessStats n’enregistre rien elle-même : elle lit les séances que votre Apple Watch a gardées toute l’année."
   - question: "Mes données de santé quittent-elles mon iPhone ?"
-    answer: "Non. FitnessStats construit le récap sur votre iPhone et ne téléverse ni ne partage vos données Apple Santé."
-  - question: "Quand puis-je voir mon récap 2026 ?"
-    answer: "À tout moment, avec le bouton Récap du tableau de bord. À partir du 1er décembre, une carte du tableau de bord vous le propose, et en janvier elle couvre votre année complète."
+    answer: "Non. Le récap est construit sur votre iPhone, et FitnessStats n’envoie pas vos données Apple Santé. Rien ne sort de l’app tant que vous ne le partagez pas."
 hreflang:
   en: /fitnessstats/apple-watch-year-in-review/
   fr: /fitnessstats/fr/bilan-annuel-apple-watch/
   de: /fitnessstats/de/apple-watch-jahresrueckblick/
 ---
 
-{% assign media = '/assets/images/fitnessstats/year-in-review/' | relative_url %}
-<figure class="post-phone-figure fs-hero-demo">
-    <div class="post-phone">
-        <div class="post-phone-screen">
-            <video src="{{ media }}recap-fr.mp4" poster="{{ media }}distance-fr.webp" data-still="11.4" width="600" height="1304" autoplay muted loop playsinline preload="metadata" aria-label="Enregistrement d'écran de FitnessStats : un récap 2025 d'exemple qui défile carte par carte, de Ton année en mouvement et des séances de chaque mois à la distance, aux calories, au dénivelé, aux activités préférées, à la plus longue série, aux séances marquantes et à la carte résumé."></video>
-        </div>
-        {% include post-demo-toggle.html %}
-    </div>
-    <figcaption>Le récap d'une année d'exemple, en accéléré (× 1,5).</figcaption>
-</figure>
+## Votre récap, étape par étape
 
-## Ce que Santé et Forme montrent déjà
+1. Installez [FitnessStats](/fitnessstats/fr/) sur votre iPhone et autorisez l’app à lire vos entraînements dans Apple Santé.
+2. En décembre et en janvier, votre année vous attend en haut du tableau de bord. Le reste du temps, ouvrez **Récap** et choisissez 2026.
+3. Touchez l’écran pour passer d’une carte à l’autre.
+4. Sur la dernière, partagez votre année avec vos amis ou en story.
 
-Les apps d'Apple gardent chaque entraînement enregistré par votre Apple Watch, mais elles ne racontent pas votre année.
+Pas besoin d’avoir utilisé l’app pendant l’année : votre montre a déjà tout enregistré.
 
-- **Santé** affiche chaque donnée séparément. Ouvrez les pas, la distance de marche et de course ou l'énergie active, choisissez **A**, et vous obtenez douze mois sous forme de graphique, surtout en moyennes par jour plutôt qu'en totaux sur l'année.
-- **Forme** compare vos 90 derniers jours à l'année écoulée dans **Tendances**, garde vos badges dans **Récompenses** et liste chaque séance dans votre historique.
+## À quoi ressemble votre année
 
-Ce que vous ne trouverez pas, c'est l'année entière au même endroit : combien de séances, combien d'heures d'entraînement, quelle distance dans chaque sport, votre meilleur mois, votre plus longue série et vos séances marquantes. Tout additionner à la main, c'est faire défiler des centaines d'entraînements.
+Vous voyez combien de séances vous avez faites et sur combien de jours, vos heures, votre distance, vos calories et votre dénivelé, mois par mois. Viennent ensuite les sports que vous avez le plus pratiqués, votre plus longue série, et les séances dont vous vous souviendrez : la plus longue, la plus lointaine, celle qui a le plus grimpé.
 
-## Votre année 2026 en deux minutes
+{% include fitnessstats-shots.html shots=page.gallery %}
 
-FitnessStats lit les entraînements présents dans Apple Santé, qu'ils viennent de votre Apple Watch ou d'une autre app, et construit votre récap sur votre iPhone.
+## Et avec les apps d’Apple ?
 
-1. Installez [FitnessStats](/fitnessstats/) et autorisez l'app à lire vos entraînements dans Apple Santé.
-2. Du 1er décembre au 31 janvier, votre année apparaît sous forme de carte dans le tableau de bord : **Ton année jusqu'ici** en décembre, **Le récap de ton année** en janvier. Le reste de l'année, touchez **Récap** dans la barre d'outils du tableau de bord et choisissez une année.
-3. Touchez l'écran pour passer d'une carte à l'autre.
+En partie. Santé et Forme ont tout, mais en morceaux.
 
-L'histoire comprend :
+- **Dans Santé**, ouvrez la distance de marche et de course ou l’énergie active, puis choisissez **A**. Vous obtenez douze mois sur un graphique, surtout en moyennes par jour plutôt qu’en total de l’année.
+- **Dans Forme**, Tendances compare vos 90 derniers jours à l’année écoulée, Récompenses garde vos badges, et votre historique liste chaque séance.
 
-- **Ton année en mouvement** : vos séances et le nombre de jours où vous avez bougé.
-- **Entraînements**, mois par mois, avec votre meilleur mois de l'année.
-- **Temps total** : vos heures d'effort, mois par mois.
-- **Distance** : les kilomètres dans vos jambes, comparés à des marathons, à des tours de Central Park ou à des tours de la Terre.
-- **Énergie brûlée** : les calories actives de toutes vos séances, comptées en grandes pizzas.
-- **Dénivelé** : tout ce que vous avez grimpé, compté en tours Eiffel, en monts Blanc ou en Everest.
-- **Activités préférées** : les sports que vous avez pratiqués le plus souvent.
-- **Ta plus longue série** : le plus grand nombre de jours d'affilée avec une séance, et le nombre de jours actifs dans l'année.
-- **Séances marquantes** : votre séance la plus longue, la plus lointaine et celle qui a le plus grimpé.
-- **Zones de fréquence cardiaque** : où se situait votre effort, pour les séances enregistrées avec la fréquence cardiaque sous iOS 27.
-- **C'est dans la boîte** : une carte qui résume les chiffres de votre année.
+Il manque l’addition : combien de séances, combien d’heures, quelle distance en tout, quel meilleur mois. À la main, il faut remonter toute l’année avec une calculatrice.
 
-<div class="fs-recap-gallery">
-<figure class="post-phone-figure">
-    <div class="post-phone">
-        <div class="post-phone-screen">
-            <img src="{{ media }}distance-fr.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Carte du récap Des kilomètres dans les jambes : 1 482,7 km, soit environ 35 marathons.">
-        </div>
-    </div>
-    <figcaption>La distance, en marathons</figcaption>
-</figure>
-<figure class="post-phone-figure">
-    <div class="post-phone">
-        <div class="post-phone-screen">
-            <img src="{{ media }}energy-fr.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Carte du récap Énergie brûlée : 62 364 kcal, soit environ 26 grandes pizzas.">
-        </div>
-    </div>
-    <figcaption>Les calories, en grandes pizzas</figcaption>
-</figure>
-<figure class="post-phone-figure">
-    <div class="post-phone">
-        <div class="post-phone-screen">
-            <img src="{{ media }}elevation-fr.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Carte du récap Tu as grimpé : 17 905 m, soit environ 3,7 monts Blanc.">
-        </div>
-    </div>
-    <figcaption>Le dénivelé, en monts Blanc</figcaption>
-</figure>
-<figure class="post-phone-figure">
-    <div class="post-phone">
-        <div class="post-phone-screen">
-            <img src="{{ media }}standout-fr.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Carte du récap Séances marquantes : séance la plus longue 1h 34min, plus longue distance 54,7 km, plus grosse ascension 394 m.">
-        </div>
-    </div>
-    <figcaption>Vos séances marquantes</figcaption>
-</figure>
-</div>
+## S’il manque quelque chose
 
-<div class="post-feature">
-<div class="post-feature-copy" markdown="1">
-## Partager votre année
+FitnessStats compte ce qui se trouve dans Apple Santé. C’est donc là qu’il faut regarder.
 
-La dernière carte est faite pour être partagée. Touchez **Partager ton récap** pour publier votre année en story Instagram ou l'envoyer à vos amis.
+- **Les séances d’une autre app** n’apparaissent que si cette app les enregistre dans Apple Santé. Voyez comment faire avec [Strava](/fitnessstats/fr/bilan-annuel-strava/) et [Garmin](/fitnessstats/fr/bilan-annuel-garmin/).
+- **Un total trop élevé** peut venir d’une même séance enregistrée deux fois, par votre montre et par une autre app. FitnessStats compte chaque séance présente dans Santé : n’en gardez qu’une des deux.
+- **Une année qui commence tard** : sous iOS 27, vous pouvez autoriser une app à ne lire que vos données récentes. Le récap commence alors à cette date, et l’indique.
+- **Pas de zones cardiaques** : elles demandent des séances enregistrées avec la fréquence cardiaque sous iOS 27.
 
-Pour aller plus loin, ouvrez votre séance préférée de l'année et partagez-la seule, en image ou en vidéo où votre tracé se dessine tout seul sur une carte ou une vue satellite.
-</div>
-<figure class="post-phone-figure">
-    <div class="post-phone">
-        <div class="post-phone-screen">
-            <img src="{{ media }}summary-fr.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Carte résumé du récap C'est dans la boîte : 118 entraînements, 123h 50min, 1 482,7 km, 62 364 kcal, 17 905 m et 7 jours de meilleure série, avec le bouton Partager ton récap.">
-        </div>
-    </div>
-    <figcaption>La carte résumé, prête pour votre story.</figcaption>
-</figure>
-</div>
+## Interroger votre assistant IA sur votre année
 
-## Aller plus loin : les années passées et une analyse par l'IA
+Pour un deuxième regard, **Exporter vers une IA**, dans votre profil, copie un résumé de vos séances avec une question toute prête. Collez-le dans votre assistant IA et demandez-lui ce qui a changé entre la première et la deuxième moitié de l’année. FitnessStats n’envoie rien d’elle-même. Les périodes récentes, comme les 90 derniers jours, s’exportent gratuitement ; une année entière fait partie de Premium.
 
-Votre récap 2026 est gratuit. Si Apple Santé contient des entraînements plus anciens, l'histoire se termine en montrant combien vous attendent dans les années précédentes. **FitnessStats Premium**, un achat unique, débloque le récap de chaque année.
+## Qui fait cette app
 
-Vous pouvez aussi confier votre année à ChatGPT, Claude ou Gemini. **Exporter vers une IA**, dans votre profil, copie un résumé de vos entraînements avec une demande toute prête : une analyse de vos progrès, un avis franc sur votre entraînement ou un plan sur 4 semaines. Vous le collez dans l'assistant de votre choix, et FitnessStats n'envoie rien de lui-même. Exporter une année entière fait partie de Premium ; les périodes récentes, comme les 90 derniers jours, sont gratuites.
-
-Deux questions à poser une fois le texte collé :
-
-- « Compare la première et la deuxième moitié de mon année. Qu'est-ce qui a changé ? »
-- « D'après cette année, sur quoi devrais-je me concentrer en 2027 ? »
-
-## Si votre récap semble incomplet
-
-FitnessStats compte ce qui se trouve dans Apple Santé, et la plupart des trous viennent de là :
-
-- **Séances d'autres apps** : Strava, Garmin Connect, Zwift et les apps similaires n'apparaissent que si elles enregistrent vos séances dans Apple Santé. Vérifiez le réglage Santé de chacune.
-- **Pas de zones cardiaques** : la carte des zones n'apparaît que si vos séances ont été enregistrées avec la fréquence cardiaque sous iOS 27.
-- **Historique Santé limité** : sous iOS 27, vous pouvez autoriser une app à ne lire que vos données Santé récentes. FitnessStats construit alors le récap à partir de cette date et l'indique (« D'après les entraînements depuis le… »). Les jours d'avant sont inconnus et ne comptent pas comme des jours de repos.
-
-## Vos données de santé restent sur votre iPhone
-
-FitnessStats traite vos entraînements sur votre iPhone. L'app ne téléverse ni ne partage vos données Apple Santé, et il n'y a aucun fichier d'export à envoyer où que ce soit. Le récap est construit à partir de données qui se trouvent déjà sur votre téléphone.
-
-## Un mot du développeur
-
-Je suis Charles-Adrien et je développe FitnessStats seul, à Paris. Je roule surtout en gravel autour de la ville, et mes boucles préférées sont sur ma [page de sorties vélo](/rides/). C'est avec le récap que je revois ma propre année de vélo.
+Je suis Charles-Adrien et je développe FitnessStats seul, à Paris. Je roule surtout en gravel autour de la ville : mes boucles préférées sont sur ma [page de sorties vélo](/rides/) (en anglais). C’est avec le récap que je revois ma propre année.

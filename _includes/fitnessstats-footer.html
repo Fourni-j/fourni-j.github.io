@@ -1,7 +1,8 @@
 <footer class="fs-footer">
     <div class="fs-wrap">
         <nav aria-label="FitnessStats">
-            {% for link in t.nav %}<a href="{{ link.url | relative_url }}">{{ link.text }}</a>{% endfor %}
+            {% for link in t.nav %}<a href="{{ link.url | relative_url }}">{{ link.text }}</a>{% endfor %}{% for link in t.guides %}
+            <a href="{{ link.url | relative_url }}">{{ link.text }}</a>{% endfor %}
             <a href="{{ t.footer_privacy_url | relative_url }}">{{ t.footer_privacy }}</a>
             <a href="{{ t.footer_terms_url | relative_url }}">{{ t.footer_terms }}</a>
             <a href="mailto:feedback@cafournier.com">{{ t.footer_support }}</a>

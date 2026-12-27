@@ -1,17 +1,15 @@
-{% assign fs_lang = 'en' %}{% if page.lang contains 'fr' %}{% assign fs_lang = 'fr' %}{% elsif page.lang contains 'de' %}{% assign fs_lang = 'de' %}{% endif %}
-{% assign t = site.data.fitnessstats_i18n[fs_lang] %}
-{% assign app = site.data.fitnessstats %}
 {% assign meta_title = page.page_title | default: page.title %}
 {% assign meta_description = page.meta_description | default: page.intro %}
 {% assign canonical_path = page.canonical_path | default: page.url %}
 {% assign canonical_url = canonical_path | absolute_url %}
-{% assign social_image_path = page.social_image | default: app.icon %}
+{% assign social_image_path = page.social_image | default: '/assets/fitnessstats/icon.png' %}
 {% assign social_image_url = social_image_path | absolute_url %}
 {% assign app_home_url = '/fitnessstats/' | absolute_url %}
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="color-scheme" content="light dark">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#000000">
 
     <title>{{ meta_title | escape }}</title>
     <meta name="description" content="{{ meta_description | strip_html | strip_newlines | escape }}">
@@ -44,23 +42,14 @@
     <meta name="twitter:image" content="{{ social_image_url }}">
     <meta name="twitter:image:alt" content="{{ t.icon_alt | escape }}">
 
-    <meta name="apple-itunes-app" content="app-id={{ page.ios_app_id | default: 6445907634 }}, affiliate-data={{ t.app_store_url | split: '?' | last | escape }}">
-    <link rel="icon" type="image/png" sizes="512x512" href="{{ app.icon | relative_url }}">
-    <link rel="apple-touch-icon" href="{{ app.icon | relative_url }}">
+    <meta name="apple-itunes-app" content="app-id={{ page.ios_app_id | default: 6445907634 }}, affiliate-data={% assign ct_banner = ct | append: '-banner' %}{{ t.app_store_url | replace: 'ct=cafournier', ct_banner | split: '?' | last | escape }}">
+    <link rel="icon" type="image/png" sizes="512x512" href="{{ '/assets/fitnessstats/icon.png' | relative_url }}">
+    <link rel="apple-touch-icon" href="{{ '/assets/fitnessstats/icon.png' | relative_url }}">
 
-    {% include app-fonts.html %}
-    <link rel="stylesheet" href="{{ '/assets/css/modern-style.css' | relative_url }}">
-    <link rel="stylesheet" href="{{ '/assets/css/fridgebuddy-components.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-    {% for stylesheet in page.extra_css %}<link rel="stylesheet" href="{{ stylesheet | relative_url }}">
-    {% endfor %}
-    <style>
-        /* FitnessStats accent on the shared app styles, as on the landing page. */
-        .fs-page { --modern-primary: #d81f45; }
-        .fs-page.dark-theme { --modern-primary: #ff6b81; }
-        @media (prefers-color-scheme: dark) {
-            .fs-page:not(.light-theme) { --modern-primary: #ff6b81; }
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/fitnessstats.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
     <script type="application/ld+json">
     {

@@ -8,6 +8,10 @@ meta_description: See what your Apple Watch workouts add up to. A yearly Recap t
   no account.
 ios_app_id: 6445907634
 app_name: FitnessStats
+hreflang:
+  en: /fitnessstats/
+  fr: /fitnessstats/fr/
+  de: /fitnessstats/de/
 
 hero_title: See what your workouts add up to.
 hero_lead: Your watch records every one of them, then leaves them in a list. FitnessStats

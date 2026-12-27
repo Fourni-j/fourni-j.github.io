@@ -9,7 +9,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{{ '/assets/css/modern-style.css' | relative_url }}">
+    {% if page.url == '/' %}<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75,800&display=swap" rel="stylesheet">
+    {% endif %}    <link rel="stylesheet" href="{{ '/assets/css/modern-style.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/home.css' | relative_url }}">
     {% if page.layout == 'post' or page.layout == 'page' %}
     <link rel="stylesheet" href="{{ '/assets/css/content.css' | relative_url }}">

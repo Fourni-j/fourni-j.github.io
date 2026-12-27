@@ -1,6 +1,6 @@
 # Shared strings for the FitnessStats guide pages (_layouts/fitnessstats-page.html).
 # Download links use the App Store Connect campaign `cafournier`, like the landing page.
-# The landing page, the privacy policy and the terms of use exist in English only, so every language links to them.
+# The privacy policy and the terms of use exist in English only, so every language links to them.
 # `nav` is the header of every FitnessStats page, the landing page included: pages only, no anchors.
 en:
   home_url: "/fitnessstats/"
@@ -10,6 +10,11 @@ en:
     url: "/fitnessstats/apple-watch-year-in-review/"
   - text: What's new
     url: "/fitnessstats-2-8"
+  guides:
+  - text: Strava year in review
+    url: "/fitnessstats/strava-year-in-review/"
+  - text: Garmin year in review
+    url: "/fitnessstats/garmin-year-in-review/"
   download_alt: Download FitnessStats on the App Store
   byline_prefix: By
   byline_role: iOS developer and creator of FitnessStats
@@ -38,13 +43,18 @@ en:
     elevation: Elevation
   months: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
 fr:
-  home_url: "/fitnessstats/"
+  home_url: "/fitnessstats/fr/"
   app_store_url: "https://apps.apple.com/fr/app/id6445907634?pt=2162580&ct=cafournier&mt=8"
   nav:
   - text: Bilan annuel
     url: "/fitnessstats/fr/bilan-annuel-apple-watch/"
   - text: Nouveautés
     url: "/fitnessstats-2-8"
+  guides:
+  - text: Bilan annuel Strava
+    url: "/fitnessstats/fr/bilan-annuel-strava/"
+  - text: Bilan annuel Garmin
+    url: "/fitnessstats/fr/bilan-annuel-garmin/"
   download_alt: Télécharger FitnessStats sur l'App Store
   byline_prefix: Par
   byline_role: développeur iOS et créateur de FitnessStats
@@ -61,14 +71,30 @@ fr:
   home_aria: Accueil FitnessStats
   icon_alt: Icône de l’application FitnessStats
   language_label: Langue
+  skip: Aller au contenu
+  sample: Données d’exemple
+  play: "Lire la vidéo"
+  pause: "Mettre la vidéo en pause"
+  metrics_label: Mesure affichée sur le cadran
+  metrics:
+    distance: Distance
+    duration: Durée
+    energy: Calories
+    elevation: Dénivelé
+  months: [janv., févr., mars, avr., mai, juin, juil., août, sept., oct., nov., déc.]
 de:
-  home_url: "/fitnessstats/"
+  home_url: "/fitnessstats/de/"
   app_store_url: "https://apps.apple.com/de/app/id6445907634?pt=2162580&ct=cafournier&mt=8"
   nav:
   - text: Jahresrückblick
     url: "/fitnessstats/de/apple-watch-jahresrueckblick/"
   - text: Neuigkeiten
     url: "/fitnessstats-2-8"
+  guides:
+  - text: Strava-Jahresrückblick
+    url: "/fitnessstats/de/strava-jahresrueckblick/"
+  - text: Garmin-Jahresrückblick
+    url: "/fitnessstats/de/garmin-jahresrueckblick/"
   download_alt: FitnessStats im App Store laden
   byline_prefix: Von
   byline_role: iOS-Entwickler und Macher von FitnessStats
@@ -85,3 +111,14 @@ de:
   home_aria: FitnessStats-Startseite
   icon_alt: FitnessStats-App-Symbol
   language_label: Sprache
+  skip: Zum Inhalt
+  sample: Beispieldaten
+  play: "Video abspielen"
+  pause: "Video anhalten"
+  metrics_label: Angezeigter Wert
+  metrics:
+    distance: Distanz
+    duration: Dauer
+    energy: Kalorien
+    elevation: Anstieg
+  months: [Jan, Feb, Mär, Apr, Mai, Jun, Jul, Aug, Sep, Okt, Nov, Dez]

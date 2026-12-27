@@ -24,3 +24,17 @@ figures:
     energy: { value: "170,231", unit: "kcal" }
     elevation: { value: "70,709", unit: "ft" }
     years: ["2,068", "2,058", "2,106"]
+  fr:
+    workouts: "289 séances"
+    distance: { value: "3 390", unit: "km" }
+    duration: { value: "297", unit: "h" }
+    energy: { value: "170 231", unit: "kcal" }
+    elevation: { value: "21 552", unit: "m" }
+    years: ["3 329", "3 312", "3 390"]
+  de:
+    workouts: "289 Trainings"
+    distance: { value: "3.390", unit: "km" }
+    duration: { value: "297", unit: "h" }
+    energy: { value: "170.231", unit: "kcal" }
+    elevation: { value: "21.552", unit: "m" }
+    years: ["3.329", "3.312", "3.390"]

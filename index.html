@@ -25,6 +25,22 @@ description: "Discover iOS apps by Charles-Adrien Fournier, an independent devel
         <div class="home-section-heading">
             <h1 id="featured-title">Featured apps</h1>
         </div>
+        {% assign spotlight = site.data.home_apps.spotlight %}{% assign dial_year = site.data.fitnessstats_dial.years | last %}{% assign dial_figures = site.data.fitnessstats_dial.figures.en %}
+        <a class="home-spotlight" href="{{ spotlight.url | relative_url }}">
+            <div class="home-spotlight-copy">
+                <p class="home-spotlight-headline">{{ spotlight.headline | escape }}</p>
+                <p class="home-spotlight-text">{{ spotlight.text | escape }}</p>
+                <div class="home-spotlight-app">
+                    <img class="home-app-icon" src="{{ spotlight.icon | relative_url }}" width="64" height="64" alt="" decoding="async">
+                    <div class="home-app-copy"><h3>{{ spotlight.name | escape }}</h3><p>{{ spotlight.subtitle | escape }}</p></div>
+                    <span class="home-app-action">View app</span>
+                </div>
+            </div>
+            <div class="home-spotlight-dial">
+                {% include fitnessstats-dial.html rays=dial_year.distance %}
+                <p><strong>{{ dial_figures.distance.value }}<small> {{ dial_figures.distance.unit }}</small></strong><span>{{ dial_figures.workouts }}</span></p>
+            </div>
+        </a>
         <div class="home-featured-grid">
         {% for app in site.data.home_apps.featured %}
             <a class="home-feature-card home-feature-card--{{ app.slug }}" href="{{ app.url | relative_url }}">
