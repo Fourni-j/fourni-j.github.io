@@ -1,9 +1,6 @@
 ---
 layout: modern-app-default
 permalink: /Steed/
-privacypolicy: true
-terms: true
-changelog: false
 ios_app_id: 6790821040
 include_in_header: false
 app_name: Steed
@@ -11,7 +8,12 @@ app_icon: /assets/app-pages/steed-icon.png
 app_description: "Steed tracks bike component wear from your real rides and tells you when to rewax, replace, or service. Your data stays on your iPhone."
 page_title: "Steed — Bike maintenance that knows your mileage"
 show_rating: true
-show_support_link: true
+footer_links:
+  - text: Privacy Policy
+    url: privacypolicy.html
+  - text: Terms
+    url: terms.html
+footer_support: Support
 
 # Hero section
 show_hero: true

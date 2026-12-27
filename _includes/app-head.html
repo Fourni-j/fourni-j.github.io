@@ -1,40 +1,64 @@
-{% assign app_slug = page.url | split: '/' | slice: 1 | first %}
+{% comment %}
+The head of every app page. Titles, descriptions, canonical and sharing tags come from the page's front matter.
+
+  app        the app's data file: name, icon, app_id, color_scheme, theme_color; without it, the page's
+             or its app home's app_name and app_icon
+  strings    the page's strings, for an app that has several languages: adds robots, hreflang, locales,
+             the App Store banner and the large icons
+  type       Open Graph type; default: website
+  banner_ct  campaign token of the App Store banner, in place of the URL's `cafournier`
+  extras     include with what only this app needs: fonts, styles, structured data
+{% endcomment %}{% assign app_slug = page.url | split: '/' | slice: 1 | first %}
 {% assign app_home_path = app_slug | prepend: '_apps-pages/' | append: '/index.md' %}
 {% assign app_home = site.apps-pages | where: 'path', app_home_path | first %}
-{% assign app_name = page.app_name | default: app_home.app_name | default: app_slug %}
+{% assign app_name = include.app.name | default: page.app_name | default: app_home.app_name | default: app_slug %}
 {% capture fallback_title %}{% if page.title and page.title != 'Index' %}{{ page.title }} | {% endif %}{{ app_name }}{% endcapture %}
-{% assign meta_title = page.page_title | default: fallback_title %}
+{% assign meta_title = page.page_title | default: fallback_title | strip %}
 {% capture fallback_description %}{{ page.title | default: 'Information' }} for {{ app_name }}, an app by Charles-Adrien Fournier.{% endcapture %}
-{% assign meta_description = page.meta_description | default: page.app_description | default: page.description | default: page.hero_subtitle | default: fallback_description %}
+{% assign meta_description = page.meta_description | default: page.app_description | default: page.description | default: page.hero_subtitle | default: fallback_description | strip_html | strip_newlines | strip %}
 {% assign canonical_url = page.canonical_path | default: page.url | absolute_url %}
-{% assign app_icon = page.app_icon | default: app_home.app_icon %}
+{% assign app_icon = include.app.icon | default: page.app_icon | default: app_home.app_icon %}
 {% assign social_image = page.social_image | default: app_icon %}
+{% assign social_image_url = social_image | absolute_url %}
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% if include.app.color_scheme %}<meta name="color-scheme" content="{{ include.app.color_scheme }}">{% endif %}
+    {% if include.app.theme_color %}<meta name="theme-color" content="{{ include.app.theme_color }}">{% endif %}
 
-    <title class="pageTitle">{{ meta_title | strip | escape }}</title>
-    <meta name="description" content="{{ meta_description | strip_html | strip_newlines | strip | escape }}">
+    <title>{{ meta_title | escape }}</title>
+    <meta name="description" content="{{ meta_description | escape }}">
     <link rel="canonical" href="{{ canonical_url }}">
-    <meta property="og:type" content="website">
+
     <meta property="og:site_name" content="{{ app_name | escape }}">
-    <meta property="og:title" content="{{ meta_title | strip | escape }}">
-    <meta property="og:description" content="{{ meta_description | strip_html | strip_newlines | strip | escape }}">
+    <meta property="og:type" content="{{ include.type | default: 'website' }}">
+    <meta property="og:title" content="{{ meta_title | escape }}">
+    <meta property="og:description" content="{{ meta_description | escape }}">
     <meta property="og:url" content="{{ canonical_url }}">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="{{ meta_title | strip | escape }}">
-    <meta name="twitter:description" content="{{ meta_description | strip_html | strip_newlines | strip | escape }}">
-    {% if social_image %}
-    <meta property="og:image" content="{{ social_image | absolute_url }}">
-    <meta name="twitter:image" content="{{ social_image | absolute_url }}">
-    {% endif %}
-    <link rel="shortcut icon" href="{{ app_icon | default: site.favicon | relative_url }}">
+    <meta name="twitter:title" content="{{ meta_title | escape }}">
+    <meta name="twitter:description" content="{{ meta_description | escape }}">
+    {% if social_image %}<meta property="og:image" content="{{ social_image_url }}">
+    <meta name="twitter:image" content="{{ social_image_url }}">{% endif %}
 
-    {% if page.enable_smart_app_banner %}
-    <meta name="apple-itunes-app" content="app-id={{ page.ios_app_id }}">
-    {% endif %}
+    {% if include.strings %}<meta name="robots" content="{{ page.robots | default: 'index,follow,max-image-preview:large' }}">
+    <meta property="og:image:width" content="512">
+    <meta property="og:image:height" content="512">
+    <meta property="og:image:alt" content="{{ include.strings.icon_alt | escape }}">
+    <meta name="twitter:image:alt" content="{{ include.strings.icon_alt | escape }}">
+    {% assign og_locales = 'en:en_US,fr:fr_FR,de:de_DE' | split: ',' %}{% assign page_lang = page.lang | default: 'en' | slice: 0, 2 %}{% for pair in og_locales %}{% assign locale = pair | split: ':' %}{% assign locale_lang = locale[0] %}{% if locale_lang == page_lang %}<meta property="og:locale" content="{{ locale[1] }}">
+    {% elsif page.hreflang[locale_lang] %}<meta property="og:locale:alternate" content="{{ locale[1] }}">
+    {% endif %}{% endfor %}
+    {% if page.hreflang %}{% for pair in page.hreflang %}<link rel="alternate" hreflang="{{ pair[0] }}" href="{{ pair[1] | absolute_url }}">
+    {% endfor %}<link rel="alternate" hreflang="x-default" href="{{ page.hreflang.en | absolute_url }}">{% endif %}
+    {% assign banner_ct = include.banner_ct | default: 'cafournier' | prepend: 'ct=' %}<meta name="apple-itunes-app" content="app-id={{ include.app.app_id }}, affiliate-data={{ include.strings.app_store_url | split: '?' | last | replace: 'ct=cafournier', banner_ct | escape }}">
+    <link rel="icon" type="image/png" sizes="512x512" href="{{ app_icon | relative_url }}">
+    <link rel="apple-touch-icon" href="{{ app_icon | relative_url }}">
+    {% else %}{% if page.enable_smart_app_banner %}<meta name="apple-itunes-app" content="app-id={{ page.ios_app_id }}">{% endif %}
+    <link rel="shortcut icon" href="{{ app_icon | default: site.favicon | relative_url }}">{% endif %}
 
-    {% include app-fonts.html %}
-    <link href="{{ '/assets/css/modern-style.css' | relative_url }}" rel="stylesheet">
     <link rel="stylesheet" href="{{ '/assets/css/app-header.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    <link rel="stylesheet" href="{{ '/assets/css/app-footer.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    {% if include.extras %}{% include {{ include.extras }} %}{% else %}{% include app-fonts.html %}
+    <link rel="stylesheet" href="{{ '/assets/css/modern-style.css' | relative_url }}">{% endif %}
 </head>

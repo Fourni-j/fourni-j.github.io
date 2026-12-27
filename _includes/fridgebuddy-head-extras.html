@@ -1,0 +1,4 @@
+{% comment %}What only FridgeBuddy needs in app-head.html, which sets the variables used here.{% endcomment %}{% include app-fonts.html %}
+    <link rel="stylesheet" href="{{ '/assets/css/modern-style.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/fridgebuddy-components.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    {% include fridgebuddy-schema.html canonical_url=canonical_url meta_description=meta_description %}

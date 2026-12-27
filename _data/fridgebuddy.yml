@@ -9,3 +9,7 @@ rating_count: 215
 rating_url: "https://apps.apple.com/us/app/pantry-fridge-fridgebuddy/id1500190823"
 icon: /assets/app-pages/fridgebuddy-icon.png
 source: "https://itunes.apple.com/lookup?id=1500190823&country=us"
+# Used in the head of every page (_includes/app-head.html).
+name: FridgeBuddy
+app_id: 1500190823
+color_scheme: light dark

@@ -1,0 +1,109 @@
+{% comment %}What only FitnessStats needs in app-head.html, which sets the variables used here.{% endcomment %}{% assign app_id_url = '/fitnessstats/' | absolute_url %}
+    {% if page.date_published %}<meta property="article:published_time" content="{{ page.date_published | date: '%Y-%m-%d' }}">{% endif %}
+    {% if page.date_modified %}<meta property="article:modified_time" content="{{ page.date_modified | date: '%Y-%m-%d' }}">{% endif %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/fitnessstats.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    {% if page.layout == 'fitnessstats-landing' %}
+    <script>
+        // Before anything shows, for the page not to jump: the scenes that follow the scroll need room, and motion to be fine.
+        (function (motion) {
+            const refresh = () => document.documentElement.classList.toggle('fs-live', motion.matches);
+            motion.addEventListener('change', refresh);
+            refresh();
+        })(matchMedia('(prefers-reduced-motion: no-preference) and (min-height: 520px)'));
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "MobileApplication",
+          "@id": "{{ app_id_url }}#app",
+          "name": "FitnessStats",
+          "alternateName": {{ site.data.fitnessstats.store_name | jsonify }},
+          "description": {{ meta_description | jsonify }},
+          "inLanguage": "{{ page.lang | default: 'en-US' }}",
+          "url": "{{ canonical_url }}",
+          "downloadUrl": {{ t.app_store_url | jsonify }},
+          "installUrl": {{ t.app_store_url | jsonify }},
+          "image": "{{ social_image_url }}",
+          "softwareVersion": {{ site.data.fitnessstats.version | jsonify }},
+          "applicationCategory": "HealthApplication",
+          "operatingSystem": "iOS {{ site.data.fitnessstats.minimum_os }} or later",
+          "author": { "@type": "Person", "name": "Charles-Adrien Fournier", "url": "{{ '/' | absolute_url }}" },
+          "offers": { "@type": "Offer", "url": {{ t.app_store_url | jsonify }}, "price": 0, "priceCurrency": "USD" },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": {{ site.data.fitnessstats.rating_value }},
+            "ratingCount": {{ site.data.fitnessstats.rating_count }},
+            "bestRating": 5,
+            "worstRating": 1
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "{{ canonical_url }}#faq",
+          "mainEntity": [
+            {% for item in page.faq %}{
+              "@type": "Question",
+              "name": {{ item.question | jsonify }},
+              "acceptedAnswer": { "@type": "Answer", "text": {{ item.answer | strip_html | jsonify }} }
+            }{% unless forloop.last %},{% endunless %}{% endfor %}
+          ]
+        }
+      ]
+    }
+    </script>
+    {% else %}
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "{{ page.schema_type | default: 'Article' }}",
+          "@id": "{{ canonical_url }}#{{ page.schema_type | default: 'Article' | downcase }}",
+          "mainEntityOfPage": "{{ canonical_url }}",
+          "url": "{{ canonical_url }}",
+          "headline": {{ page.title | jsonify }},
+          "description": {{ meta_description | jsonify }},
+          "inLanguage": "{{ page.lang | default: 'en-US' }}",
+          "image": "{{ social_image_url }}",
+          {% if page.date_published %}"datePublished": "{{ page.date_published | date: '%Y-%m-%d' }}",{% endif %}
+          {% if page.date_modified %}"dateModified": "{{ page.date_modified | date: '%Y-%m-%d' }}",{% endif %}
+          "author": {
+            "@type": "Person",
+            "name": "Charles-Adrien Fournier",
+            "url": "{{ '/' | absolute_url }}",
+            "jobTitle": "iOS developer",
+            "sameAs": [
+              "https://github.com/fourni-j",
+              "https://www.linkedin.com/in/charlesadrienfournier"
+            ]
+          },
+          "isPartOf": {
+            "@id": "{{ app_id_url }}"
+          },
+          "about": {
+            "@id": "{{ app_id_url }}#app"
+          }
+        }{% if page.faq %},
+        {
+          "@type": "FAQPage",
+          "@id": "{{ canonical_url }}#faq",
+          "mainEntity": [
+            {% for item in page.faq %}{
+              "@type": "Question",
+              "name": {{ item.question | jsonify }},
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": {{ item.answer | strip_html | jsonify }}
+              }
+            }{% unless forloop.last %},{% endunless %}{% endfor %}
+          ]
+        }{% endif %}
+      ]
+    }
+    </script>
+    {% endif %}

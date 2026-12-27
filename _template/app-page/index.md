@@ -1,8 +1,5 @@
 ---
 layout: modern-app-default
-privacypolicy: false
-terms: false
-changelog: false
 ios_app_id: 
 include_in_header: false
 preview_file: ""
@@ -11,7 +8,14 @@ page_title: ""
 app_description: ""
 app_icon: ""
 show_rating: true
-show_support_link: true
+footer_links:
+  - text: Privacy Policy
+    url: privacypolicy.html
+  - text: Terms
+    url: terms.html
+  - text: Changelog
+    url: changelog.html
+footer_support: Support
 
 # Hero section
 show_hero: true

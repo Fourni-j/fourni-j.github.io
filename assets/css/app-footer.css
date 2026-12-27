@@ -1,0 +1,47 @@
+/* The footer of the app pages (_includes/app-footer.html). An app only brings its colours, by the
+   --modern-* variables. */
+.app-footer {
+    --footer-gutter: 32px;
+    padding: 80px var(--footer-gutter);
+    border-top: 1px solid var(--modern-border);
+    background-color: var(--modern-bg-secondary);
+    color: var(--modern-text-tertiary);
+    font-size: .875rem;
+}
+.app-footer, .app-footer * { box-sizing: border-box; }
+/* One column on a phone, my name first; then links, name, support. */
+.app-footer-content { display: grid; align-items: center; gap: 16px; max-width: var(--footer-width, 1136px); margin: 0 auto; text-align: center; }
+.app-footer-content > * { min-width: 0; overflow-wrap: anywhere; }
+.app-footer-left, .app-footer-right { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; order: 2; }
+.app-footer-right { order: 3; }
+.app-footer .app-footer-text { order: 1; margin: 0; }
+.app-footer .app-footer-link { color: inherit; text-decoration: none; transition: color .2s ease; }
+.app-footer .app-footer-link:hover { color: var(--modern-text-primary); text-decoration: underline; }
+.app-footer .app-footer-author-link { color: var(--modern-primary); font-weight: 500; text-decoration: none; transition: color .2s ease; }
+.app-footer .app-footer-author-link:hover { color: var(--modern-primary-hover); text-decoration: underline; }
+.app-footer-languages { display: flex; justify-content: center; gap: 8px; order: 4; margin-top: 8px; }
+.app-footer-languages a { padding: 8px; border-radius: 6px; color: var(--modern-text-secondary); font-size: .8125rem; font-weight: 650; text-decoration: none; }
+.app-footer-languages a[aria-current] { background: var(--modern-bg-secondary); color: var(--modern-text-primary); }
+.app-footer a:focus-visible { outline: 3px solid var(--modern-primary); outline-offset: 5px; }
+
+@media (min-width: 640px) {
+    .app-footer { --footer-gutter: 48px; }
+    .app-footer-content { grid-template-columns: 1fr auto 1fr; gap: 24px; }
+    .app-footer-left { justify-content: flex-start; order: 0; }
+    .app-footer-right { justify-content: flex-end; }
+    .app-footer-languages { grid-column: 1 / -1; margin-top: 0; }
+}
+@media (min-width: 1024px) { .app-footer { --footer-gutter: 64px; } }
+
+/* On one line, left to right, in the page's own column. */
+.app-footer-row { --footer-gutter: 16px; padding-block: 32px 40px; background: none; }
+.app-footer-row .app-footer-content { display: flex; flex-wrap: wrap; align-items: stretch; justify-content: space-between; gap: 14px 32px; text-align: left; }
+.app-footer-row .app-footer-content > * { order: 1; margin: 0; }
+.app-footer-row .app-footer-content > .app-footer-left { justify-content: flex-start; gap: 10px 24px; order: 0; }
+.app-footer-row .app-footer-content > .app-footer-text { order: 2; }
+.app-footer-row .app-footer-right { display: none; }
+.app-footer-row .app-footer-languages { gap: 10px 24px; }
+.app-footer-row .app-footer-languages a { padding: 0; background: none; color: inherit; font-size: inherit; font-weight: inherit; }
+.app-footer-row .app-footer-author-link { color: inherit; font-weight: inherit; }
+@media (min-width: 640px) { .app-footer-row { --footer-gutter: 24px; } }
+@media (min-width: 1024px) { .app-footer-row { --footer-gutter: 32px; } }

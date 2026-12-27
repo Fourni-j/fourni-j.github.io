@@ -3,7 +3,7 @@
 {% assign fb_lang = 'en' %}{% if page.lang contains 'fr' %}{% assign fb_lang = 'fr' %}{% elsif page.lang contains 'de' %}{% assign fb_lang = 'de' %}{% endif %}
 {% assign t = site.data.fridgebuddy_i18n[fb_lang] %}
 {% assign app = site.data.fridgebuddy %}
-{% include fridgebuddy-head.html %}
+{% include app-head.html app=site.data.fridgebuddy strings=t type=page.og_type extras='fridgebuddy-head-extras.html' %}
 <body class="modern-layout fb-landing">
     {% include app-header.html name='FridgeBuddy' icon=site.data.fridgebuddy.icon home=t.home_url home_label=t.home_aria links=t.nav store=t.app_store_url store_label=t.download_alt %}
 
@@ -100,7 +100,7 @@
 
     </main>
 
-    <div class="modern-footer"><div class="modern-container">{% include fridgebuddy-app-footer.html %}</div></div>
+    {% include app-footer.html name='FridgeBuddy' links=t.footer_links support=t.footer_support made_by=t.footer_made_by languages_label=t.language_label %}
     <script>
         (function () {
             if (['localhost', '127.0.0.1'].includes(window.location.hostname)) {

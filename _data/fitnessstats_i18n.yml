@@ -22,11 +22,13 @@ en:
   faq_title: Frequently asked questions
   related_title: Read next
   cta_text: Every workout you've logged, added up.
-  footer_privacy: Privacy Policy
-  footer_privacy_url: "/fitnessstats/privacypolicy"
-  footer_terms: Terms of Use
-  footer_terms_url: "/fitnessstats/terms"
-  footer_support: Support
+  footer_links:
+  - text: Privacy Policy
+    url: "/fitnessstats/privacypolicy"
+  - text: Terms of Use
+    url: "/fitnessstats/terms"
+  - text: Support
+    url: "mailto:feedback@cafournier.com"
   footer_made_by: Made by
   home_aria: FitnessStats home
   icon_alt: FitnessStats app icon
@@ -61,11 +63,13 @@ fr:
   faq_title: Questions fréquentes
   related_title: À lire ensuite
   cta_text: Tous vos entraînements, enfin additionnés.
-  footer_privacy: Politique de confidentialité
-  footer_privacy_url: "/fitnessstats/privacypolicy"
-  footer_terms: Conditions d'utilisation
-  footer_terms_url: "/fitnessstats/terms"
-  footer_support: Support
+  footer_links:
+  - text: Politique de confidentialité
+    url: "/fitnessstats/privacypolicy"
+  - text: Conditions d'utilisation
+    url: "/fitnessstats/terms"
+  - text: Support
+    url: "mailto:feedback@cafournier.com"
   footer_made_by: Créé par
   home_aria: Accueil FitnessStats
   icon_alt: Icône de l’application FitnessStats
@@ -100,11 +104,13 @@ de:
   faq_title: Häufige Fragen
   related_title: Weiterlesen
   cta_text: Alle deine Trainings, endlich zusammengezählt.
-  footer_privacy: Datenschutzerklärung
-  footer_privacy_url: "/fitnessstats/privacypolicy"
-  footer_terms: Nutzungsbedingungen
-  footer_terms_url: "/fitnessstats/terms"
-  footer_support: Support
+  footer_links:
+  - text: Datenschutzerklärung
+    url: "/fitnessstats/privacypolicy"
+  - text: Nutzungsbedingungen
+    url: "/fitnessstats/terms"
+  - text: Support
+    url: "mailto:feedback@cafournier.com"
   footer_made_by: Entwickelt von
   home_aria: FitnessStats-Startseite
   icon_alt: FitnessStats-App-Symbol

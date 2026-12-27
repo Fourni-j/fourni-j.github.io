@@ -17,12 +17,13 @@ en:
   faq_title: Frequently asked questions
   related_title: Related FridgeBuddy guides
   cta_text: Use your food before it becomes waste.
-  footer_privacy: Privacy Policy
-  footer_privacy_url: "/fridgebuddy/privacypolicy"
-  footer_terms: Terms
-  footer_terms_url: "/fridgebuddy/terms"
-  footer_storage: Food storage guide
-  footer_storage_url: "/fridgebuddy/food-storage/"
+  footer_links:
+  - text: Privacy Policy
+    url: "/fridgebuddy/privacypolicy"
+  - text: Terms
+    url: "/fridgebuddy/terms"
+  - text: Food storage guide
+    url: "/fridgebuddy/food-storage/"
   footer_support: Support
   footer_made_by: Made by
   home_aria: FridgeBuddy home
@@ -47,12 +48,13 @@ de:
   faq_title: Häufige Fragen
   related_title: Weitere FridgeBuddy-Guides
   cta_text: Verbrauchen Sie Ihre Lebensmittel, bevor sie zu Abfall werden.
-  footer_privacy: Datenschutzerklärung
-  footer_privacy_url: "/fridgebuddy/de/datenschutz/"
-  footer_terms: Nutzungsbedingungen
-  footer_terms_url: "/fridgebuddy/de/nutzungsbedingungen/"
-  footer_storage: Haltbarkeits-Guide
-  footer_storage_url: "/fridgebuddy/de/haltbarkeit/"
+  footer_links:
+  - text: Datenschutzerklärung
+    url: "/fridgebuddy/de/datenschutz/"
+  - text: Nutzungsbedingungen
+    url: "/fridgebuddy/de/nutzungsbedingungen/"
+  - text: Haltbarkeits-Guide
+    url: "/fridgebuddy/de/haltbarkeit/"
   footer_support: Support
   footer_made_by: Entwickelt von
   home_aria: FridgeBuddy-Startseite
@@ -77,12 +79,13 @@ fr:
   faq_title: Questions fréquentes
   related_title: Guides FridgeBuddy associés
   cta_text: Utilisez vos aliments avant qu'ils ne deviennent du gaspillage.
-  footer_privacy: Politique de confidentialité
-  footer_privacy_url: "/fridgebuddy/fr/confidentialite/"
-  footer_terms: Conditions d'utilisation
-  footer_terms_url: "/fridgebuddy/fr/conditions/"
-  footer_storage: Guide de conservation
-  footer_storage_url: "/fridgebuddy/fr/conservation-aliments/"
+  footer_links:
+  - text: Politique de confidentialité
+    url: "/fridgebuddy/fr/confidentialite/"
+  - text: Conditions d'utilisation
+    url: "/fridgebuddy/fr/conditions/"
+  - text: Guide de conservation
+    url: "/fridgebuddy/fr/conservation-aliments/"
   footer_support: Support
   footer_made_by: Créé par
   home_aria: Accueil FridgeBuddy

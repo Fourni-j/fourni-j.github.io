@@ -4,7 +4,8 @@
 {% assign t = site.data.fitnessstats_i18n[fs_lang] %}
 {% assign app = site.data.fitnessstats %}
 {% assign ct = page.ct | prepend: 'ct=' %}
-{% include fitnessstats-head.html %}
+{% assign banner_token = page.ct | append: '-banner' %}{% assign og_type = 'article' %}{% if page.schema_type %}{% assign og_type = 'website' %}{% endif %}
+{% include app-head.html app=app strings=t type=og_type banner_ct=banner_token extras='fitnessstats-head-extras.html' %}
 <body class="modern-layout dark-theme fs">
     <a class="fs-skip" href="#main">{{ t.skip }}</a>
     {% assign ct_header = page.ct | append: '-header' %}{% include app-header.html name='FitnessStats' icon='/assets/fitnessstats/icon.webp' home=t.home_url home_label=t.home_aria links=t.nav store=t.app_store_url store_label=t.download_alt ct=ct_header variant='over' %}
@@ -58,7 +59,7 @@
         </nav>{% endif %}
     </main>
 
-    {% include fitnessstats-footer.html %}
+    {% assign footer_links = t.nav | concat: t.guides | concat: t.footer_links %}{% include app-footer.html name='FitnessStats' links=footer_links made_by=t.footer_made_by languages_label=t.language_label variant='row' %}
     <script src="{{ '/assets/js/fitnessstats.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>

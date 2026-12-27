@@ -1,11 +1,12 @@
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: 'en-US' }}">
-{% include fridgebuddy-head.html %}
 {% assign fb_lang = 'en' %}{% if page.lang contains 'fr' %}{% assign fb_lang = 'fr' %}{% elsif page.lang contains 'de' %}{% assign fb_lang = 'de' %}{% endif %}
 {% assign t = site.data.fridgebuddy_i18n[fb_lang] %}
+{% if page.storage_guide %}{% assign banner_token = 'guide-banner' %}{% assign header_token = 'guide-header' %}{% endif %}
+{% include app-head.html app=site.data.fridgebuddy strings=t type=page.og_type banner_ct=banner_token extras='fridgebuddy-head-extras.html' %}
 
 <body class="modern-layout modern-subpage">
-    {% if page.storage_guide %}{% assign header_token = 'guide-header' %}{% endif %}{% include app-header.html name='FridgeBuddy' icon=site.data.fridgebuddy.icon home=t.home_url home_label=t.home_aria links=t.nav store=t.app_store_url store_label=t.download_alt ct=header_token %}
+    {% include app-header.html name='FridgeBuddy' icon=site.data.fridgebuddy.icon home=t.home_url home_label=t.home_aria links=t.nav store=t.app_store_url store_label=t.download_alt ct=header_token %}
 
     <main class="modern-main">
         <div class="modern-page-content">
@@ -52,11 +53,7 @@
         </div>
     </main>
 
-    <footer class="modern-footer">
-        <div class="modern-container">
-            {% include fridgebuddy-app-footer.html %}
-        </div>
-    </footer>
+    {% include app-footer.html name='FridgeBuddy' links=t.footer_links support=t.footer_support made_by=t.footer_made_by languages_label=t.language_label %}
 
     <style>
         .fb-page-byline {

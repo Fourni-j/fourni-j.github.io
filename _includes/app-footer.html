@@ -1,28 +1,25 @@
-<footer class="app-footer">
-	<div class="app-footer-content">
-		<div class="app-footer-left">
-			{% if page.privacypolicy %}
-				<a href="privacypolicy.html" class="app-footer-link">Privacy Policy</a>
-			{% endif %}
-			{% if page.terms %}
-				<a href="terms.html" class="app-footer-link">Terms</a>
-			{% endif %}
-		</div>
-		
-		<div class="app-footer-center">
-			<p class="app-footer-text">Made by <a href="https://cafournier.com" class="app-footer-author-link" target="_blank" rel="noopener">Charles-Adrien Fournier</a></p>
-		</div>
-		
-		<div class="app-footer-right">
-			{% if page.show_support_link %}
-				<a href="mailto:feedback@cafournier.com" class="app-footer-link">Support</a>
-			{% endif %}
-			{% if page.presskit_path %}
-				<a href="{{ page.presskit_path }}" class="app-footer-link" target="_blank">Press Kit</a>
-			{% endif %}
-			{% if page.changelog %}
-				<a href="changelog.html" class="app-footer-link">Changelog</a>
-			{% endif %}
-		</div>
-	</div>
+{% comment %}
+The footer of every app page. Styles: assets/css/app-footer.css; colours come from the page's --modern-* variables.
+
+  name             the app's, for screen readers
+  links            list of `text` and `url`
+  support          text of the link to write to me; without it, there's none
+  made_by          what comes before my name
+  languages_label  what screen readers say for the languages, listed when the page has `hreflang`
+  variant          `row`: everything on one line, left to right, rather than in three columns
+{% endcomment %}{% assign footer_lang = page.lang | default: 'en' | slice: 0, 2 %}
+<footer class="app-footer{% if include.variant %} app-footer-{{ include.variant }}{% endif %}">
+    <div class="app-footer-content">
+        <div class="app-footer-left"{% if include.links %} role="navigation" aria-label="{{ include.name | escape }}"{% endif %}>
+            {% for link in include.links %}{% assign link_start = link.url | slice: 0 %}<a class="app-footer-link" href="{% if link_start == '/' %}{{ link.url | relative_url }}{% else %}{{ link.url }}{% endif %}">{{ link.text }}</a>
+            {% endfor %}
+        </div>
+        <p class="app-footer-text">{{ include.made_by }} <a href="{{ '/' | absolute_url }}" class="app-footer-author-link" target="_blank" rel="noopener">Charles-Adrien Fournier</a></p>
+        <div class="app-footer-right">
+            {% if include.support %}<a class="app-footer-link" href="mailto:feedback@cafournier.com">{{ include.support }}</a>{% endif %}
+        </div>
+        {% if page.hreflang and include.languages_label %}<nav class="app-footer-languages" aria-label="{{ include.languages_label | escape }}">
+            {% for pair in page.hreflang %}<a href="{{ pair[1] | relative_url }}" lang="{{ pair[0] }}" hreflang="{{ pair[0] }}"{% if pair[0] == footer_lang %} aria-current="page"{% endif %}>{{ pair[0] | upcase }}</a>{% endfor %}
+        </nav>{% endif %}
+    </div>
 </footer>

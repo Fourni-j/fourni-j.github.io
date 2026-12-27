@@ -16,12 +16,6 @@ $(function() {
             $('link[rel="shortcut icon"]').attr("href", appInfo.artworkUrl512);
             {% endunless %}
 
-            // Set page title using the iOS app ID if it is not set manually in _config.yml
-            var $pageTitle = $(".pageTitle");
-            if ($pageTitle.text().trim().length == 0) {
-                $pageTitle.text(appInfo.trackName);
-            }
-
             // Set large app icon using the iOS app ID if it is not set manually in _config.yml
             var $appIconLarge = $(".appIconLarge");
             if (!$appIconLarge.attr('src')) {

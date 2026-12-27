@@ -21,6 +21,8 @@
     --modern-primary: var(--fs-distance);
     --modern-text-primary: #fff;
     --modern-text-secondary: #e5e5e5;
+    --modern-text-tertiary: var(--fs-muted);
+    --modern-border: var(--fs-line);
     --modern-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 50%), 0 4px 6px -2px rgb(0 0 0 / 40%);
     --fs-display: 'Archivo', 'Arial Narrow', sans-serif;
     margin: 0;
@@ -185,11 +187,6 @@ h2.fs-title { font-size: clamp(2.6rem, 5vw, 4.25rem); }
 .fs-final { padding: 72px 0 112px; text-align: center; }
 .fs-final .fs-lead { margin: 18px 0 28px; }
 
-.fs-footer { padding: 32px 0 40px; border-top: 1px solid var(--fs-line); color: var(--fs-muted); font-size: .875rem; }
-.fs-footer .fs-wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 32px; }
-.fs-footer nav { display: flex; flex-wrap: wrap; gap: 10px 24px; }
-.fs-footer a { text-decoration: none; }
-.fs-footer a:hover { color: #fff; }
 
 @media (max-width: 860px) {
     .fs-hero { padding: 108px 0 56px; }

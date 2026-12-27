@@ -1,9 +1,6 @@
 ---
 layout: modern-app-default
 permalink: /LaterMark/
-privacypolicy: true
-terms: true
-changelog: false
 ios_app_id: 6757079584
 include_in_header: false
 preview_file: /assets/app-pages/screenshots/latermark-discover.png
@@ -12,7 +9,12 @@ app_icon: /assets/app-pages/latermark-icon.jpg
 page_title: "LaterMark — Bookmark Manager for iPhone and iPad"
 app_description: "Save links from any app, organize bookmarks with tags and collections, and find your next read with LaterMark for iPhone and iPad."
 show_rating: true
-show_support_link: true
+footer_links:
+  - text: Privacy Policy
+    url: privacypolicy.html
+  - text: Terms
+    url: terms.html
+footer_support: Support
 nav_links:
   - title: "About"
     url: "goal-and-features.html"

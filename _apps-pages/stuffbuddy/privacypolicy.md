@@ -7,8 +7,11 @@ ios_app_id: 6834569003
 include_in_header: false
 app_name: StuffBuddy
 app_icon: /assets/app-pages/stuffbuddy-icon.png
-privacypolicy: true
-terms: true
+footer_links:
+  - text: Privacy Policy
+    url: privacypolicy.html
+  - text: Terms
+    url: terms.html
 ---
 
 **Last updated:** November 22, 2026 · [Version française](/stuffbuddy/fr/confidentialite.html) · [Deutsche Version](/stuffbuddy/de/datenschutz.html)

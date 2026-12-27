@@ -10,3 +10,8 @@ rating_url: "https://apps.apple.com/us/app/fitness-stats-activity-recap/id644590
 store_name: "Fitness Stats: Wrapped & Recap"
 icon: /assets/fitnessstats/icon.png
 source: "https://itunes.apple.com/lookup?id=6445907634&country=us"
+# Used in the head of every page (_includes/app-head.html).
+name: FitnessStats
+app_id: 6445907634
+color_scheme: dark
+theme_color: "#000000"

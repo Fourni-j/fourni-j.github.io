@@ -19,14 +19,14 @@ new-app:
 		cp _template/app-page/index.md "$$app_dir/index.md"; \
 		sed -i '' "s/app_name: /app_name: $$app_name/" "$$app_dir/index.md"; \
 		sed -i '' "s/ios_app_id: /ios_app_id: $$app_id/" "$$app_dir/index.md"; \
-		if [ "$$create_privacy" = "y" ]; then \
-			sed -i '' "s/privacypolicy: false/privacypolicy: true/" "$$app_dir/index.md"; \
+		if [ "$$create_privacy" != "y" ]; then \
+			sed -i '' "/- text: Privacy Policy/{N;d;}" "$$app_dir/index.md"; \
 		fi; \
-		if [ "$$create_terms" = "y" ]; then \
-			sed -i '' "s/terms: false/terms: true/" "$$app_dir/index.md"; \
+		if [ "$$create_terms" != "y" ]; then \
+			sed -i '' "/- text: Terms/{N;d;}" "$$app_dir/index.md"; \
 		fi; \
-		if [ "$$create_changelog" = "y" ]; then \
-			sed -i '' "s/changelog: false/changelog: true/" "$$app_dir/index.md"; \
+		if [ "$$create_changelog" != "y" ]; then \
+			sed -i '' "/- text: Changelog/{N;d;}" "$$app_dir/index.md"; \
 		fi; \
 		if [ "$$show_hero" = "y" ]; then \
 			sed -i '' "s/show_hero: true/show_hero: true/" "$$app_dir/index.md"; \

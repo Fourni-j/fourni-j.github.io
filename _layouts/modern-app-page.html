@@ -23,11 +23,7 @@ layout_style: modern
         </div>
     </main>
 
-    <footer class="modern-footer">
-        <div class="modern-container">
-            {% include app-footer.html %}
-        </div>
-    </footer>
+    {% include app-footer.html name=app_name links=page.footer_links support=page.footer_support made_by='Made by' %}
 
     {% include jquery.html %}
     {% capture app_id %}{{page.ios_app_id}}{% endcapture %}

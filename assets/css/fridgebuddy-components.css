@@ -5,16 +5,6 @@
     hyphens: auto;
 }
 
-.app-footer-content > div {
-    min-width: 0;
-    overflow-wrap: anywhere;
-}
-
-.app-footer-left,
-.app-footer-right {
-    flex-wrap: wrap;
-}
-
 /* --- Comparison table (alternatives page) --- */
 .modern-content table {
     display: block;
@@ -230,27 +220,8 @@
     outline: 3px solid var(--modern-primary);
     outline-offset: 5px;
 }
-.fb-language-links a:focus-visible {
-    outline: 3px solid var(--modern-primary);
-    outline-offset: 5px;
-}
-.fb-language-links {
-    display: flex;
-    justify-content: center;
-    gap: 8px;
-    margin-top: 24px;
-}
-.fb-language-links a {
-    padding: 8px;
-    font-size: 13px;
-    font-weight: 650;
-    color: var(--modern-text-secondary);
-    text-decoration: none;
-    border-radius: 6px;
-}
-.fb-language-links a[aria-current] {
-    background: var(--modern-bg-secondary);
-    color: var(--modern-text-primary);
+.fb-landing {
+    --footer-width: 1072px;
 }
 .fb-landing .modern-hero {
     position: relative;
