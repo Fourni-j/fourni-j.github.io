@@ -12,8 +12,7 @@ cta_text: "Erlaube Apple Health und sieh es dir an. Der Rückblick auf dieses Ja
 hero_shot:
   image: recap-intro.webp
   video: recap.mp4
-  alt: "Der FitnessStats-Rückblick eines Beispieljahres, Seite für Seite"
-  caption: "Ein Beispieljahr abspielen"
+  alt: "Der FitnessStats-Rückblick eines Jahres, Seite für Seite"
 play_shots:
   - image: recap-list.webp
     alt: "Rückblick-Ansicht mit 2026 auf einer großen Karte, der Taste Recap starten und 2025 darunter"
@@ -26,23 +25,23 @@ play_shots:
     caption: "Eine Seite teilen oder alles"
 gallery:
   - image: recap-days.webp
-    alt: "Rückblick-Seite mit dem Kalender der 289 Trainings eines Beispieljahres und der längsten Serie, 16 Tage in Folge"
+    alt: "Rückblick-Seite mit dem Kalender der 289 Trainings des Jahres und der längsten Serie, 16 Tage in Folge"
     caption: "Deine Trainingstage"
   - image: recap-distance.webp
-    alt: "Rückblick-Seite mit der Distanz eines Beispieljahres, 3.390 km, aufgeteilt in Radfahren, Laufen und Wandern"
+    alt: "Rückblick-Seite mit der Distanz des Jahres, 3.390 km, aufgeteilt in Radfahren, Laufen und Wandern"
     caption: "Wie weit du gekommen bist"
   - image: recap-elevation.webp
-    alt: "Rückblick-Seite mit dem Anstieg eines Beispieljahres, 21.552 m, etwa 26 Burj Khalifas, mit einem Gipfel pro Monat"
+    alt: "Rückblick-Seite mit dem Anstieg des Jahres, 21.552 m, etwa 26 Burj Khalifas, mit einem Gipfel pro Monat"
     caption: "Wie hoch du geklettert bist"
   - image: recap-standout.webp
-    alt: "Rückblick-Seite mit der herausragenden Einheit eines Beispieljahres, 105 km auf dem Rad, mit der Strecke im Relief"
+    alt: "Rückblick-Seite mit der herausragenden Einheit des Jahres, 105 km auf dem Rad, mit der Strecke im Relief"
     caption: "Der Tag, der herausragt"
 more_shots:
   - image: year.webp
-    alt: "Dashboard eines Beispieljahres: 3.390 km auf einem Kreis mit einem Strahl pro Woche"
+    alt: "Dashboard eines Jahres: 3.390 km auf einem Kreis mit einem Strahl pro Woche"
     caption: "Deine Summen, auf einem Kreis"
   - image: workout-relief.webp
-    alt: "Eine Beispielwanderung, deren Strecke als 3D-Relief aufragt"
+    alt: "Eine Wanderung, deren Strecke als 3D-Relief aufragt"
     caption: "Ein Training im Relief"
   - image: share-route.webp
     alt: "Fertiges Bild mit einer Strecke im 3D-Relief und den Zahlen des Trainings"

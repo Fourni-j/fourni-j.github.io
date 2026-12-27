@@ -12,8 +12,7 @@ cta_text: "FitnessStats liest Apple Health und spielt dein 2026 ab. Der Rückbli
 hero_shot:
   image: recap-routes.webp
   video: recap.mp4
-  alt: "Der FitnessStats-Rückblick eines Beispieljahres, Seite für Seite"
-  caption: "Ein Beispieljahr in FitnessStats"
+  alt: "Der FitnessStats-Rückblick eines Jahres, Seite für Seite"
 play_shots:
   - image: recap-list.webp
     alt: "Rückblick-Ansicht mit 2026 auf einer großen Karte, der Taste Recap starten und 2025 darunter"

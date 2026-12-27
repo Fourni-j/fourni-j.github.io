@@ -66,15 +66,18 @@ h2.fs-title { font-size: clamp(2.6rem, 5vw, 4.25rem); }
 .fs-store img { width: 180px; }
 
 /* The dial. Rays are plain lines, so it reads without JavaScript. */
-.fs-dial { position: relative; width: 100%; max-width: 520px; margin-inline: auto; }
+.fs-dial { position: relative; container-type: inline-size; width: 100%; max-width: 520px; margin-inline: auto; }
 .fs-dial svg { width: 100%; }
 .fs-dial line { stroke: currentColor; stroke-width: 6.5; stroke-linecap: round; }
 .fs-dial text { fill: var(--fs-muted); font-size: 11.5px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+.fs-dial line.is-empty { stroke: #fff; stroke-opacity: .2; }
+.fs-dial text { transition: opacity .3s; }
+.fs-dial text.is-ahead { opacity: .45; }
 .fs-dial-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; pointer-events: none; }
 .fs-dial-name { font-size: clamp(.875rem, 1.7vw, 1.125rem); font-weight: 600; line-height: 1.3; }
-.fs-dial-number { color: #fff; font-family: var(--fs-display); font-stretch: 75%; font-variation-settings: 'wdth' 75; font-weight: 800; font-size: clamp(2.6rem, 6vw, 4.4rem); line-height: 1.05; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fs-dial-number { color: #fff; font-family: var(--fs-display); font-stretch: 75%; font-variation-settings: 'wdth' 75; font-weight: 800; font-size: 13.5cqi; line-height: 1.05; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .fs-dial-number small { margin-left: .14em; color: var(--fs-muted); font-size: .46em; }
-.fs-dial-number.is-long { font-size: clamp(2rem, 4.6vw, 3.3rem); }
+.fs-dial-number.is-long { font-size: 10cqi; }
 .fs-dial-note { color: var(--fs-muted); font-size: .875rem; }
 [data-tint='distance'] { color: var(--fs-distance); }
 [data-tint='duration'] { color: var(--fs-duration); }
@@ -86,7 +89,6 @@ h2.fs-title { font-size: clamp(2.6rem, 5vw, 4.25rem); }
 .fs-tile span { display: block; color: #fff; font-size: .8125rem; font-weight: 500; }
 .fs-tile strong { font-family: var(--fs-display); font-stretch: 75%; font-variation-settings: 'wdth' 75; font-weight: 800; font-size: clamp(1.0625rem, 1.55vw, 1.375rem); white-space: nowrap; }
 .fs-tile strong small { font-size: .66em; }
-.fs-sample { margin-top: 14px !important; color: var(--fs-muted); font-size: .8125rem; text-align: center; }
 
 /* One message per section: the problem, the answer, then the thing itself. */
 .fs-section { position: relative; isolation: isolate; padding: 104px 0; }
@@ -110,7 +112,7 @@ h2.fs-title { font-size: clamp(2.6rem, 5vw, 4.25rem); }
 .fs .fs-play:focus-visible { outline-offset: -4px; }
 .fs-phones { display: grid; grid-template-columns: repeat(3, minmax(0, 290px)); justify-content: center; align-items: center; gap: 32px; margin-top: 56px; }
 .fs-phones > :not(:nth-child(2)) { padding-inline: 14px; }
-.fs-phones figcaption, .fs-caption { margin-top: 14px; color: var(--fs-muted); font-size: .9375rem; text-align: center; }
+.fs-phones figcaption { margin-top: 14px; color: var(--fs-muted); font-size: .9375rem; text-align: center; }
 .fs-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
 .fs-pair > :last-child { margin-top: 56px; }
 
@@ -190,8 +192,6 @@ h2.fs-title { font-size: clamp(2.6rem, 5vw, 4.25rem); }
     .fs-hero .fs-lead { margin: 18px 0 24px; }
     .fs-section { padding: 72px 0; }
     .fs-split { grid-template-columns: minmax(0, 1fr); gap: 40px; }
-    .fs-dial-number { font-size: clamp(2.6rem, 13vw, 4.4rem); }
-    .fs-dial-number.is-long { font-size: clamp(1.9rem, 9.4vw, 3.3rem); }
     .fs-tiles { grid-template-columns: 1fr 1fr; }
     .fs-tile strong { font-size: 1.375rem; }
     .fs-facts { grid-template-columns: minmax(0, 1fr); }
@@ -209,6 +209,44 @@ h2.fs-title { font-size: clamp(2.6rem, 5vw, 4.25rem); }
     .fs-related ul { grid-template-columns: minmax(0, 1fr); }
     .fs-years > * { flex: 0 0 82%; scroll-snap-align: center; }
     .fs-years .fs-dial-number { font-size: 11vw; }
+}
+
+/* Scenes that follow the scroll (fitnessstats-landing.js). .fs-live: motion is fine and there's room.
+   They stay in place while the page goes by, by position: sticky alone. */
+.fs-relief-scene { position: relative; }
+.fs-relief-canvas { position: absolute; z-index: 2; max-width: none; pointer-events: none; }
+/* Over the route in the capture, in the capture's own colours, until the drawn one is there. */
+.fs-relief-cover { position: absolute; inset: 12% 0 57.5%; background: linear-gradient(#0c1628, #0c1526 25%, #0f1f38 50%, #0e1c33 75%, #060b15); -webkit-mask-image: linear-gradient(transparent, #000 5%, #000 95%, transparent); mask-image: linear-gradient(transparent, #000 5%, #000 95%, transparent); opacity: 0; pointer-events: none; }
+/* Until the script is there: the first quarter only, and no figure rather than the wrong one. */
+.fs-live [data-hero-dial]:not(.is-ready) line:nth-of-type(n + 14) { stroke: #fff; stroke-opacity: .2; stroke-dasharray: 7 100; }
+.fs-live [data-hero-dial]:not(.is-ready) .fs-dial-number { animation: fs-late 2s step-end; }
+@keyframes fs-late { from { visibility: hidden; } }
+@media (min-width: 861px) {
+    .fs-live .fs-hero--dial { height: 185svh; padding: 0; }
+    .fs-live .fs-hero--dial .fs-wrap { position: sticky; top: 0; height: 100svh; padding-top: 64px; }
+    .fs-live .fs-hero--dial :is(.fs-dial, .fs-tiles) { max-width: min(520px, 100svh - 220px); }
+    .fs-live .fs-section--workout { height: 290svh; padding: 0; }
+    .fs-live .fs-section--workout .fs-split { position: sticky; top: 0; height: 100svh; padding-top: 64px; }
+    .fs-live .fs-section--workout .fs-pair { grid-template-columns: repeat(2, min(100% / 2 - 10px, (100svh - 170px) / 2.18)); justify-content: center; }
+    .fs-live .fs-section--recap .fs-phones > :nth-child(2) { position: relative; z-index: 1; }
+    .fs-live .fs-section--recap .fs-phones > :first-child { transform: translateX(calc((1 - var(--in, 1)) * 88%)) rotate(calc((1 - var(--in, 1)) * -5deg)); }
+    .fs-live .fs-section--recap .fs-phones > :last-child { transform: translateX(calc((1 - var(--in, 1)) * -88%)) rotate(calc((1 - var(--in, 1)) * 5deg)); }
+    .fs-live .fs-shares li { transform: translateY(calc((1 - var(--in, 1)) * var(--late, 60px))); }
+    .fs-shares li:nth-child(2) { --late: 120px; }
+    .fs-shares li:nth-child(3) { --late: 180px; }
+    .fs-shares li:nth-child(4) { --late: 240px; }
+}
+@media (max-width: 860px) {
+    .fs-live .fs-dial-scene { position: sticky; top: 72px; }
+    .fs-live .fs-dial-scene .fs-dial { max-width: min(520px, 100svh - 260px); }
+    /* Room below for the dial to stay while the page goes by. */
+    .fs-live .fs-hero--dial .fs-wrap > :last-child::after { content: ''; display: block; height: 70svh; }
+    .fs-live .fs-section--workout .fs-pair { display: block; }
+    .fs-live .fs-relief-track { height: calc(260svh - 64px); }
+    .fs-live .fs-relief-scene { position: sticky; top: 64px; height: calc(100svh - 64px); display: grid; place-items: center; }
+    .fs-live .fs-section--workout .fs-phone { width: min(74vw, (100svh - 110px) / 2.18); margin-inline: auto; }
+    .fs-live .fs-section--workout .fs-pair > .fs-phone { margin-top: 24px; }
+    .fs-live .fs-shares li { transform: translateX(calc((1 - var(--in, 1)) * 40vw)); }
 }
 @media (prefers-reduced-motion: reduce) {
     .fs * { transition: none !important; scroll-behavior: auto !important; }

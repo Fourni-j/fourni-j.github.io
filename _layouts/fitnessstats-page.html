@@ -20,7 +20,6 @@
                     </div>
                     {% if page.hero_shot %}{% assign media = '/assets/fitnessstats/' | append: fs_lang | append: '/' %}<figure class="fs-hero-shot">
                         {% include fitnessstats-phone.html shot=page.hero_shot media=media t=t %}
-                        <figcaption class="fs-caption">{{ page.hero_shot.caption }}</figcaption>
                     </figure>{% endif %}
                 </div>
             </header>

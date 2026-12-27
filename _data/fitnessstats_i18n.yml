@@ -32,7 +32,6 @@ en:
   icon_alt: FitnessStats app icon
   language_label: Language
   skip: Skip to content
-  sample: Sample data
   play: "Play the video"
   pause: "Pause the video"
   metrics_label: Metric shown on the dial
@@ -72,7 +71,6 @@ fr:
   icon_alt: Icône de l’application FitnessStats
   language_label: Langue
   skip: Aller au contenu
-  sample: Données d’exemple
   play: "Lire la vidéo"
   pause: "Mettre la vidéo en pause"
   metrics_label: Mesure affichée sur le cadran
@@ -112,7 +110,6 @@ de:
   icon_alt: FitnessStats-App-Symbol
   language_label: Sprache
   skip: Zum Inhalt
-  sample: Beispieldaten
   play: "Video abspielen"
   pause: "Video anhalten"
   metrics_label: Angezeigter Wert

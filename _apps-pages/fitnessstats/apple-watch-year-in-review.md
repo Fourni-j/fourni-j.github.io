@@ -12,8 +12,7 @@ cta_text: "Allow Apple Health and watch it back. This year’s Recap is free."
 hero_shot:
   image: recap-intro.webp
   video: recap.mp4
-  alt: "The FitnessStats Recap of a sample year, playing page by page"
-  caption: "Play a sample year"
+  alt: "The FitnessStats Recap of a year, playing page by page"
 play_shots:
   - image: recap-list.webp
     alt: "Recap screen with 2026 on a large card, its Play recap button, and 2025 below"
@@ -26,23 +25,23 @@ play_shots:
     caption: "Share a page, or all of it"
 gallery:
   - image: recap-days.webp
-    alt: "Recap page with a calendar of the 289 workouts of a sample year and its longest streak, 16 days in a row"
+    alt: "Recap page with a calendar of the year’s 289 workouts and its longest streak, 16 days in a row"
     caption: "Every day you trained"
   - image: recap-distance.webp
-    alt: "Recap page with the distance of a sample year, 2,106 mi, split between cycling, running and hiking"
+    alt: "Recap page with the year’s distance, 2,106 mi, split between cycling, running and hiking"
     caption: "How far you went"
   - image: recap-elevation.webp
-    alt: "Recap page with the climbing of a sample year, 70,709 ft, about 26 Burj Khalifas, as one peak per month"
+    alt: "Recap page with the year’s climbing, 70,709 ft, about 26 Burj Khalifas, as one peak per month"
     caption: "How high you climbed"
   - image: recap-standout.webp
-    alt: "Recap page with the standout session of a sample year, a 65.2 mi ride, its route drawn in relief"
+    alt: "Recap page with the year’s standout session, a 65.2 mi ride, its route drawn in relief"
     caption: "The day that stands out"
 more_shots:
   - image: year.webp
-    alt: "Dashboard of a sample year: 2,106 mi on a dial with one ray per week"
+    alt: "Dashboard for a year: 2,106 mi on a dial with one ray per week"
     caption: "Your totals, on a dial"
   - image: workout-relief.webp
-    alt: "A sample hike with its route standing in 3D relief"
+    alt: "A hike with its route standing in 3D relief"
     caption: "A workout in relief"
   - image: share-route.webp
     alt: "Ready-made image with a route in 3D relief and the workout’s figures"

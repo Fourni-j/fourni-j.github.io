@@ -42,6 +42,14 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+        // Before anything shows, for the page not to jump: the scenes that follow the scroll need room, and motion to be fine.
+        (function (motion) {
+            const refresh = () => document.documentElement.classList.toggle('fs-live', motion.matches);
+            motion.addEventListener('change', refresh);
+            refresh();
+        })(matchMedia('(prefers-reduced-motion: no-preference) and (min-height: 520px)'));
+    </script>
     <link rel="stylesheet" href="{{ '/assets/css/fitnessstats.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
     <script type="application/ld+json">
@@ -92,7 +100,7 @@
     {% include fitnessstats-header.html ct='ct=landing-header' %}
 
     <main id="main">
-        <section class="fs-hero" data-metric="distance">
+        <section class="fs-hero fs-hero--dial" data-metric="distance">
             <div class="fs-wrap">
                 <div>
                     <h1 class="fs-title">{{ page.hero_title }}</h1>
@@ -100,10 +108,11 @@
                     <a class="fs-store" href="{{ store_url | replace: 'ct=landing', 'ct=landing-hero' | escape }}" target="_blank" rel="noopener"><img src="{{ '/assets/app-pages/appstore.svg' | relative_url }}" alt="{{ t.download_alt | escape }}" width="180" height="60"></a>
                 </div>
                 <div>
+                    <div class="fs-dial-scene">
                     {% assign year = dial.years | last %}
                     <div class="fs-dial" data-tint="distance" data-hero-dial>
                         {% include fitnessstats-dial.html rays=year.distance months=t.months %}
-                        <div class="fs-dial-center" aria-live="polite">
+                        <div class="fs-dial-center">
                             <span class="fs-dial-name">{{ t.metrics.distance }}</span>
                             <span class="fs-dial-number">{{ figures.distance.value }}<small>{{ figures.distance.unit }}</small></span>
                             <span class="fs-dial-note">{{ figures.workouts }}</span>
@@ -114,7 +123,7 @@
                         {% for metric in metrics %}<button class="fs-tile" type="button" data-tint="{{ metric }}" data-rays="{{ year[metric] | join: ' ' }}" aria-pressed="{% if forloop.first %}true{% else %}false{% endif %}"><span>{{ t.metrics[metric] }}</span><strong>{{ figures[metric].value }}<small> {{ figures[metric].unit }}</small></strong></button>
                         {% endfor %}
                     </div>
-                    <p class="fs-sample">{{ t.sample }}</p>
+                    </div>
                 </div>
             </div>
         </section>
@@ -145,8 +154,10 @@
                     <p class="fs-lead">{{ page.workout.text }}</p>
                 </div>
                 <div class="fs-pair">
-                    {% for shot in page.workout.shots %}{% include fitnessstats-phone.html shot=shot media=media t=t %}
-                    {% endfor %}
+                    {% assign relief = page.workout.shots | first %}{% assign graphs = page.workout.shots | last %}<div class="fs-relief-track">
+                        <div class="fs-relief-scene">{% include fitnessstats-phone.html shot=relief media=media t=t %}</div>
+                    </div>
+                    {% include fitnessstats-phone.html shot=graphs media=media t=t %}
                 </div>
             </div>
         </section>
@@ -183,7 +194,6 @@
                     </div>
                     {% endfor %}
                 </div>
-                <p class="fs-sample">{{ t.sample }}</p>
             </div>
         </section>
 
@@ -222,5 +232,6 @@
 
     {% include fitnessstats-footer.html %}
     <script src="{{ '/assets/js/fitnessstats.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+    <script src="{{ '/assets/js/fitnessstats-landing.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>

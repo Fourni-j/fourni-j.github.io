@@ -12,8 +12,7 @@ cta_text: "FitnessStats reads Apple Health and plays your 2026 back. This yearâ€
 hero_shot:
   image: recap-activities.webp
   video: recap.mp4
-  alt: "The FitnessStats Recap of a sample year, playing page by page"
-  caption: "A sample year in FitnessStats"
+  alt: "The FitnessStats Recap of a year, playing page by page"
 play_shots:
   - image: recap-list.webp
     alt: "Recap screen with 2026 on a large card, its Play recap button, and 2025 below"

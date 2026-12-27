@@ -12,8 +12,7 @@ cta_text: "Autorisez Apple Santé et regardez-la défiler. Le récap de l’ann�
 hero_shot:
   image: recap-intro.webp
   video: recap.mp4
-  alt: "Le Récap FitnessStats d’une année d’exemple, page après page"
-  caption: "Lancer une année d’exemple"
+  alt: "Le Récap FitnessStats d’une année, page après page"
 play_shots:
   - image: recap-list.webp
     alt: "Écran Récap avec 2026 sur une grande carte, son bouton Lancer le récap, et 2025 en dessous"
@@ -26,23 +25,23 @@ play_shots:
     caption: "Partagez une page, ou tout"
 gallery:
   - image: recap-days.webp
-    alt: "Page du Récap avec le calendrier des 289 séances d’une année d’exemple et sa plus longue série, 16 jours d’affilée"
+    alt: "Page du Récap avec le calendrier des 289 séances de l’année et sa plus longue série, 16 jours d’affilée"
     caption: "Chaque jour d’entraînement"
   - image: recap-distance.webp
-    alt: "Page du Récap avec la distance d’une année d’exemple, 3 390 km, répartis entre vélo, course et randonnée"
+    alt: "Page du Récap avec la distance de l’année, 3 390 km, répartis entre vélo, course et randonnée"
     caption: "La distance parcourue"
   - image: recap-elevation.webp
-    alt: "Page du Récap avec le dénivelé d’une année d’exemple, 21 552 m, soit environ 26 Burj Khalifa, un sommet par mois"
+    alt: "Page du Récap avec le dénivelé de l’année, 21 552 m, soit environ 26 Burj Khalifa, un sommet par mois"
     caption: "Tout ce que vous avez grimpé"
   - image: recap-standout.webp
-    alt: "Page du Récap avec la séance marquante d’une année d’exemple, 105 km à vélo, et son parcours en relief"
+    alt: "Page du Récap avec la séance marquante de l’année, 105 km à vélo, et son parcours en relief"
     caption: "Le jour qui sort du lot"
 more_shots:
   - image: year.webp
-    alt: "Tableau de bord d’une année d’exemple : 3 390 km sur un cadran, un trait par semaine"
+    alt: "Tableau de bord d’une année : 3 390 km sur un cadran, un trait par semaine"
     caption: "Vos totaux, sur un cadran"
   - image: workout-relief.webp
-    alt: "Une randonnée d’exemple, son parcours dressé en relief 3D"
+    alt: "Une randonnée, son parcours dressé en relief 3D"
     caption: "Une séance en relief"
   - image: share-route.webp
     alt: "Image toute prête avec un parcours en relief 3D et les chiffres de la séance"

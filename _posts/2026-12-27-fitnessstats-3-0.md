@@ -14,7 +14,7 @@ extra_js:
   - /assets/js/post-demos.js
 ---
 {% assign media = '/assets/fitnessstats/en/' | relative_url %}
-Your watch records every workout, then leaves them in a list. FitnessStats 3.0 is a whole new app built around one question: what does it all add up to? Here is what it changes for you. The figures in the images are sample data.
+Your watch records every workout, then leaves them in a list. FitnessStats 3.0 is a whole new app built around one question: what does it all add up to? Here is what it changes for you.
 
 <div class="post-feature">
 <div class="post-feature-copy" markdown="1">
@@ -29,11 +29,11 @@ When it ends, share any page as an image or a video, or **the whole Recap as a v
 <figure class="post-phone-figure">
     <div class="post-phone">
         <div class="post-phone-screen">
-            <video src="{{ media }}recap.mp4" poster="{{ media }}recap-intro.webp" data-still="44" width="600" height="1304" autoplay muted loop playsinline preload="none" aria-label="FitnessStats screen recording: the Recap of a sample year, from its first page to its totals."></video>
+            <video src="{{ media }}recap.mp4" poster="{{ media }}recap-intro.webp" data-still="44" width="600" height="1304" autoplay muted loop playsinline preload="none" aria-label="FitnessStats screen recording: the Recap of a year, from its first page to its totals."></video>
         </div>
         {% include post-demo-toggle.html %}
     </div>
-    <figcaption>A sample year, page by page.</figcaption>
+    <figcaption>The whole year, page by page.</figcaption>
 </figure>
 </div>
 
@@ -50,11 +50,11 @@ Then press play. You move along the route while the elevation, the heart rate an
 <figure class="post-phone-figure">
     <div class="post-phone">
         <div class="post-phone-screen">
-            <video src="{{ media }}workout-replay.mp4" poster="{{ media }}workout-relief.webp" data-still="10" width="600" height="1304" autoplay muted loop playsinline preload="none" aria-label="FitnessStats screen recording: a sample hike replayed along its route in 3D relief."></video>
+            <video src="{{ media }}workout-replay.mp4" poster="{{ media }}workout-relief.webp" data-still="10" width="600" height="1304" autoplay muted loop playsinline preload="none" aria-label="FitnessStats screen recording: a hike replayed along its route in 3D relief."></video>
         </div>
         {% include post-demo-toggle.html %}
     </div>
-    <figcaption>A sample hike, replayed.</figcaption>
+    <figcaption>A hike, replayed.</figcaption>
 </figure>
 </div>
 
@@ -85,10 +85,10 @@ You shouldn’t need a spreadsheet to know. The dashboard now puts a period on a
 <figure class="post-phone-figure">
     <div class="post-phone">
         <div class="post-phone-screen">
-            <img src="{{ media }}year.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Dashboard of a sample year: 2,106 mi on a dial with one ray per week, 56.4 mi more than the year before">
+            <img src="{{ media }}year.webp" width="600" height="1304" loading="lazy" decoding="async" alt="Dashboard for a year: 2,106 mi on a dial with one ray per week, 56.4 mi more than the year before">
         </div>
     </div>
-    <figcaption>A sample year, against the one before.</figcaption>
+    <figcaption>One year against the one before.</figcaption>
 </figure>
 </div>
 
@@ -101,7 +101,7 @@ A thousand miles sounds far in January, and you only find out in December. Set a
 <figure class="post-phone-figure">
     <div class="post-phone">
         <div class="post-phone-screen">
-            <img src="{{ media }}goals.webp" width="600" height="1304" loading="lazy" decoding="async" alt="A sample running goal: 818 of 900 miles, 72.6 miles behind pace, with 82.5 miles left">
+            <img src="{{ media }}goals.webp" width="600" height="1304" loading="lazy" decoding="async" alt="A running goal: 818 of 900 miles, 72.6 miles behind pace, with 82.5 miles left">
         </div>
     </div>
     <figcaption>Behind pace, with four days to go.</figcaption>

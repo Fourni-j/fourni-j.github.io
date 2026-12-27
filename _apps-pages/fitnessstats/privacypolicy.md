@@ -51,17 +51,17 @@ To know whether you own Premium and to show its price, the app uses RevenueCat, 
 - The identifier for vendor, an identifier that iOS gives to my apps on your iPhone.
 - Technical details: device model, iOS and app versions, language and App Store country.
 
-This also happens if you never buy Premium. Each time the purchase screen opens, the app also tells RevenueCat which part of the app opened it, for example a locked period or the Recap of an earlier year, so I can see which features lead people to Premium. Starting with version 3.0, it also keeps which part of the app opened the purchase screen for the first time and, if you buy Premium, which one the purchase came from. RevenueCat never receives your Health data, and the app sends it no name, email address or advertising identifier.
+This also happens if you never buy Premium. Each time the purchase screen opens, the app also tells RevenueCat which part of the app opened it, for example a locked period or the Recap of an earlier year, so I can see which features lead people to Premium. Starting with version 3.0, it also keeps which part of the app opened the purchase screen for the first time, the welcome screens aside, and, if you buy Premium, which one the purchase came from. RevenueCat never receives your Health data, and the app sends it no name, email address or advertising identifier.
 
 ## Feature request board
 
 Starting with version 3.0, the app's settings include a board where you can suggest ideas, comment on them and vote. Nothing is sent before you open it. It runs on a server I manage, hosted by Cloudflare. When you open and use it, it receives:
 
 - A random identifier created on your iPhone for the board. It is not linked to your name, your Apple Account or your RevenueCat identifier.
-- Whether you use the free version or own Premium, your language, and your app and iOS versions.
+- Whether you use the free version or own Premium, so I can tell which ideas matter to Premium owners, with your language and your app and iOS versions.
 - What you send: ideas, comments, votes and reports of inappropriate content.
 
-It never receives anything from Apple Health, and it asks for no name or email address. I review ideas and comments before they appear on the board. Once approved, everyone who opens the board can read them, without any name attached, so please don't include personal information. Your IP address is used to limit abuse and is not stored in the board's database; it can appear for a short time in Cloudflare's technical logs.
+It never receives anything from Apple Health, and it asks for no name or email address. I review ideas and comments before they appear on the board. Once approved, everyone who opens the board can read them, without any name attached, so please don't include personal information. I may use an AI assistant, Claude by Anthropic, to help me review and sort what is posted: it sees what is posted, and whether its author owns Premium, but not your random identifier. Your IP address is used to limit abuse and is not stored in the board's database; it can appear for a short time in Cloudflare's technical logs.
 
 To have something you posted removed, write to [feedback@cafournier.com](mailto:feedback@cafournier.com) and tell me what it says.
 
@@ -93,6 +93,7 @@ When you send feedback from the app's settings, your email app sends the message
 - **Apple** (App Store, Apple Maps), under [Apple's privacy policy](https://www.apple.com/legal/privacy/). If you allow sharing with app developers in Settings > Privacy & Security > Analytics & Improvements, Apple also gives me crash reports and aggregated statistics about how the app is used.
 - **RevenueCat, Inc.** (United States): purchase records, random identifier, identifier for vendor, purchase screen views, the origin of a purchase and technical details, stored in the United States. These transfers rely on the European Commission's Standard Contractual Clauses.
 - **Cloudflare, Inc.** (United States), which hosts the feature request board for me: the data listed in that section. The board's database is located in Western Europe.
+- **Anthropic, PBC** (United States), when I use its assistant to review and sort the board: what is posted there, and whether its author owns Premium, without your random identifier.
 - **Me**, for the feedback emails you send and what you post on the feature request board.
 
 ## Legal bases and retention
@@ -123,7 +124,7 @@ You can also lodge a complaint with the French data protection authority, the [C
 
 ## Children
 
-FitnessStats is rated 9+ on the App Store and does not knowingly collect personal information from children.
+FitnessStats is not directed at children and does not knowingly collect personal information from them.
 
 ## Changes to this policy
 

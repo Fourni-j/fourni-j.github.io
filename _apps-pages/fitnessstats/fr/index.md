@@ -27,10 +27,10 @@ recap:
     caption: Tous vos tracés
   - image: recap-intro.webp
     video: recap.mp4
-    alt: Le récap d’une année d’exemple, page après page
-    caption: Lancer une année d’exemple
+    alt: Le récap d’une année, page après page
+    caption: Votre année, page après page
   - image: recap-summary.webp
-    alt: Fin du récap, avec les totaux d’une année d’exemple
+    alt: Fin du récap, avec les totaux de l’année
     caption: Une image à partager
 
 workout:
@@ -42,7 +42,7 @@ workout:
   shots:
   - image: workout-relief.webp
     video: workout-replay.mp4
-    alt: Une randonnée d’exemple rejouée le long de son tracé en relief 3D, avec ses chiffres qui montent
+    alt: Une randonnée rejouée le long de son tracé en relief 3D, avec ses chiffres qui montent
   - image: workout-graphs.webp
     alt: Le dénivelé, la fréquence cardiaque et les zones cardiaques de la même séance
 
@@ -67,7 +67,7 @@ history:
   title: Remontez d’un an. Ou de cinq.
   text: Un rayon par semaine, plus long quand vous en avez fait plus. Balayez le cadran,
     et le mois ou l’année d’avant prend sa place, aussi loin que remonte Apple Santé.
-  dials_label: Trois années d’exemple côte à côte
+  dials_label: Trois années côte à côte
 
 once:
   title: Un seul achat. Pour toujours.

@@ -27,10 +27,10 @@ recap:
     caption: Alle deine Strecken
   - image: recap-intro.webp
     video: recap.mp4
-    alt: Der Rückblick eines Beispieljahres, Seite für Seite
-    caption: Ein Beispieljahr abspielen
+    alt: Der Rückblick eines Jahres, Seite für Seite
+    caption: Dein Jahr, Seite für Seite
   - image: recap-summary.webp
-    alt: Zusammenfassung des Rückblicks mit den Summen eines Beispieljahres
+    alt: Zusammenfassung des Rückblicks mit den Summen des Jahres
     caption: Ein Bild zum Teilen
 
 workout:
@@ -42,7 +42,7 @@ workout:
   shots:
   - image: workout-relief.webp
     video: workout-replay.mp4
-    alt: Eine Beispielwanderung, entlang ihrer Strecke im 3D-Relief abgespielt, mit mitlaufenden Werten
+    alt: Eine Wanderung, entlang ihrer Strecke im 3D-Relief abgespielt, mit mitlaufenden Werten
   - image: workout-graphs.webp
     alt: Höhenprofil, Herzfrequenz und Herzfrequenzzonen desselben Trainings
 
@@ -67,7 +67,7 @@ history:
   title: Wische ein Jahr zurück. Oder fünf.
   text: Ein Strahl pro Woche, länger, wenn du mehr gemacht hast. Wische über das Rad, und
     der Monat oder das Jahr davor erscheint, so weit Apple Health zurückreicht.
-  dials_label: Drei Beispieljahre nebeneinander
+  dials_label: Drei Jahre nebeneinander
 
 once:
   title: Einmal gekauft. Für immer deins.

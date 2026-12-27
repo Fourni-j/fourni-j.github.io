@@ -29,10 +29,10 @@ recap:
     caption: Every route you took
   - image: recap-intro.webp
     video: recap.mp4
-    alt: The Recap of a sample year, playing page by page
-    caption: Play a sample year
+    alt: The Recap of a year, playing page by page
+    caption: Your year, page by page
   - image: recap-summary.webp
-    alt: Recap summary with the totals of a sample year
+    alt: Recap summary with the year’s totals
     caption: One image to share
 
 workout:
@@ -43,7 +43,7 @@ workout:
   shots:
   - image: workout-relief.webp
     video: workout-replay.mp4
-    alt: A sample hike replayed along its route in 3D relief, with its figures counting up
+    alt: A hike replayed along its route in 3D relief, with its figures counting up
   - image: workout-graphs.webp
     alt: The same workout’s elevation, heart rate and heart rate zones
 
@@ -67,7 +67,7 @@ history:
   title: Swipe back a year. Or five.
   text: One ray for each week, longer when you did more. Swipe the dial and the month or
     the year before takes its place, as far back as Apple Health goes.
-  dials_label: Three sample years side by side
+  dials_label: Three years side by side
 
 once:
   title: Bought once. Yours for good.
