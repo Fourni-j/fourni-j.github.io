@@ -98,7 +98,7 @@
 </head>
 <body class="modern-layout dark-theme fs">
     <a class="fs-skip" href="#main">{{ t.skip }}</a>
-    {% include fitnessstats-header.html ct='ct=landing-header' %}
+    {% include app-header.html name='FitnessStats' icon='/assets/fitnessstats/icon.webp' home=t.home_url home_label=t.home_aria links=t.nav store=t.app_store_url store_label=t.download_alt ct='landing-header' variant='over' %}
 
     <main id="main">
         <section class="fs-hero fs-hero--dial" data-metric="distance">

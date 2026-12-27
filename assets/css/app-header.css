@@ -1,0 +1,75 @@
+/* The header of the app pages (_includes/app-header.html): transparent at the top, a floating pill
+   once scrolled (app-header.js). An app only brings its colours, by the --modern-* variables. */
+.modern-header {
+    --header-width: 1136px;
+    --header-gutter: 16px;
+    --header-icon: 32px;
+    --header-icon-radius: 8px;
+    --header-name: 1.125rem;
+    --header-button: 28px;
+    --pill-inset: 0px;
+    --pill-padding: 10px 12px;
+    --pill-radius: 24px;
+    --pill-background: rgb(255 255 255 / 70%);
+    --pill-border: rgb(255 255 255 / 20%);
+    --header-ease: cubic-bezier(.25, .46, .45, .94);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    width: 100%;
+    padding: 16px var(--header-gutter);
+    transition: all .4s var(--header-ease);
+}
+.modern-header, .modern-header * { box-sizing: border-box; }
+.modern-header-column { max-width: var(--header-width); margin: 0 auto; }
+.modern-header .modern-nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0; padding: 16px 0; transition: all .4s var(--header-ease); }
+.modern-header .modern-app-branding { display: flex; flex-shrink: 0; align-items: center; gap: 12px; text-decoration: none; transition: opacity .2s ease; }
+.modern-header a.modern-app-branding:hover { opacity: .8; }
+.modern-header .modern-header-app-icon { width: var(--header-icon); height: var(--header-icon); border-radius: var(--header-icon-radius); transition: all .3s var(--header-ease); }
+.modern-header .modern-header-app-name { color: var(--modern-text-primary); font-size: var(--header-name); font-weight: 600; transition: all .3s var(--header-ease); }
+.modern-header .modern-nav-links { display: none; align-items: center; gap: 20px; margin-left: auto; }
+.modern-header .modern-nav-link { color: var(--modern-text-secondary); font-size: 1rem; font-weight: 500; text-decoration: none; white-space: nowrap; transition: color .2s ease; }
+.modern-header .modern-nav-link:hover { color: var(--modern-primary); }
+.modern-header .modern-appstore-header-btn { transition: transform .2s ease, opacity .2s ease; }
+.modern-header .modern-appstore-header-btn:hover { opacity: .9; transform: translateY(-1px); }
+.modern-header .modern-appstore-header-btn img { display: block; width: auto; height: var(--header-button); transition: height .3s var(--header-ease); }
+.modern-header a:focus-visible { outline: 3px solid var(--modern-primary); outline-offset: 5px; }
+
+.modern-header-scrolled { --header-icon: 28px; --header-icon-radius: 7px; --header-name: 1rem; padding-block: 12px; }
+.modern-header-scrolled .modern-nav { margin: 0 var(--pill-inset); padding: var(--pill-padding); border: 1px solid var(--pill-border); border-radius: var(--pill-radius); background-color: var(--pill-background); box-shadow: var(--modern-shadow-lg); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); }
+
+@media (min-width: 640px) {
+    .modern-header { --header-gutter: 24px; --header-button: 32px; --pill-padding: 12px 24px; }
+    .modern-header-scrolled { --header-button: 28px; }
+    .modern-header .modern-nav { gap: 24px; }
+}
+@media (min-width: 768px) {
+    .modern-header { --header-icon: 36px; --header-icon-radius: 10px; --header-name: 1.25rem; --header-button: 36px; --pill-padding: 12px 32px; --pill-radius: 50px; }
+    .modern-header-scrolled { --header-icon: 32px; --header-icon-radius: 8px; --header-name: 1.125rem; --header-button: 32px; }
+    .modern-header .modern-header-app-name { font-weight: 700; }
+    .modern-header .modern-nav-links { display: flex; }
+}
+@media (min-width: 1024px) { .modern-header { --header-gutter: 32px; } }
+@media (min-width: 1050px) { .modern-header { --pill-inset: 32px; } }
+
+/* More than two links: under the name and the button until there's room beside them. */
+@media (min-width: 768px) and (max-width: 1049px) {
+    .modern-header-rows { --pill-radius: 24px; }
+    .modern-header-rows .modern-nav { display: grid; grid-template-columns: auto auto; gap: 16px; }
+    .modern-header-rows .modern-appstore-header-btn { grid-area: 1 / 2; justify-self: end; }
+    .modern-header-rows .modern-nav-links { grid-area: 2 / 1 / auto / -1; flex-wrap: wrap; justify-content: center; gap: 8px 20px; margin: 0; }
+}
+
+@media (prefers-color-scheme: dark) { .modern-header { --pill-background: rgb(17 17 17 / 80%); --pill-border: rgb(51 51 51 / 30%); } }
+.dark-theme .modern-header { --pill-background: rgb(17 17 17 / 80%); --pill-border: rgb(51 51 51 / 30%); }
+.light-theme .modern-header { --pill-background: rgb(255 255 255 / 70%); --pill-border: rgb(255 255 255 / 20%); }
+
+/* Over the page: nothing moves when it shrinks. Without JavaScript there's no pill, so it stays at the top. */
+.modern-header-over { position: absolute; }
+.modern-header-over.is-following { position: fixed; }
+
+/* modern-app-page and modern-app-default, exactly as they were: a wider column, a pill always inset
+   and a few pixels more under the button. */
+.modern-header-wide { --header-width: 1200px; --pill-inset: 16px; --pill-padding: 12px 24px; --pill-radius: 50px; }
+.modern-header-wide .modern-appstore-header-btn img { display: inline; }
+@media (min-width: 768px) { .modern-header-wide { --pill-inset: 32px; --pill-padding: 12px 32px; } }

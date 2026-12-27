@@ -7,7 +7,7 @@
 {% include fitnessstats-head.html %}
 <body class="modern-layout dark-theme fs">
     <a class="fs-skip" href="#main">{{ t.skip }}</a>
-    {% assign ct_header = ct | append: '-header' %}{% include fitnessstats-header.html ct=ct_header %}
+    {% assign ct_header = page.ct | append: '-header' %}{% include app-header.html name='FitnessStats' icon='/assets/fitnessstats/icon.webp' home=t.home_url home_label=t.home_aria links=t.nav store=t.app_store_url store_label=t.download_alt ct=ct_header variant='over' %}
 
     <main id="main">
         <article>

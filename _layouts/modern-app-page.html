@@ -8,35 +8,7 @@ layout_style: modern
 {% include app-head.html %}
 
 <body class="modern-layout modern-subpage">
-    <header class="modern-header">
-        <div class="modern-container">
-            <nav class="modern-nav">
-                <div class="modern-nav-left">
-                    <div class="modern-app-branding" onclick="navigateBack()">
-                        <img class="modern-header-app-icon" src="{{ app_icon | default: site.favicon | relative_url }}" alt="{{ app_name | escape }}">
-                        <span class="modern-header-app-name">{{ app_name }}</span>
-                    </div>
-                </div>
-                <div class="modern-nav-right">
-                    <div class="modern-nav-links">
-                        {% if page.nav_links %}
-                        {% for link in page.nav_links %}
-                        <a href="{{ link.url }}" class="modern-nav-link">{{ link.title }}</a>
-                        {% endfor %}
-                        {% endif %}
-                        {% if page.show_blog_link %}
-                        <a href="{{ '/' | relative_url }}" class="modern-nav-link">Blog</a>
-                        {% endif %}
-                    </div>
-                    <div class="modern-nav-cta">
-                        <a class="modern-appstore-header-btn" href="https://apps.apple.com/us/app/id{{page.ios_app_id}}">
-                            <img src="/assets/app-pages/appstore-header.svg" alt="Download on App Store">
-                        </a>
-                    </div>
-                </div>
-            </nav>
-        </div>
-    </header>
+    {% assign header_icon = app_icon | default: site.favicon %}{% assign header_store_url = page.ios_app_id | prepend: 'https://apps.apple.com/us/app/id' %}{% include app-header.html name=app_name icon=header_icon home=app_home.url links=page.nav_links store=header_store_url variant='wide' %}
 
     <main class="modern-main">
         <div class="modern-page-content">
@@ -62,11 +34,8 @@ layout_style: modern
     {% include app-appstoreimages.html appid=app_id %}
 
     <script>
-        // Modern header scroll animation and dark mode
+        // Dark mode
         (function() {
-            const header = document.querySelector('.modern-header');
-            let isScrolling = false;
-            
             // Dark mode functionality
             const isDevelopment = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
             
@@ -148,56 +117,9 @@ layout_style: modern
                 }
             }
 
-            function updateHeader() {
-                const scrollY = window.scrollY;
-                
-                // Add/remove scrolled class based on scroll position
-                if (scrollY > 20) {
-                    header.classList.add('modern-header-scrolled');
-                } else {
-                    header.classList.remove('modern-header-scrolled');
-                }
-            }
-
-            // Throttle scroll events for better performance
-            function throttleScroll() {
-                if (!isScrolling) {
-                    window.requestAnimationFrame(function() {
-                        updateHeader();
-                        isScrolling = false;
-                    });
-                    isScrolling = true;
-                }
-            }
-
-            // Listen to scroll events
-            window.addEventListener('scroll', throttleScroll, { passive: true });
-            
             // Initialize
-            updateHeader();
             initDarkMode();
         })();
-        
-        // Navigation function for header icon
-        function navigateBack() {
-            // From privacy policy or other subpage, go back to main app page
-            // Remove the current page filename to get the app directory
-            const currentPath = window.location.pathname;
-            const appPath = currentPath.substring(0, currentPath.lastIndexOf('/')) + '/';
-            window.location.href = appPath;
-        }
     </script>
-    
-    <style>
-        /* Clickable header branding */
-        .modern-app-branding {
-            cursor: pointer;
-            transition: opacity 0.2s ease;
-        }
-        
-        .modern-app-branding:hover {
-            opacity: 0.8;
-        }
-    </style>
 </body>
 </html>

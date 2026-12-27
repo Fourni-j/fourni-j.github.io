@@ -1,10 +1,3 @@
-/* The header floats as a pill once the page has moved. */
-const header = document.querySelector('.fs-header');
-const refreshHeader = () => header.classList.toggle('modern-header-scrolled', window.scrollY > 20);
-header.classList.add('is-following');
-window.addEventListener('scroll', refreshHeader, { passive: true });
-refreshHeader();
-
 /* The captures that play: one button over the image, back to the image at the
    end. Without JavaScript, the browser's own controls stay. */
 document.querySelectorAll('.fs-phone video').forEach((video) => {

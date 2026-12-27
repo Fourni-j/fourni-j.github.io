@@ -230,24 +230,7 @@
     outline: 3px solid var(--modern-primary);
     outline-offset: 5px;
 }
-/* One header for landing, guide, calculator, comparison, and legal pages. */
-.fb-header, .fb-header * {
-    box-sizing: border-box;
-}
-.fb-header .modern-app-branding {
-    flex-shrink: 0;
-}
-.fb-header .modern-nav-links {
-    display: flex;
-    margin-left: auto;
-}
-.fb-header .modern-nav-link {
-    white-space: nowrap;
-}
-.fb-header .modern-appstore-header-btn img {
-    display: block;
-}
-.fb-header a:focus-visible, .fb-language-links a:focus-visible {
+.fb-language-links a:focus-visible {
     outline: 3px solid var(--modern-primary);
     outline-offset: 5px;
 }
@@ -421,28 +404,6 @@
     font-size: 20px;
 }
 @media (max-width: 1049px) {
-    .fb-header .modern-nav {
-        display: grid;
-        grid-template-columns: auto auto;
-        gap: 16px;
-    }
-    .fb-header .modern-nav-cta {
-        grid-column: 2;
-        grid-row: 1;
-        justify-self: end;
-    }
-    .fb-header .modern-nav-links {
-        grid-column: 1 / -1;
-        grid-row: 2;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 8px 20px;
-        margin: 0;
-    }
-    .fb-header.modern-header-scrolled .modern-nav {
-        margin: 0;
-        border-radius: 24px;
-    }
     .fb-landing :is(#features, #how-it-works) {
         scroll-margin-top: 160px;
     }
@@ -453,20 +414,11 @@
     }
 }
 @media (max-width: 767px) {
-    .fb-header .modern-nav-links {
-        display: none;
-    }
     .fb-landing :is(#features, #how-it-works) {
         scroll-margin-top: 90px;
     }
 }
 @media (max-width: 639px) {
-    .fb-header .modern-nav {
-        gap: 12px;
-    }
-    .fb-header.modern-header-scrolled .modern-nav {
-        padding: 10px 12px;
-    }
     .fb-landing .modern-hero {
         padding: 24px 0 40px;
     }

@@ -1,0 +1,31 @@
+{% comment %}
+The header of every app page: transparent at the top, a floating pill once scrolled.
+Styles: assets/css/app-header.css, linked in the page's head. Colours come from the page's --modern-* variables.
+
+  icon, name     the app's
+  home           where the icon and name lead; without it, they're not a link
+  home_label     what screen readers say for it; default: the name
+  links          list of `text` (or `title`) and `url`
+  store          App Store URL
+  ct             campaign token, in place of the URL's `cafournier`
+  store_label    alt text of the App Store button
+  variant        `over`: laid over the page, whose background runs behind it
+                 `wide`: for the pages on modern-app-page and modern-app-default, with their wider column
+{% endcomment %}{% assign header_store = include.store %}{% if include.ct %}{% assign header_ct = include.ct | prepend: 'ct=' %}{% assign header_store = header_store | replace: 'ct=cafournier', header_ct %}{% endif %}
+<header class="modern-header{% if include.links.size > 2 %} modern-header-rows{% endif %}{% if include.variant %} modern-header-{{ include.variant }}{% endif %}">
+    <div class="modern-header-column">
+        <nav class="modern-nav">
+            {% if include.home %}<a class="modern-app-branding" href="{{ include.home | relative_url }}"{% if include.home_label %} aria-label="{{ include.home_label | escape }}"{% endif %}>{% else %}<div class="modern-app-branding">{% endif %}
+                <img class="modern-header-app-icon" src="{{ include.icon | relative_url }}" width="36" height="36" alt="">
+                <span class="modern-header-app-name">{{ include.name }}</span>
+            {% if include.home %}</a>{% else %}</div>{% endif %}
+            {% if include.links %}<div class="modern-nav-links">
+                {% for link in include.links %}<a class="modern-nav-link" href="{% assign link_start = link.url | slice: 0 %}{% if link_start == '/' %}{{ link.url | relative_url }}{% else %}{{ link.url }}{% endif %}">{{ link.text | default: link.title }}</a>{% endfor %}
+            </div>{% endif %}
+            <a class="modern-appstore-header-btn" href="{{ header_store | escape }}" target="_blank" rel="noopener">
+                <img src="{{ '/assets/app-pages/appstore-header.svg' | relative_url }}" alt="{{ include.store_label | default: 'Download on App Store' | escape }}" width="120" height="40">
+            </a>
+        </nav>
+    </div>
+</header>
+<script src="{{ '/assets/js/app-header.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

@@ -1,8 +1,6 @@
 ---
 # Only the essential Sass file needs front matter. The dashes are enough.
 ---
-@use 'modern-variables' as *;
-@use 'modern-header' as *;
 
 // Modern Layout Variables - Luna-inspired design with dark mode support
 $modern-primary-color: #1d63ea;
@@ -90,6 +88,38 @@ $modern-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0,
   --modern-hero-bg: linear-gradient(135deg, #111111 0%, #000000 100%) !important;
 }
 
+// Typography
+$modern-font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$modern-font-size-xs: 0.75rem;    // 12px
+$modern-font-size-sm: 0.875rem;   // 14px
+$modern-font-size-base: 1rem;     // 16px
+$modern-font-size-lg: 1.125rem;   // 18px
+$modern-font-size-xl: 1.25rem;    // 20px
+$modern-font-size-2xl: 1.5rem;    // 24px
+$modern-font-size-3xl: 1.875rem;  // 30px
+$modern-font-size-4xl: 2.25rem;   // 36px
+$modern-font-size-5xl: 3rem;      // 48px
+
+// Spacing
+$modern-spacing-1: 0.25rem;   // 4px
+$modern-spacing-2: 0.5rem;    // 8px
+$modern-spacing-3: 0.75rem;   // 12px
+$modern-spacing-4: 1rem;      // 16px
+$modern-spacing-5: 1.25rem;   // 20px
+$modern-spacing-6: 1.5rem;    // 24px
+$modern-spacing-8: 2rem;      // 32px
+$modern-spacing-10: 2.5rem;   // 40px
+$modern-spacing-12: 3rem;     // 48px
+$modern-spacing-16: 4rem;     // 64px
+$modern-spacing-20: 5rem;     // 80px
+$modern-spacing-24: 6rem;     // 96px
+
+// Breakpoints
+$modern-breakpoint-sm: 640px;
+$modern-breakpoint-md: 768px;
+$modern-breakpoint-lg: 1024px;
+$modern-breakpoint-xl: 1280px;
+
 // Base styles for modern layout
 .modern-layout {
     font-family: $modern-font-family;
@@ -116,8 +146,6 @@ $modern-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0,
         padding: 0 $modern-spacing-8;
     }
 }
-
-@include modern-header;
 
 // Main content
 .modern-main {
@@ -815,8 +843,6 @@ $modern-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0,
     .modern-screenshots {
         padding: $modern-spacing-16 0;
     }
-    
-    @include modern-header-small;
 }
 
 // Center hero content when it's below the screenshot (single-column layout)

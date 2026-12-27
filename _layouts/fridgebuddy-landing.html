@@ -5,7 +5,7 @@
 {% assign app = site.data.fridgebuddy %}
 {% include fridgebuddy-head.html %}
 <body class="modern-layout fb-landing">
-    {% include fridgebuddy-header.html %}
+    {% include app-header.html name='FridgeBuddy' icon=site.data.fridgebuddy.icon home=t.home_url home_label=t.home_aria links=t.nav store=t.app_store_url store_label=t.download_alt %}
 
     <main class="modern-main">
         <section class="modern-hero">
@@ -103,10 +103,6 @@
     <div class="modern-footer"><div class="modern-container">{% include fridgebuddy-app-footer.html %}</div></div>
     <script>
         (function () {
-            const header = document.querySelector('.modern-header');
-            function updateHeader() { header.classList.toggle('modern-header-scrolled', window.scrollY > 20); }
-            window.addEventListener('scroll', updateHeader, { passive: true });
-            updateHeader();
             if (['localhost', '127.0.0.1'].includes(window.location.hostname)) {
                 const toggle = document.createElement('button');
                 const themes = ['system', 'light', 'dark'];

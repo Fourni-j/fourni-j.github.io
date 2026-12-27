@@ -38,37 +38,17 @@
 .fs h1, .fs h2, .fs h3, .fs p, .fs figure { margin: 0; }
 .fs a { color: inherit; }
 .fs :is(a, button, summary, [tabindex]):focus-visible { outline: 3px solid var(--fs-distance); outline-offset: 4px; }
-.fs-wrap { width: min(100% - 40px, 1120px); margin-inline: auto; }
+/* The header's column and gutters. */
+.fs { --fs-gutter: 16px; }
+@media (min-width: 640px) { .fs { --fs-gutter: 24px; } }
+@media (min-width: 1024px) { .fs { --fs-gutter: 32px; } }
+.fs-wrap { width: min(100% - 2 * var(--fs-gutter), 1136px); margin-inline: auto; }
 .fs-skip { position: absolute; left: 20px; top: -100px; z-index: 60; padding: 12px 20px; background: #fff; color: #000 !important; }
 .fs-skip:focus { top: 12px; }
 
-/* Header: FridgeBuddy's (_sass/_modern-header.scss), over the page so that the hero's colour runs
-   behind it and nothing moves when it shrinks. At the top it lines up with the text; once scrolled,
-   the pill has FridgeBuddy's width. --fs-bar is the room it takes above what stays in place. */
+/* The room the header (app-header.css) takes above what stays in place. */
 :root { --fs-bar: 82px; scroll-padding-top: calc(var(--fs-bar) + 14px); }
-/* Without JavaScript there's no pill: it stays at the top of the page. */
-.fs-header { --pill: 4px; position: absolute; }
-.fs-header.is-following { position: fixed; }
-.fs-header .modern-nav { margin-inline: auto; }
-.fs-header.modern-header-scrolled .modern-nav { width: calc(min(100% - 40px, 1120px) - 2 * var(--pill)); margin-inline: auto; }
-.fs-header .modern-app-branding { flex-shrink: 0; }
-.fs-header .modern-nav-links { margin-left: auto; }
-.fs-header .modern-nav-link { color: var(--modern-text-secondary); white-space: nowrap; }
-.fs-header .modern-nav-link:hover { color: var(--modern-primary); }
-.fs-header .modern-appstore-header-btn img { width: auto; height: 36px; }
-.fs-header.modern-header-scrolled .modern-appstore-header-btn img { height: 32px; }
-@media (min-width: 1050px) { .fs-header { --pill: clamp(24px, (1248px - 100vw) / 2, 44px); } }
-@media (max-width: 767px) {
-    .fs-header .modern-appstore-header-btn img { height: 32px; }
-    .fs-header.modern-header-scrolled .modern-appstore-header-btn img { height: 28px; }
-}
-@media (max-width: 639px) {
-    :root { --fs-bar: 74px; }
-    .fs-header { --pill: -4px; }
-    .fs-header .modern-nav { gap: 12px; }
-    .fs-header .modern-appstore-header-btn img { height: 28px; }
-    .fs-header.modern-header-scrolled .modern-nav { padding: 10px 12px; }
-}
+@media (max-width: 639px) { :root { --fs-bar: 74px; } }
 
 /* Titles and figures */
 .fs-title { font-family: var(--fs-display); font-stretch: 75%; font-variation-settings: 'wdth' 75; font-weight: 800; line-height: 1; letter-spacing: -.008em; word-spacing: .06em; text-wrap: balance; }
@@ -223,7 +203,7 @@ h2.fs-title { font-size: clamp(2.6rem, 5vw, 4.25rem); }
     .fs-pair { gap: 14px; }
     .fs-pair > :last-child { margin-top: 32px; }
     /* Swiped sideways, the next one showing at the edge. */
-    .fs-phones, .fs-shares, .fs-years { display: flex; justify-content: flex-start; align-items: flex-start; gap: 16px; width: 100vw; margin-inline: calc(50% - 50vw); padding-inline: 20px; margin-top: 36px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 20px; scrollbar-width: none; }
+    .fs-phones, .fs-shares, .fs-years { display: flex; justify-content: flex-start; align-items: flex-start; gap: 16px; width: 100vw; margin-inline: calc(50% - 50vw); padding-inline: var(--fs-gutter); margin-top: 36px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--fs-gutter); scrollbar-width: none; }
     .fs-phones::-webkit-scrollbar, .fs-shares::-webkit-scrollbar, .fs-years::-webkit-scrollbar { display: none; }
     .fs-phones > *, .fs-shares > * { flex: 0 0 66%; padding: 0 !important; scroll-snap-align: start; }
     .fs-phones > :has(video) { order: -1; }

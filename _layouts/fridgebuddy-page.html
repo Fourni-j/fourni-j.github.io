@@ -5,7 +5,7 @@
 {% assign t = site.data.fridgebuddy_i18n[fb_lang] %}
 
 <body class="modern-layout modern-subpage">
-    {% include fridgebuddy-header.html %}
+    {% if page.storage_guide %}{% assign header_token = 'guide-header' %}{% endif %}{% include app-header.html name='FridgeBuddy' icon=site.data.fridgebuddy.icon home=t.home_url home_label=t.home_aria links=t.nav store=t.app_store_url store_label=t.download_alt ct=header_token %}
 
     <main class="modern-main">
         <div class="modern-page-content">
@@ -58,40 +58,7 @@
         </div>
     </footer>
 
-    <script>
-        // Modern header scroll animation
-        (function() {
-            const header = document.querySelector('.modern-header');
-            let isScrolling = false;
-
-            function updateHeader() {
-                if (window.scrollY > 20) {
-                    header.classList.add('modern-header-scrolled');
-                } else {
-                    header.classList.remove('modern-header-scrolled');
-                }
-            }
-
-            function throttleScroll() {
-                if (!isScrolling) {
-                    window.requestAnimationFrame(function() {
-                        updateHeader();
-                        isScrolling = false;
-                    });
-                    isScrolling = true;
-                }
-            }
-
-            window.addEventListener('scroll', throttleScroll, { passive: true });
-            updateHeader();
-        })();
-    </script>
-
     <style>
-        .modern-app-branding {
-            text-decoration: none;
-        }
-
         .fb-page-byline {
             margin: -8px 0 24px 0;
             font-size: 14px;
