@@ -2,6 +2,7 @@
 layout: modern-app-page
 title: Privacy Policy
 ios_app_id: 6445907634
+app_icon: /assets/fitnessstats/icon.png
 include_in_header: false
 ---
 

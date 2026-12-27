@@ -10,23 +10,43 @@ intro: "Apple bietet keinen Jahresrückblick für die Apple Watch. Aber jedes Tr
 cta_title: "Dein 2026 ist schon aufgezeichnet."
 cta_text: "Erlaube Apple Health und sieh es dir an. Der Rückblick auf dieses Jahr ist kostenlos."
 hero_shot:
-  image: distance-de.webp
-  video: recap-de.mp4
-  alt: "Der Rückblick eines Beispieljahres, Karte für Karte"
+  image: recap-intro.webp
+  video: recap.mp4
+  alt: "Der FitnessStats-Rückblick eines Beispieljahres, Seite für Seite"
   caption: "Ein Beispieljahr abspielen"
+play_shots:
+  - image: recap-list.webp
+    alt: "Rückblick-Ansicht mit 2026 auf einer großen Karte, der Taste Recap starten und 2025 darunter"
+    caption: "Rückblick öffnen, starten"
+  - image: recap-summary.webp
+    alt: "Letzte Seite des Rückblicks: 289 Trainings, 297 h, 3.390 km, 170.231 kcal, 21.552 m und eine beste Serie von 16 Tagen"
+    caption: "Dein Jahr auf einer Seite"
+  - image: recap-share.webp
+    alt: "Ansicht Teile deinen Rückblick mit den Tasten Bild, Video und Ganzer Rückblick als Video"
+    caption: "Eine Seite teilen oder alles"
 gallery:
-  - image: distance-de.webp
-    alt: "Rückblick-Karte mit der Distanz eines Beispieljahres, 1.482,7 km, etwa 35 Marathons"
+  - image: recap-days.webp
+    alt: "Rückblick-Seite mit dem Kalender der 289 Trainings eines Beispieljahres und der längsten Serie, 16 Tage in Folge"
+    caption: "Deine Trainingstage"
+  - image: recap-distance.webp
+    alt: "Rückblick-Seite mit der Distanz eines Beispieljahres, 3.390 km, aufgeteilt in Radfahren, Laufen und Wandern"
     caption: "Wie weit du gekommen bist"
-  - image: elevation-de.webp
-    alt: "Rückblick-Karte mit dem Anstieg eines Beispieljahres, 17.905 m, etwa 3,7 Mont Blancs"
+  - image: recap-elevation.webp
+    alt: "Rückblick-Seite mit dem Anstieg eines Beispieljahres, 21.552 m, etwa 26 Burj Khalifas, mit einem Gipfel pro Monat"
     caption: "Wie hoch du geklettert bist"
-  - image: standout-de.webp
-    alt: "Rückblick-Karte mit dem längsten Training, dem weitesten und dem größten Anstieg eines Beispieljahres"
-    caption: "Die Tage, die herausragen"
-  - image: summary-de.webp
-    alt: "Zusammenfassung des Rückblicks: 118 Trainings, 123h 50min, 1.482,7 km, 62.364 kcal, 17.905 m und eine beste Serie von 7 Tagen"
-    caption: "Die Karte zum Teilen"
+  - image: recap-standout.webp
+    alt: "Rückblick-Seite mit der herausragenden Einheit eines Beispieljahres, 105 km auf dem Rad, mit der Strecke im Relief"
+    caption: "Der Tag, der herausragt"
+more_shots:
+  - image: year.webp
+    alt: "Dashboard eines Beispieljahres: 3.390 km auf einem Kreis mit einem Strahl pro Woche"
+    caption: "Deine Summen, auf einem Kreis"
+  - image: workout-relief.webp
+    alt: "Eine Beispielwanderung, deren Strecke als 3D-Relief aufragt"
+    caption: "Ein Training im Relief"
+  - image: share-route.webp
+    alt: "Fertiges Bild mit einer Strecke im 3D-Relief und den Zahlen des Trainings"
+    caption: "Ein Bild, bereit zum Posten"
 ios_app_id: 6445907634
 app_name: FitnessStats
 date_published: 2026-11-06
@@ -62,17 +82,47 @@ hreflang:
 ## Dein Rückblick, Schritt für Schritt
 
 1. Installiere [FitnessStats](/fitnessstats/de/) auf deinem iPhone und erlaube der App, deine Trainings aus Apple Health zu lesen.
-2. Im Dezember und Januar wartet dein Jahr oben im Dashboard. Den Rest des Jahres öffnest du **Rückblick** und wählst 2026.
-3. Tippe dich Karte für Karte hindurch.
-4. Auf der letzten Karte teilst du dein Jahr mit Freunden oder in deiner Story.
+2. Tippe auf **Rückblick**, die runde Taste unten rechts. 2026 steht auf der großen Karte, die früheren Jahre darunter. Im Dezember und Januar führt dich auch eine Karte im Dashboard dorthin.
+3. Tippe auf **Recap starten** und sieh zu. Der Rückblick läuft von selbst weiter und dauert etwa eine Minute. Tippe rechts, um weiterzugehen, links, um zurückzugehen, und halte den Finger auf dem Bildschirm, um anzuhalten.
+4. Nach der letzten Seite teilst du eine Seite als Bild oder Video oder den ganzen Rückblick als Video.
 
 Du musst die App nicht das ganze Jahr benutzt haben. Deine Uhr hat schon alles aufgezeichnet.
 
-## So sieht dein Jahr aus
+{% include fitnessstats-shots.html shots=page.play_shots %}
 
-Du siehst, wie viele Trainings du an wie vielen Tagen gemacht hast, deine Stunden, deine Distanz, deine Kalorien und deine Höhenmeter, Monat für Monat. Dann kommen die Sportarten, die du am häufigsten gemacht hast, deine längste Serie und die Einheiten, an die du dich erinnern wirst: die längste, die weiteste, die mit dem größten Anstieg.
+## So sieht dein Jahr aus, Seite für Seite
+
+1. **Dein Rückblick**: dein Jahr als Kreis, ein Strahl pro Woche, mit deinen Trainings und aktiven Tagen.
+2. **2026**: ein Kalender mit jedem Tag, an dem du trainiert hast, und deine längste Serie.
+3. **Gesamtzeit**: deine Stunden, Monat für Monat. Dein bester Monat sticht hervor.
+4. **Distanz**: wie weit insgesamt und in jeder Sportart.
+5. **Strecken**: alle deine Strecken, nebeneinander gezeichnet.
+6. **Anstieg**: was du jeden Monat geklettert bist, verglichen mit etwas, das man sich vorstellen kann.
+7. **Kalorien**: Sportart für Sportart.
+8. **Top-Aktivitäten**: die Sportarten, die du am häufigsten gemacht hast.
+9. **Herzfrequenzzonen**: wo deine Anstrengung lag.
+10. **Herausragende Einheit**: das eine Training, das in Erinnerung bleibt, mit seiner Strecke.
+11. **Der Rückblick**: deine sechs Summen auf einer einzigen Seite.
+
+Eine Seite, die nichts zu zeigen hat, fällt weg: Wer nur drinnen trainiert hat, bekommt keine Seite mit Strecken.
 
 {% include fitnessstats-shots.html shots=page.gallery %}
+
+## Teile eine Seite oder alles
+
+Am Ende des Rückblicks stehen seine Seiten nebeneinander, die mit deinen Summen zuerst. Wische zu der, die dir gefällt, und tippe auf **Bild** oder **Video**. Oder tippe auf **Ganzer Rückblick als Video**: dein Jahr in weniger als einer Minute, im Format einer Story.
+
+Das ist kostenlos. Unten steht dann „Erstellt mit FitnessStats“.
+
+## Jeder Monat hat seinen eigenen
+
+Du musst nicht bis Dezember warten. Oben rechts in der Rückblick-Ansicht wechselst du von **Jahre** zu **Monate**. Der Rückblick auf einen Monat ist kürzer und am letzten Tag des Monats fertig.
+
+## Und dann genauer hinsehen
+
+Der Rückblick erzählt. Für die Einzelheiten zeigt das Dashboard einen Zeitraum als Kreis: Wische darüber, um den Monat oder das Jahr davor zu sehen. Dieser und der letzte Monat sind kostenlos, ein ganzes Jahr gehört zu Premium. Öffne ein Training, und seine Strecke stellt sich bei Anstiegen als Relief auf. Tippe auf Teilen, und die Bilder sind schon fertig. Die Seite jedes Trainings ist kostenlos.
+
+{% include fitnessstats-shots.html shots=page.more_shots %}
 
 ## Geht das auch mit den Apps von Apple?
 
@@ -94,7 +144,7 @@ FitnessStats zählt, was in Apple Health steht. Schau also dort nach.
 
 ## Frag deinen KI-Assistenten nach deinem Jahr
 
-Für einen zweiten Blick kopiert **An KI exportieren** in deinem Profil eine Zusammenfassung deiner Trainings mit einer fertigen Frage. Füge sie in deinen KI-Assistenten ein und frag, was sich zwischen der ersten und der zweiten Jahreshälfte verändert hat. FitnessStats selbst sendet nichts. Jüngere Zeiträume wie die letzten 90 Tage kannst du kostenlos exportieren; ein ganzes Jahr gehört zu Premium.
+Für einen zweiten Blick kopiert **An KI exportieren** in deinem Profil eine Zusammenfassung deiner Trainings mit einer fertigen Frage. Füge sie in deinen KI-Assistenten ein und frag, was sich zwischen der ersten und der zweiten Jahreshälfte verändert hat. FitnessStats selbst sendet nichts. Diesen und den letzten Monat kannst du kostenlos exportieren; ein ganzes Jahr gehört zu Premium.
 
 ## Wer diese App macht
 

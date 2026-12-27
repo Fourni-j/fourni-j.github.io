@@ -8,5 +8,5 @@ rating_value: 4.7
 rating_count: 18
 rating_url: "https://apps.apple.com/us/app/fitness-stats-activity-recap/id6445907634"
 store_name: "Fitness Stats: Wrapped & Recap"
-icon: /assets/app-pages/fitnessstats-icon.png
+icon: /assets/fitnessstats/icon.png
 source: "https://itunes.apple.com/lookup?id=6445907634&country=us"

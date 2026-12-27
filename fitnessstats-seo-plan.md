@@ -6,9 +6,9 @@ Le sujet, pour l'instant : **le récap de l'année**, avec l'Apple Watch, avec S
 
 | | Page | Ce que les gens cherchent | Demande | Où on en est |
 |---|---|---|---|---|
-| 1 | Avoir le récap de l'année avec l'Apple Watch | « apple fitness wrapped », « apple watch year in review », « fitness wrapped 2026 » (popularité 35 sur l'App Store américain) | Forte en anglais, et la même en France et en Allemagne | Refait en en, fr, de. Mêmes adresses |
-| 2 | Bilan annuel Strava sans abonnement | « how to see strava year in sport without subscription », « strava jahresrückblick kostenlos », « bilan strava 2026 » | Forte en anglais et en allemand, plus faible en français | Écrit en en, fr, de |
-| 3 | Bilan annuel Garmin sans Connect+ | « garmin year in review free », « garmin wrapped 2026 », « garmin bilan annuel », « garmin jahresrückblick anzeigen » | Forte dans les trois langues | Écrit en en, fr, de |
+| 1 | Avoir le récap de l'année avec l'Apple Watch | « apple fitness wrapped », « apple watch year in review », « fitness wrapped 2026 » (popularité 35 sur l'App Store américain) | Forte en anglais, et la même en France et en Allemagne | Refait pour la 3.0 en en, fr, de. Mêmes adresses |
+| 2 | Bilan annuel Strava sans abonnement | « how to see strava year in sport without subscription », « strava jahresrückblick kostenlos », « bilan strava 2026 » | Forte en anglais et en allemand, plus faible en français | Écrit pour la 3.0 en en, fr, de |
+| 3 | Bilan annuel Garmin sans Connect+ | « garmin year in review free », « garmin wrapped 2026 », « garmin bilan annuel », « garmin jahresrückblick anzeigen » | Forte dans les trois langues | Écrit pour la 3.0 en en, fr, de |
 | 4 | Voir ses stats : totaux par mois et par année | « how to see total miles run on apple watch », « how to see yearly miles on apple watch », « apple watch gesamtkilometer anzeigen » | Bonne en anglais et en allemand. En français, presque rien pour « voir ses statistiques » ; plutôt « historique exercice apple watch » | À écrire |
 | 5 | Widgets pour ses séances | « workout widget iphone », « running widget iphone », « apple fitness widget lock screen », « strava widget iphone weekly mileage » | Moyenne en anglais. **Presque rien en français et en allemand** | À écrire, en anglais seulement |
 | 6 | Quelles apps enregistrent dans Apple Santé | « peloton apple health », « coros apple health sync », « polar apple health »… | Chaque marque est recherchée, mais pour dépanner une synchro, pas pour trouver une app de stats | Une seule page d'ensemble, pas une par marque |
@@ -35,18 +35,17 @@ FitnessStats lit Apple Santé, et rien d'autre. Ne jamais écrire « connecter S
 
 **Doublons** (vérifié dans le code, 2.8.4 et 3.0) : si la montre et Strava enregistrent la même séance dans Santé, FitnessStats compte les deux. Le tableau de bord filtre par app, le Récap compte tout. Les pages l'expliquent.
 
-## Ce qui peut partir avant la 3.0
+## Quand ça part
 
-**Les pages 1, 2 et 3, dans les trois langues.** Elles décrivent seulement ce que fait la 2.8.4, avec ses captures. C'est urgent : la demande retombe après janvier, et le récap 2026 n'est gratuit que jusqu'au 31 janvier.
-
-Au moment de les publier seules, les liens vers les pages d'accueil française et allemande doivent pointer vers la page anglaise, puisqu'elles attendent la 3.0.
-
-Tout le reste attend :
+**Tout part le jour de la sortie de la 3.0**, les guides compris : ils montrent le Récap de la 3.0 et ses règles de gratuité.
 
 - **Juste avant l'envoi à Apple** : la politique de confidentialité.
-- **Le jour de la sortie** : les pages d'accueil en, fr, de, la carte FitnessStats en haut du site, les captures 3.0 dans les guides, l'article « FitnessStats 3.0 », et le lien « What's new » de l'en-tête qui y mène (`nav` dans `_data/fitnessstats_i18n.yml`). Mettre aussi à jour `_data/fitnessstats.yml` et `llms.txt`.
+- **Le jour de la sortie** : les pages d'accueil et les neuf guides (en, fr, de), la carte FitnessStats en haut du site, l'article « FitnessStats 3.0 » (`_posts/2026-12-27-fitnessstats-3-0.md`, à renommer avec la date du jour). Mettre aussi à jour la version dans `_data/fitnessstats.yml`.
+- **Avant de publier la page Garmin** : ouvrir à la main son aide sur Apple Santé (lien plus bas).
 
-L'article 3.0 : un problème par nouveauté, dans l'ordre de la page d'accueil (récap, séance en relief et relecture, partage, historique), avec les vidéos déjà faites.
+La demande retombe après janvier, et le Récap 2026 n'est gratuit que jusqu'au 31 janvier. **Si la 3.0 sort après**, il faut revoir les phrases « gratuit jusqu'au 31 janvier 2027 » dans les guides et l'article.
+
+L'article sur la 2.8 reste en ligne comme archive. Aucune page récente n'y mène.
 
 ## Comment on saura si ça marche
 

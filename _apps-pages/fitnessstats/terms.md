@@ -2,10 +2,11 @@
 layout: modern-app-page
 title: Terms of Use
 ios_app_id: 6445907634
+app_icon: /assets/fitnessstats/icon.png
 include_in_header: false
 ---
 
-**Last updated:** November 6, 2026
+**Last updated:** December 27, 2026
 
 These terms govern your use of FitnessStats, the iPhone app with its widgets and Shortcuts actions (the "app"), published by Charles-Adrien Fournier, an independent developer ("we", "us"). By downloading or using the app, you accept these terms. If you do not agree with them, please do not use the app. Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies to the app.
 
@@ -23,7 +24,7 @@ See also the [Privacy Policy](/fitnessstats/privacypolicy).
 
 ## Sharing, exports and other services
 
-You decide what to share and where: a workout image or video, a summary copied with Export to AI, a CSV or JSON export, or the result of a Shortcuts action. Content you send to another app or service, such as a social network or an AI assistant like ChatGPT, Claude or Gemini, is handled under that service's own terms and privacy policy. FitnessStats does not send anything to these services itself, and we are not responsible for what they do with your content or for the answers and training plans they produce.
+You decide what to share and where: a workout image or video, a summary copied with Export to AI, a CSV or JSON export, or the result of a Shortcuts action. Content you send to another app or service, such as a social network or an AI assistant, is handled under that service's own terms and privacy policy. FitnessStats does not send anything to these services itself, and we are not responsible for what they do with your content or for the answers and training plans they produce.
 
 Only share what you are comfortable making visible: a route on a map can show places you visit often, such as your home. Only use photos you own or have permission to use.
 
@@ -33,7 +34,7 @@ FitnessStats is for fitness tracking and information only. It is not a medical a
 
 ## FitnessStats Premium
 
-FitnessStats is free to download. **FitnessStats Premium** is an optional one-time in-app purchase, not a subscription. It unlocks the features shown in the app before you buy, such as periods longer than 90 days up to all time, the Recaps of earlier years, the route heatmap, every share layout without the watermark, and CSV and JSON export.
+FitnessStats is free to download. **FitnessStats Premium** is an optional one-time in-app purchase, not a subscription. It unlocks the features shown in the app before you buy, such as your complete history beyond this month and last month, custom periods, the Recaps of earlier years, the complete route heatmap, every widget, more share looks without the watermark, and CSV and JSON export.
 
 - The price is shown in the app before you buy and may vary by country.
 - Payment is charged to your Apple Account when you confirm the purchase. There is no renewal and no recurring charge.

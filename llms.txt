@@ -66,4 +66,4 @@
 ## Articles
 
 - [Blog](https://cafournier.com/blog/): Articles about iOS development, Swift, and indie app projects.
-- [FitnessStats 2.8: Share your workouts](https://cafournier.com/fitnessstats-2-8): October 2026 release article with short screen recordings for FitnessStats, the Apple Health workout statistics app: a share editor that turns any workout into an image or a video where the route draws itself (triathlon legs included), and Export to AI, which copies a private summary of the user's training for an AI assistant.
+- [FitnessStats 3.0: See what your year adds up to](https://cafournier.com/fitnessstats-3-0): Release article with screen recordings for FitnessStats, the Apple Health workout statistics app: a yearly Recap to watch and share as a video, workouts replayed along their route in 3D relief, ready-made share images, a dial to compare months and years, and goals for the year.

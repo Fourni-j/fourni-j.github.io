@@ -10,17 +10,27 @@ intro: "Strava keeps its Year in Sport for subscribers. If your activities are a
 cta_title: "Your year, wherever you recorded it."
 cta_text: "FitnessStats reads Apple Health and plays your 2026 back. This year’s Recap is free."
 hero_shot:
-  image: elevation-en.webp
-  video: recap-en.mp4
-  alt: "The FitnessStats Recap of a sample year, playing card by card"
+  image: recap-routes.webp
+  video: recap.mp4
+  alt: "The FitnessStats Recap of a sample year, playing page by page"
   caption: "A sample year in FitnessStats"
+play_shots:
+  - image: recap-list.webp
+    alt: "Recap screen with 2026 on a large card, its Play recap button, and 2025 below"
+    caption: "Open Recap, press play"
+  - image: recap-summary.webp
+    alt: "Last page of the Recap: 289 workouts, 297 hours, 2,106 mi, 170,231 kcal, 70,709 ft and a best streak of 16 days"
+    caption: "Your year on one page"
+  - image: recap-share.webp
+    alt: "Share your recap screen with the Image, Video and The whole recap as a video buttons"
+    caption: "Share a page, or all of it"
 ios_app_id: 6445907634
 app_name: FitnessStats
 date_published: 2026-12-27
 date_modified: 2026-12-27
 related_links:
   - title: "How to get your 2026 recap from Apple Watch"
-    description: "Every card of the Recap, and what Apple’s own apps show."
+    description: "Every page of the Recap, and what Apple’s own apps show."
     url: /fitnessstats/apple-watch-year-in-review/
   - title: "Garmin year in review without Connect+"
     description: "Your yearly totals, and what reaches your iPhone."
@@ -81,10 +91,13 @@ So turn it on now for the year ahead, and don’t expect it to fill in the month
 ## Play your year
 
 1. Install [FitnessStats](/fitnessstats/) and allow it to read your workouts from Apple Health.
-2. In December and January, your year is at the top of the dashboard. The rest of the year, open **Recap** and pick 2026.
-3. Tap through your distance, your hours, your best month, your longest streak and your biggest days, then share the last card.
+2. Tap **Recap**, the round button at the bottom right, then **Play recap** on 2026. In December and January, a card on the dashboard takes you there too.
+3. Watch it page by page: the days you trained, your hours, your distance, your routes if Strava sent them, your standout session, then your totals.
+4. Share a page as an image or a video, or tap **The whole recap as a video**.
 
-The 2026 Recap is free until January 31, 2027. Earlier years come with Premium, a one-time purchase.
+The 2026 Recap is free until January 31, 2027, sharing included. Earlier years come with Premium, a one-time purchase.
+
+{% include fitnessstats-shots.html shots=page.play_shots %}
 
 ## Watch out for duplicates
 

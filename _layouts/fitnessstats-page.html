@@ -16,9 +16,9 @@
                     <div>
                         <h1 class="fs-title">{{ page.title }}</h1>
                         <p class="fs-lead">{{ page.intro }}</p>
-                        {% if page.date_modified %}<p class="fs-byline">{{ t.byline_prefix }} <a href="{{ '/' | relative_url }}">Charles-Adrien Fournier</a>, {{ t.byline_role }}. {{ t.byline_updated }} <time datetime="{{ page.date_modified | date: '%Y-%m-%d' }}">{{ page.date_modified_display | default: page.date_modified | date: '%B %-d, %Y' }}</time></p>{% endif %}
+                        {% if page.date_modified %}<p class="fs-byline">{{ t.byline_prefix }} <a href="{{ '/' | relative_url }}">Charles-Adrien Fournier</a>, {{ t.byline_role }}. {{ t.byline_updated }} <time datetime="{{ page.date_modified | date: '%Y-%m-%d' }}">{% if page.date_modified_display %}{{ page.date_modified_display }}{% else %}{{ page.date_modified | date: '%B %-d, %Y' }}{% endif %}</time></p>{% endif %}
                     </div>
-                    {% if page.hero_shot %}{% assign media = page.media | default: '/assets/images/fitnessstats/year-in-review/' %}<figure class="fs-hero-shot">
+                    {% if page.hero_shot %}{% assign media = '/assets/fitnessstats/' | append: fs_lang | append: '/' %}<figure class="fs-hero-shot">
                         {% include fitnessstats-phone.html shot=page.hero_shot media=media t=t %}
                         <figcaption class="fs-caption">{{ page.hero_shot.caption }}</figcaption>
                     </figure>{% endif %}

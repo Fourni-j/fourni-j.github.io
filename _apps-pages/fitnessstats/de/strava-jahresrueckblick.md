@@ -10,10 +10,20 @@ intro: "Strava behält seinen Jahresrückblick, das Year in Sport, den Abonnente
 cta_title: "Dein Jahr, egal womit du es aufgezeichnet hast."
 cta_text: "FitnessStats liest Apple Health und spielt dein 2026 ab. Der Rückblick auf dieses Jahr ist kostenlos."
 hero_shot:
-  image: elevation-de.webp
-  video: recap-de.mp4
-  alt: "Der FitnessStats-Rückblick eines Beispieljahres, Karte für Karte"
+  image: recap-routes.webp
+  video: recap.mp4
+  alt: "Der FitnessStats-Rückblick eines Beispieljahres, Seite für Seite"
   caption: "Ein Beispieljahr in FitnessStats"
+play_shots:
+  - image: recap-list.webp
+    alt: "Rückblick-Ansicht mit 2026 auf einer großen Karte, der Taste Recap starten und 2025 darunter"
+    caption: "Rückblick öffnen, starten"
+  - image: recap-summary.webp
+    alt: "Letzte Seite des Rückblicks: 289 Trainings, 297 h, 3.390 km, 170.231 kcal, 21.552 m und eine beste Serie von 16 Tagen"
+    caption: "Dein Jahr auf einer Seite"
+  - image: recap-share.webp
+    alt: "Ansicht Teile deinen Rückblick mit den Tasten Bild, Video und Ganzer Rückblick als Video"
+    caption: "Eine Seite teilen oder alles"
 ios_app_id: 6445907634
 app_name: FitnessStats
 date_published: 2026-12-27
@@ -21,7 +31,7 @@ date_modified: 2026-12-27
 date_modified_display: "27. Dezember 2026"
 related_links:
   - title: "Dein Apple-Watch-Rückblick 2026"
-    description: "Alle Karten des Rückblicks und was die Apps von Apple zeigen."
+    description: "Alle Seiten des Rückblicks und was die Apps von Apple zeigen."
     url: /fitnessstats/de/apple-watch-jahresrueckblick/
   - title: "Garmin-Jahresrückblick ohne Connect+"
     description: "Deine Jahressummen und was auf deinem iPhone ankommt."
@@ -82,10 +92,13 @@ Schalte es also jetzt für das kommende Jahr ein und rechne nicht damit, dass es
 ## Dein Jahr ansehen
 
 1. Installiere [FitnessStats](/fitnessstats/de/) und erlaube der App, deine Trainings aus Apple Health zu lesen.
-2. Im Dezember und Januar steht dein Jahr oben im Dashboard. Den Rest des Jahres öffnest du **Rückblick** und wählst 2026.
-3. Tippe dich durch deine Distanz, deine Stunden, deinen besten Monat, deine längste Serie und deine größten Tage und teile die letzte Karte.
+2. Tippe auf **Rückblick**, die runde Taste unten rechts, und dann bei 2026 auf **Recap starten**. Im Dezember und Januar führt dich auch eine Karte im Dashboard dorthin.
+3. Sieh dir Seite für Seite an: deine Trainingstage, deine Stunden, deine Distanz, deine Strecken, wenn Strava sie gesendet hat, deine herausragende Einheit und zum Schluss deine Summen.
+4. Teile eine Seite als Bild oder Video oder tippe auf **Ganzer Rückblick als Video**.
 
-Der Rückblick 2026 ist bis zum 31. Januar 2027 kostenlos. Frühere Jahre gehören zu Premium, einem einmaligen Kauf.
+Der Rückblick 2026 ist bis zum 31. Januar 2027 kostenlos, das Teilen auch. Frühere Jahre gehören zu Premium, einem einmaligen Kauf.
+
+{% include fitnessstats-shots.html shots=page.play_shots %}
 
 ## Achte auf doppelte Trainings
 

@@ -10,23 +10,43 @@ intro: "Apple doesn’t make a year in review for the Apple Watch. But every wor
 cta_title: "Your 2026 is already recorded."
 cta_text: "Allow Apple Health and watch it back. This year’s Recap is free."
 hero_shot:
-  image: distance-en.webp
-  video: recap-en.mp4
-  alt: "The Recap of a sample year, playing card by card"
+  image: recap-intro.webp
+  video: recap.mp4
+  alt: "The FitnessStats Recap of a sample year, playing page by page"
   caption: "Play a sample year"
+play_shots:
+  - image: recap-list.webp
+    alt: "Recap screen with 2026 on a large card, its Play recap button, and 2025 below"
+    caption: "Open Recap, press play"
+  - image: recap-summary.webp
+    alt: "Last page of the Recap: 289 workouts, 297 hours, 2,106 mi, 170,231 kcal, 70,709 ft and a best streak of 16 days"
+    caption: "Your year on one page"
+  - image: recap-share.webp
+    alt: "Share your recap screen with the Image, Video and The whole recap as a video buttons"
+    caption: "Share a page, or all of it"
 gallery:
-  - image: distance-en.webp
-    alt: "Recap card with the distance of a sample year, 921.3 mi, about 35 marathons"
+  - image: recap-days.webp
+    alt: "Recap page with a calendar of the 289 workouts of a sample year and its longest streak, 16 days in a row"
+    caption: "Every day you trained"
+  - image: recap-distance.webp
+    alt: "Recap page with the distance of a sample year, 2,106 mi, split between cycling, running and hiking"
     caption: "How far you went"
-  - image: elevation-en.webp
-    alt: "Recap card with the climbing of a sample year, 58,745 ft, about 3.7 Mont Blancs"
+  - image: recap-elevation.webp
+    alt: "Recap page with the climbing of a sample year, 70,709 ft, about 26 Burj Khalifas, as one peak per month"
     caption: "How high you climbed"
-  - image: standout-en.webp
-    alt: "Recap card with the longest workout, the farthest one and the biggest climb of a sample year"
-    caption: "The days that stood out"
-  - image: summary-en.webp
-    alt: "Recap summary card: 118 workouts, 123h 50m, 921.3 mi, 62,364 kcal, 58,745 ft and a best streak of 7 days"
-    caption: "The card to share"
+  - image: recap-standout.webp
+    alt: "Recap page with the standout session of a sample year, a 65.2 mi ride, its route drawn in relief"
+    caption: "The day that stands out"
+more_shots:
+  - image: year.webp
+    alt: "Dashboard of a sample year: 2,106 mi on a dial with one ray per week"
+    caption: "Your totals, on a dial"
+  - image: workout-relief.webp
+    alt: "A sample hike with its route standing in 3D relief"
+    caption: "A workout in relief"
+  - image: share-route.webp
+    alt: "Ready-made image with a route in 3D relief and the workout’s figures"
+    caption: "An image, ready to post"
 ios_app_id: 6445907634
 app_name: FitnessStats
 date_published: 2026-11-06
@@ -61,17 +81,47 @@ hreflang:
 ## Get your recap, step by step
 
 1. Install [FitnessStats](/fitnessstats/) on your iPhone and allow it to read your workouts from Apple Health.
-2. In December and January, your year is waiting at the top of the dashboard. The rest of the year, open **Recap** and pick 2026.
-3. Tap through it, one card at a time.
-4. On the last card, share your year with friends or in your story.
+2. Tap **Recap**, the round button at the bottom right. 2026 is on the large card, with the earlier years below. In December and January, a card on the dashboard takes you there too.
+3. Tap **Play recap** and watch. It moves on by itself and lasts about a minute. Tap the right side to skip ahead, the left side to go back, and hold to pause.
+4. After the last page, share one page as an image or a video, or the whole Recap as a video.
 
 You don’t need to have used the app during the year. Your watch has already done the recording.
 
-## What your year looks like
+{% include fitnessstats-shots.html shots=page.play_shots %}
 
-You see how many workouts you did and on how many days, your hours, your distance, your calories and your climbing, month by month. Then come the sports you came back to most, your longest streak, and the sessions you’ll remember: the longest, the farthest, the biggest climb.
+## What your year looks like, page by page
+
+1. **Your recap**: your year as a circle, one ray per week, with your workouts and your active days.
+2. **2026**: a calendar of every day you trained, and your longest streak.
+3. **Total time**: your hours, month by month. Your best month stands out.
+4. **Distance**: how far in all, and in each sport.
+5. **Routes**: every route you took, drawn side by side.
+6. **Elevation**: what you climbed each month, compared with something you can picture.
+7. **Calories**: sport by sport.
+8. **Top activities**: the sports you came back to most.
+9. **Heart Rate Zones**: where your effort went.
+10. **Standout session**: the one workout to remember, with its route.
+11. **The recap**: your six totals on a single page.
+
+A page with nothing to show is left out: no Routes page if you only trained indoors.
 
 {% include fitnessstats-shots.html shots=page.gallery %}
+
+## Share it, one page or all of it
+
+When the Recap ends, its pages line up, the one with your totals first. Swipe to the one you like, then tap **Image** or **Video**. Or tap **The whole recap as a video**: your year in under a minute, in the format of a story.
+
+It’s free. What you share says “Made with FitnessStats” at the bottom.
+
+## Every month has its own
+
+You don’t have to wait for December. At the top right of the Recap screen, switch from **Years** to **Months**. A month’s Recap is shorter, and it’s ready on the last day of the month.
+
+## Then look closer
+
+The Recap is the story. For the detail, the dashboard puts a period on a dial: swipe it to see the month or the year before. This month and last month are free, a whole year is part of Premium. Open a workout and its route stands up in relief when it climbs. Tap Share and the images are already made. Every workout’s page is free.
+
+{% include fitnessstats-shots.html shots=page.more_shots %}
 
 ## Can you do it with Apple’s own apps?
 
@@ -93,7 +143,7 @@ FitnessStats counts what is in Apple Health, so that’s where to look.
 
 ## Ask your AI assistant about your year
 
-If you want a second look, **Export to AI** in your profile copies a summary of your workouts with a ready-made question. Paste it into your AI assistant and ask what changed between the first and the second half of your year. FitnessStats sends nothing on its own. Recent periods, like the last 90 days, are free to export; a whole year is part of Premium.
+If you want a second look, **Export to AI** in your profile copies a summary of your workouts with a ready-made question. Paste it into your AI assistant and ask what changed between the first and the second half of your year. FitnessStats sends nothing on its own. This month and last month are free to export; a whole year is part of Premium.
 
 ## Who makes this
 

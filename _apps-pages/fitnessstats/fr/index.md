@@ -11,7 +11,7 @@ hreflang:
   fr: /fitnessstats/fr/
   de: /fitnessstats/de/
 
-hero_title: Toutes vos séances, ça donne quoi ?
+hero_title: Toutes vos séances, ça donne quoi ?
 hero_lead: Votre montre les enregistre toutes, puis les range dans une liste. FitnessStats
   en fait une année à regarder, à comparer et à partager.
 
@@ -63,7 +63,7 @@ share:
     alt: Image partagée avec la distance en un seul grand chiffre
 
 history:
-  problem: L’an dernier, c’était mieux ? Pas besoin d’un tableur pour le savoir.
+  problem: L’an dernier, c’était mieux ? Pas besoin d’un tableur pour le savoir.
   title: Remontez d’un an. Ou de cinq.
   text: Un rayon par semaine, plus long quand vous en avez fait plus. Balayez le cadran,
     et le mois ou l’année d’avant prend sa place, aussi loin que remonte Apple Santé.
@@ -82,26 +82,26 @@ once:
       envoyées ailleurs.
 
 faq:
-- question: D’où viennent les données de FitnessStats ?
+- question: D’où viennent les données de FitnessStats ?
   answer: D’Apple Santé. FitnessStats lit les entraînements enregistrés par votre Apple
     Watch, votre iPhone et vos autres apps de sport. L’app n’enregistre rien elle-même,
     donc chaque chiffre est aussi précis que l’appareil ou l’app qui l’a mesuré.
-- question: Est-ce que ça marche avec Garmin, Strava ou d’autres apps ?
+- question: Est-ce que ça marche avec Garmin, Strava ou d’autres apps ?
   answer: Oui, à condition que l’app enregistre ses entraînements dans Apple Santé. FitnessStats
     lit Apple Santé, pas ces services directement.
-- question: FitnessStats est-elle gratuite ?
+- question: FitnessStats est-elle gratuite ?
   answer: Le téléchargement est gratuit, avec ce mois-ci, le mois dernier et le récap de
     l’année en cours. FitnessStats Premium est un achat unique, pas un abonnement. Il ajoute
     tout votre historique et la carte de tous vos tracés, les récaps des années passées, les
     périodes personnalisées, tous les widgets et les images sans filigrane.
-- question: Mes données de santé restent-elles privées ?
+- question: Mes données de santé restent-elles privées ?
   answer: Oui. Vos entraînements sont traités sur votre iPhone, et FitnessStats n’envoie
     pas vos données Apple Santé. Elles ne quittent l’app que si vous les partagez ou les
     exportez vous-même.
-- question: Sur quels appareils ?
+- question: Sur quels appareils ?
   answer: Sur iPhone, avec iOS 26 ou version ultérieure. Les zones cardiaques demandent
     iOS 27. Les séances de votre Apple Watch arrivent par Apple Santé, sur votre iPhone.
-- question: FitnessStats est-elle une app médicale ?
+- question: FitnessStats est-elle une app médicale ?
   answer: Non. FitnessStats sert à suivre votre activité, à titre d’information, et ne donne
     aucun avis médical. Parlez-en à un professionnel de santé avant de commencer ou de changer
     un programme d’exercice.
