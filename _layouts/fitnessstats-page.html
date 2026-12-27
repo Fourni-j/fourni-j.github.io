@@ -5,17 +5,17 @@
 {% assign app = site.data.fitnessstats %}
 {% assign ct = page.ct | prepend: 'ct=' %}
 {% include fitnessstats-head.html %}
-<body class="modern-layout fs">
+<body class="modern-layout dark-theme fs">
     <a class="fs-skip" href="#main">{{ t.skip }}</a>
     {% assign ct_header = ct | append: '-header' %}{% include fitnessstats-header.html ct=ct_header %}
 
     <main id="main">
         <article>
-            <header class="fs-hero fs-hero--guide">
+            <header class="fs-hero fs-hero--guide{% unless page.hero_shot %} fs-hero--text{% endunless %}">
                 <div class="fs-wrap">
                     <div>
                         <h1 class="fs-title">{{ page.title }}</h1>
-                        <p class="fs-lead">{{ page.intro }}</p>
+                        {% if page.intro %}<p class="fs-lead">{{ page.intro }}</p>{% endif %}
                         {% if page.date_modified %}<p class="fs-byline">{{ t.byline_prefix }} <a href="{{ '/' | relative_url }}">Charles-Adrien Fournier</a>, {{ t.byline_role }}. {{ t.byline_updated }} <time datetime="{{ page.date_modified | date: '%Y-%m-%d' }}">{% if page.date_modified_display %}{{ page.date_modified_display }}{% else %}{{ page.date_modified | date: '%B %-d, %Y' }}{% endif %}</time></p>{% endif %}
                     </div>
                     {% if page.hero_shot %}{% assign media = '/assets/fitnessstats/' | append: fs_lang | append: '/' %}<figure class="fs-hero-shot">
@@ -41,13 +41,13 @@
             </div>
         </section>{% endif %}
 
-        <section class="fs-final">
+        {% if page.cta_title %}<section class="fs-final">
             <div class="fs-wrap">
                 <h2 class="fs-title">{{ page.cta_title }}</h2>
                 <p class="fs-lead">{{ page.cta_text }}</p>
                 <a class="fs-store" href="{% assign ct_bottom = ct | append: '-bottom' %}{{ t.app_store_url | replace: 'ct=cafournier', ct_bottom | escape }}" target="_blank" rel="noopener"><img src="{{ '/assets/app-pages/appstore.svg' | relative_url }}" alt="{{ t.download_alt | escape }}" width="180" height="60"></a>
             </div>
-        </section>
+        </section>{% endif %}
 
         {% if page.related_links %}<nav class="fs-wrap fs-related" aria-labelledby="related-title">
             <h2 id="related-title">{{ t.related_title }}</h2>

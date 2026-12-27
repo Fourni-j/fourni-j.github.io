@@ -1,13 +1,13 @@
-{% comment %}The header of every 3.0 FitnessStats page: pages only, no anchors. `ct` names the App Store campaign token of the page's header button.{% endcomment %}
-<header class="fs-header">
-    <div class="fs-wrap">
-        <a class="fs-brand" href="{{ t.home_url | relative_url }}" aria-label="{{ t.home_aria | escape }}">
-            <img src="{{ '/assets/fitnessstats/icon.webp' | relative_url }}" width="32" height="32" alt="">
-            <span>FitnessStats</span>
+{% comment %}The header of every 3.0 FitnessStats page: pages only, no anchors. The same bar as FridgeBuddy's (_sass/_modern-header.scss). `ct` names the App Store campaign token of the page's header button.{% endcomment %}
+<header class="modern-header fs-header">
+    <nav class="modern-nav fs-wrap">
+        <a class="modern-app-branding" href="{{ t.home_url | relative_url }}" aria-label="{{ t.home_aria | escape }}">
+            <img class="modern-header-app-icon" src="{{ '/assets/fitnessstats/icon.webp' | relative_url }}" width="36" height="36" alt="">
+            <span class="modern-header-app-name">FitnessStats</span>
         </a>
-        <nav>{% for link in t.nav %}<a href="{{ link.url | relative_url }}">{{ link.text }}</a>{% endfor %}</nav>
-        <a href="{{ t.app_store_url | replace: 'ct=cafournier', include.ct | escape }}" target="_blank" rel="noopener">
+        <div class="modern-nav-links">{% for link in t.nav %}<a class="modern-nav-link" href="{{ link.url | relative_url }}">{{ link.text }}</a>{% endfor %}</div>
+        <a class="modern-appstore-header-btn" href="{{ t.app_store_url | replace: 'ct=cafournier', include.ct | escape }}" target="_blank" rel="noopener">
             <img src="{{ '/assets/app-pages/appstore-header.svg' | relative_url }}" alt="{{ t.download_alt | escape }}" width="120" height="40">
         </a>
-    </div>
+    </nav>
 </header>

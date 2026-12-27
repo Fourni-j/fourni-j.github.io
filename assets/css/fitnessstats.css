@@ -18,6 +18,10 @@
     --fs-muted: rgb(255 255 255 / 68%);
     --fs-card: rgb(255 255 255 / 8.5%);
     --fs-line: rgb(255 255 255 / 16%);
+    --modern-primary: var(--fs-distance);
+    --modern-text-primary: #fff;
+    --modern-text-secondary: #e5e5e5;
+    --modern-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 50%), 0 4px 6px -2px rgb(0 0 0 / 40%);
     --fs-display: 'Archivo', 'Arial Narrow', sans-serif;
     margin: 0;
     background: #000;
@@ -35,17 +39,36 @@
 .fs a { color: inherit; }
 .fs :is(a, button, summary, [tabindex]):focus-visible { outline: 3px solid var(--fs-distance); outline-offset: 4px; }
 .fs-wrap { width: min(100% - 40px, 1120px); margin-inline: auto; }
-.fs-skip { position: absolute; left: 20px; top: -100px; z-index: 30; padding: 12px 20px; background: #fff; color: #000 !important; }
+.fs-skip { position: absolute; left: 20px; top: -100px; z-index: 60; padding: 12px 20px; background: #fff; color: #000 !important; }
 .fs-skip:focus { top: 12px; }
 
-/* Header: the same on every FitnessStats page. */
-.fs-header { position: sticky; top: 0; z-index: 20; background: rgb(0 0 0 / 48%); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
-.fs-header .fs-wrap { display: flex; align-items: center; gap: 28px; min-height: 64px; }
-.fs-brand { display: flex; align-items: center; gap: 10px; margin-right: auto; font-weight: 600; text-decoration: none; }
-.fs-brand img { border-radius: 8px; }
-.fs-header nav { display: flex; gap: 28px; }
-.fs-header nav a { color: var(--fs-muted); font-size: .9375rem; text-decoration: none; white-space: nowrap; }
-.fs-header nav a:hover { color: #fff; }
+/* Header: FridgeBuddy's (_sass/_modern-header.scss), over the page so that the hero's colour runs
+   behind it and nothing moves when it shrinks. At the top it lines up with the text; once scrolled,
+   the pill has FridgeBuddy's width. --fs-bar is the room it takes above what stays in place. */
+:root { --fs-bar: 82px; scroll-padding-top: calc(var(--fs-bar) + 14px); }
+/* Without JavaScript there's no pill: it stays at the top of the page. */
+.fs-header { --pill: 4px; position: absolute; }
+.fs-header.is-following { position: fixed; }
+.fs-header .modern-nav { margin-inline: auto; }
+.fs-header.modern-header-scrolled .modern-nav { width: calc(min(100% - 40px, 1120px) - 2 * var(--pill)); margin-inline: auto; }
+.fs-header .modern-app-branding { flex-shrink: 0; }
+.fs-header .modern-nav-links { margin-left: auto; }
+.fs-header .modern-nav-link { color: var(--modern-text-secondary); white-space: nowrap; }
+.fs-header .modern-nav-link:hover { color: var(--modern-primary); }
+.fs-header .modern-appstore-header-btn img { width: auto; height: 36px; }
+.fs-header.modern-header-scrolled .modern-appstore-header-btn img { height: 32px; }
+@media (min-width: 1050px) { .fs-header { --pill: clamp(24px, (1248px - 100vw) / 2, 44px); } }
+@media (max-width: 767px) {
+    .fs-header .modern-appstore-header-btn img { height: 32px; }
+    .fs-header.modern-header-scrolled .modern-appstore-header-btn img { height: 28px; }
+}
+@media (max-width: 639px) {
+    :root { --fs-bar: 74px; }
+    .fs-header { --pill: -4px; }
+    .fs-header .modern-nav { gap: 12px; }
+    .fs-header .modern-appstore-header-btn img { height: 28px; }
+    .fs-header.modern-header-scrolled .modern-nav { padding: 10px 12px; }
+}
 
 /* Titles and figures */
 .fs-title { font-family: var(--fs-display); font-stretch: 75%; font-variation-settings: 'wdth' 75; font-weight: 800; line-height: 1; letter-spacing: -.008em; word-spacing: .06em; text-wrap: balance; }
@@ -55,7 +78,7 @@ h2.fs-title { font-size: clamp(2.6rem, 5vw, 4.25rem); }
 .fs-problem { color: var(--fs-muted); font-size: clamp(1.0625rem, 1.5vw, 1.25rem); font-weight: 500; text-wrap: balance; }
 
 /* Hero */
-.fs-hero { --glow: var(--fs-glow-distance); position: relative; isolation: isolate; margin-top: -64px; padding: 128px 0 88px; }
+.fs-hero { --glow: var(--fs-glow-distance); position: relative; isolation: isolate; padding: 128px 0 88px; }
 .fs-hero::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgb(var(--glow) / 24%), rgb(var(--glow) / 8%) 48%, transparent); }
 .fs-hero[data-metric='duration'] { --glow: var(--fs-glow-duration); }
 .fs-hero[data-metric='energy'] { --glow: var(--fs-glow-energy); }
@@ -145,6 +168,9 @@ h2.fs-title { font-size: clamp(2.6rem, 5vw, 4.25rem); }
 .fs-hero--guide .fs-wrap { grid-template-columns: minmax(0, 1fr) minmax(0, 270px); gap: 88px; }
 .fs-hero--guide h1.fs-title { font-size: clamp(2.75rem, 5vw, 4.25rem); }
 .fs-hero--guide .fs-lead { margin: 24px 0 20px; max-width: 36em; }
+/* No phone beside the title: it lines up with the text (privacy policy, terms). */
+.fs-hero--text { padding-bottom: 40px; }
+.fs-hero--text .fs-wrap > * { grid-column: 1 / -1; width: min(100%, 700px); margin-inline: auto; }
 .fs-byline { color: var(--fs-muted); font-size: .875rem; }
 .fs-article > * { max-width: 700px; margin-inline: auto !important; }
 .fs .fs-article > * + * { margin-top: 20px; }
@@ -186,8 +212,7 @@ h2.fs-title { font-size: clamp(2.6rem, 5vw, 4.25rem); }
 .fs-footer a:hover { color: #fff; }
 
 @media (max-width: 860px) {
-    .fs-header nav { display: none; }
-    .fs-hero { padding: 96px 0 56px; }
+    .fs-hero { padding: 108px 0 56px; }
     .fs-hero .fs-wrap { grid-template-columns: minmax(0, 1fr); gap: 40px; }
     .fs-hero .fs-lead { margin: 18px 0 24px; }
     .fs-section { padding: 72px 0; }
@@ -223,11 +248,11 @@ h2.fs-title { font-size: clamp(2.6rem, 5vw, 4.25rem); }
 @keyframes fs-late { from { visibility: hidden; } }
 @media (min-width: 861px) {
     .fs-live .fs-hero--dial { height: 185svh; padding: 0; }
-    .fs-live .fs-hero--dial .fs-wrap { position: sticky; top: 0; height: 100svh; padding-top: 64px; }
-    .fs-live .fs-hero--dial :is(.fs-dial, .fs-tiles) { max-width: min(520px, 100svh - 220px); }
+    .fs-live .fs-hero--dial .fs-wrap { position: sticky; top: 0; height: 100svh; padding-top: var(--fs-bar); }
+    .fs-live .fs-hero--dial :is(.fs-dial, .fs-tiles) { max-width: min(520px, 100svh - var(--fs-bar) - 156px); }
     .fs-live .fs-section--workout { height: 290svh; padding: 0; }
-    .fs-live .fs-section--workout .fs-split { position: sticky; top: 0; height: 100svh; padding-top: 64px; }
-    .fs-live .fs-section--workout .fs-pair { grid-template-columns: repeat(2, min(100% / 2 - 10px, (100svh - 170px) / 2.18)); justify-content: center; }
+    .fs-live .fs-section--workout .fs-split { position: sticky; top: 0; height: 100svh; padding-top: var(--fs-bar); }
+    .fs-live .fs-section--workout .fs-pair { grid-template-columns: repeat(2, min(100% / 2 - 10px, (100svh - var(--fs-bar) - 106px) / 2.18)); justify-content: center; }
     .fs-live .fs-section--recap .fs-phones > :nth-child(2) { position: relative; z-index: 1; }
     .fs-live .fs-section--recap .fs-phones > :first-child { transform: translateX(calc((1 - var(--in, 1)) * 88%)) rotate(calc((1 - var(--in, 1)) * -5deg)); }
     .fs-live .fs-section--recap .fs-phones > :last-child { transform: translateX(calc((1 - var(--in, 1)) * -88%)) rotate(calc((1 - var(--in, 1)) * 5deg)); }
@@ -237,14 +262,14 @@ h2.fs-title { font-size: clamp(2.6rem, 5vw, 4.25rem); }
     .fs-shares li:nth-child(4) { --late: 240px; }
 }
 @media (max-width: 860px) {
-    .fs-live .fs-dial-scene { position: sticky; top: 72px; }
-    .fs-live .fs-dial-scene .fs-dial { max-width: min(520px, 100svh - 260px); }
+    .fs-live .fs-dial-scene { position: sticky; top: calc(var(--fs-bar) + 8px); }
+    .fs-live .fs-dial-scene .fs-dial { max-width: min(520px, 100svh - var(--fs-bar) - 196px); }
     /* Room below for the dial to stay while the page goes by. */
     .fs-live .fs-hero--dial .fs-wrap > :last-child::after { content: ''; display: block; height: 70svh; }
     .fs-live .fs-section--workout .fs-pair { display: block; }
-    .fs-live .fs-relief-track { height: calc(260svh - 64px); }
-    .fs-live .fs-relief-scene { position: sticky; top: 64px; height: calc(100svh - 64px); display: grid; place-items: center; }
-    .fs-live .fs-section--workout .fs-phone { width: min(74vw, (100svh - 110px) / 2.18); margin-inline: auto; }
+    .fs-live .fs-relief-track { height: calc(260svh - var(--fs-bar)); }
+    .fs-live .fs-relief-scene { position: sticky; top: var(--fs-bar); height: calc(100svh - var(--fs-bar)); display: grid; place-items: center; }
+    .fs-live .fs-section--workout .fs-phone { width: min(74vw, (100svh - var(--fs-bar) - 46px) / 2.18); margin-inline: auto; }
     .fs-live .fs-section--workout .fs-pair > .fs-phone { margin-top: 24px; }
     .fs-live .fs-shares li { transform: translateX(calc((1 - var(--in, 1)) * 40vw)); }
 }

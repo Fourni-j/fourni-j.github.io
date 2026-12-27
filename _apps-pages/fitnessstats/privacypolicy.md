@@ -1,8 +1,13 @@
 ---
-layout: modern-app-page
+layout: fitnessstats-page
+lang: en-US
 title: Privacy Policy
+page_title: "Privacy Policy | FitnessStats"
+meta_description: "Privacy Policy for FitnessStats, an app by Charles-Adrien Fournier."
+canonical_path: /fitnessstats/privacypolicy
+schema_type: WebPage
+ct: privacy
 ios_app_id: 6445907634
-app_icon: /assets/fitnessstats/icon.png
 include_in_header: false
 ---
 

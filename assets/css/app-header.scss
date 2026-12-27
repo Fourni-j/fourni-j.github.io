@@ -1,0 +1,11 @@
+---
+# The shared header alone, for the pages that don't load modern-style.css.
+---
+@use 'modern-variables' as *;
+@use 'modern-header' as *;
+
+@include modern-header;
+
+@media (max-width: #{$modern-breakpoint-sm - 1px}) {
+    @include modern-header-small;
+}

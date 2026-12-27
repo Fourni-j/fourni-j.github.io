@@ -1,8 +1,13 @@
 ---
-layout: modern-app-page
+layout: fitnessstats-page
+lang: en-US
 title: Terms of Use
+page_title: "Terms of Use | FitnessStats"
+meta_description: "Terms of Use for FitnessStats, an app by Charles-Adrien Fournier."
+canonical_path: /fitnessstats/terms
+schema_type: WebPage
+ct: terms
 ios_app_id: 6445907634
-app_icon: /assets/fitnessstats/icon.png
 include_in_header: false
 ---
 

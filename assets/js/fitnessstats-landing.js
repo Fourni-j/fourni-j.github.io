@@ -214,7 +214,7 @@
 
             // Large, in the room next to the text; then in the phone. offsetLeft ignores the phone's own move.
             const side = pin === scene ? 0 : copy.getBoundingClientRect().right + 16;
-            const header = pin === scene ? 0 : 64;
+            const header = parseFloat(getComputedStyle(pin).paddingTop);
             const large = Math.min((width - side) / 2 - 26, (height - header) / 2 - 30, 400);
             const unit = phone.clientWidth / screen.width;
             const drawn = smooth(span(place, 0, .4)) * .97 + span(place, 0, .4) * .03;

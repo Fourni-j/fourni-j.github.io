@@ -50,6 +50,7 @@
             refresh();
         })(matchMedia('(prefers-reduced-motion: no-preference) and (min-height: 520px)'));
     </script>
+    <link rel="stylesheet" href="{{ '/assets/css/app-header.css' | relative_url }}?v={{ site.time | date: '%s' }}">
     <link rel="stylesheet" href="{{ '/assets/css/fitnessstats.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
     <script type="application/ld+json">
@@ -95,7 +96,7 @@
     }
     </script>
 </head>
-<body class="modern-layout fs">
+<body class="modern-layout dark-theme fs">
     <a class="fs-skip" href="#main">{{ t.skip }}</a>
     {% include fitnessstats-header.html ct='ct=landing-header' %}
 

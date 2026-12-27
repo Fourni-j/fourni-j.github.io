@@ -1,0 +1,210 @@
+// The apps' header: transparent at the top of the page, a floating pill once
+// scrolled (.modern-header-scrolled). Used by modern-style.scss and, on the
+// FitnessStats pages, by app-header.scss.
+@use 'modern-variables' as *;
+
+@mixin modern-header {
+    .modern-header {
+        position: sticky;
+        top: 0;
+        left: 0;
+        right: 0;
+        width: 100%;
+        z-index: 50;
+        padding: $modern-spacing-4 0;
+        background: transparent;
+        border: none;
+        transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    
+        &.modern-header-scrolled {
+            padding: $modern-spacing-3 0;
+        
+            .modern-nav {
+                background-color: rgba(255, 255, 255, 0.7);
+                backdrop-filter: blur(20px);
+                -webkit-backdrop-filter: blur(20px);
+                border-radius: 50px;
+                padding: $modern-spacing-3 $modern-spacing-6;
+                margin: 0 $modern-spacing-4;
+                box-shadow: var(--modern-shadow-lg);
+                border: 1px solid rgba(255, 255, 255, 0.2);
+            
+                @media (min-width: $modern-breakpoint-md) {
+                    margin: 0 $modern-spacing-8;
+                    padding: $modern-spacing-3 $modern-spacing-8;
+                }
+            
+                @media (prefers-color-scheme: dark) {
+                    background-color: rgba(17, 17, 17, 0.8);
+                    border-color: rgba(51, 51, 51, 0.3);
+                }
+            }
+        
+            .dark-theme & .modern-nav,
+            .light-theme & .modern-nav {
+                background-color: rgba(17, 17, 17, 0.8);
+                border-color: rgba(51, 51, 51, 0.3);
+            }
+        
+            .light-theme & .modern-nav {
+                background-color: rgba(255, 255, 255, 0.7);
+                border-color: rgba(255, 255, 255, 0.2);
+            }
+        
+            .modern-logo-link {
+                font-size: $modern-font-size-base;
+            }
+        
+            .modern-header-app-icon {
+                width: 28px;
+                height: 28px;
+                border-radius: 7px;
+            
+                @media (min-width: $modern-breakpoint-md) {
+                    width: 32px;
+                    height: 32px;
+                    border-radius: 8px;
+                }
+            }
+        
+            .modern-header-app-name {
+                font-size: $modern-font-size-base;
+            
+                @media (min-width: $modern-breakpoint-md) {
+                    font-size: $modern-font-size-lg;
+                }
+            }
+        
+            .modern-appstore-header-btn img {
+                height: 28px;
+            
+                @media (min-width: $modern-breakpoint-md) {
+                    height: 32px;
+                }
+            }
+        }
+    }
+
+    .modern-nav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: $modern-spacing-4 0;
+        gap: $modern-spacing-6;
+        transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        background: transparent;
+        border-radius: 0;
+        margin: 0;
+        box-shadow: none;
+        border: none;
+    }
+
+    .modern-nav-left {
+        display: flex;
+        align-items: center;
+    }
+
+    .modern-nav-right {
+        display: flex;
+        align-items: center;
+        gap: $modern-spacing-6;
+    }
+
+    .modern-app-branding {
+        display: flex;
+        align-items: center;
+        gap: $modern-spacing-3;
+        text-decoration: none;
+        transition: opacity 0.2s ease;
+    
+        &:hover {
+            opacity: 0.8;
+        }
+    }
+
+    .modern-header-app-icon {
+        width: 32px;
+        height: 32px;
+        border-radius: 8px;
+        transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    
+        @media (min-width: $modern-breakpoint-md) {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+        }
+    }
+
+    .modern-header-app-name {
+        font-size: $modern-font-size-lg;
+        font-weight: 600;
+        color: var(--modern-text-primary);
+        transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    
+        @media (min-width: $modern-breakpoint-md) {
+            font-size: $modern-font-size-xl;
+            font-weight: 700;
+        }
+    }
+
+
+    .modern-nav-links {
+        display: none;
+        align-items: center;
+        gap: $modern-spacing-5;
+    
+        @media (min-width: $modern-breakpoint-md) {
+            display: flex;
+        }
+    }
+
+    .modern-nav-link {
+        font-size: $modern-font-size-base;
+        font-weight: 500;
+        color: var(--modern-text-secondary);
+        text-decoration: none;
+        transition: color 0.2s ease;
+    
+        &:hover {
+            color: var(--modern-primary);
+        }
+    }
+
+    .modern-nav-cta {
+        display: flex;
+        align-items: center;
+    }
+
+    .modern-appstore-header-btn {
+        display: inline-block;
+        transition: transform 0.2s ease, opacity 0.2s ease;
+    
+        &:hover {
+            transform: translateY(-1px);
+            opacity: 0.9;
+        }
+    
+        img {
+            height: 32px;
+            width: auto;
+            transition: height 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        
+            @media (min-width: $modern-breakpoint-md) {
+                height: 36px;
+            }
+        }
+    }
+}
+
+// Below $modern-breakpoint-sm.
+@mixin modern-header-small {
+    .modern-nav {
+        gap: $modern-spacing-4;
+    }
+    
+    .modern-nav-cta {
+        .modern-appstore-header-btn img {
+            height: 28px;
+        }
+    }
+}
