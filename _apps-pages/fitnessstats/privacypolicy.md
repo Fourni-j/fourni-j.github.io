@@ -61,7 +61,7 @@ Starting with version 3.0, the app's settings include a board where you can sugg
 - Whether you use the free version or own Premium, so I can tell which ideas matter to Premium owners, with your language and your app and iOS versions.
 - What you send: ideas, comments, votes and reports of inappropriate content.
 
-It never receives anything from Apple Health, and it asks for no name or email address. I review ideas and comments before they appear on the board. Once approved, everyone who opens the board can read them, without any name attached, so please don't include personal information. I may use an AI assistant, Claude by Anthropic, to help me review and sort what is posted: it sees what is posted, and whether its author owns Premium, but not your random identifier. Your IP address is used to limit abuse and is not stored in the board's database; it can appear for a short time in Cloudflare's technical logs.
+It never receives anything from Apple Health, and it asks for no name or email address. I review ideas and comments before they appear on the board. Once approved, everyone who opens the board can read them, without any name attached, so please don't include personal information. Your IP address is used to limit abuse and is not stored in the board's database; it can appear for a short time in Cloudflare's technical logs.
 
 To have something you posted removed, write to [feedback@cafournier.com](mailto:feedback@cafournier.com) and tell me what it says.
 
@@ -93,7 +93,6 @@ When you send feedback from the app's settings, your email app sends the message
 - **Apple** (App Store, Apple Maps), under [Apple's privacy policy](https://www.apple.com/legal/privacy/). If you allow sharing with app developers in Settings > Privacy & Security > Analytics & Improvements, Apple also gives me crash reports and aggregated statistics about how the app is used.
 - **RevenueCat, Inc.** (United States): purchase records, random identifier, identifier for vendor, purchase screen views, the origin of a purchase and technical details, stored in the United States. These transfers rely on the European Commission's Standard Contractual Clauses.
 - **Cloudflare, Inc.** (United States), which hosts the feature request board for me: the data listed in that section. The board's database is located in Western Europe.
-- **Anthropic, PBC** (United States), when I use its assistant to review and sort the board: what is posted there, and whether its author owns Premium, without your random identifier.
 - **Me**, for the feedback emails you send and what you post on the feature request board.
 
 ## Legal bases and retention
