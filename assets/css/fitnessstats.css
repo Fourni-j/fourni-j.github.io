@@ -1,0 +1,173 @@
+/* FitnessStats pages: the look of the app's 3.0. Always dark, one colour per
+   metric (Palette.swift), big condensed figures, no gradients on the figures. */
+.fs {
+    --fs-distance: #1ee6f0;
+    --fs-duration: #ffe11a;
+    --fs-energy: #ff2d5f;
+    --fs-elevation: #a8ff1e;
+    --fs-count: #a08cff;
+    --fs-streak: #ff7a1a;
+    --fs-glow-distance: 18 207 224;
+    --fs-glow-duration: 255 149 0;
+    --fs-glow-energy: 255 45 95;
+    --fs-glow-elevation: 48 208 64;
+    --fs-glow-count: 122 92 255;
+    --fs-glow-streak: 255 59 31;
+    --fs-glow-map: 66 117 214;
+    --fs-text: #fff;
+    --fs-muted: rgb(255 255 255 / 68%);
+    --fs-card: rgb(255 255 255 / 8.5%);
+    --fs-line: rgb(255 255 255 / 16%);
+    --fs-display: 'Archivo', 'Arial Narrow', sans-serif;
+    margin: 0;
+    background: #000;
+    color: var(--fs-text);
+    color-scheme: dark;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-wrap: break-word;
+}
+.fs *, .fs *::before, .fs *::after { box-sizing: border-box; }
+.fs img, .fs video, .fs svg { display: block; max-width: 100%; height: auto; }
+.fs h1, .fs h2, .fs h3, .fs p, .fs figure { margin: 0; }
+.fs a { color: inherit; }
+.fs :is(a, button, summary, [tabindex]):focus-visible { outline: 3px solid var(--fs-distance); outline-offset: 4px; }
+.fs-wrap { width: min(100% - 40px, 1120px); margin-inline: auto; }
+.fs-skip { position: absolute; left: 20px; top: -100px; z-index: 30; padding: 12px 20px; background: #fff; color: #000 !important; }
+.fs-skip:focus { top: 12px; }
+
+/* Header: the same on every FitnessStats page. */
+.fs-header { position: sticky; top: 0; z-index: 20; background: rgb(0 0 0 / 48%); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); }
+.fs-header .fs-wrap { display: flex; align-items: center; gap: 28px; min-height: 64px; }
+.fs-brand { display: flex; align-items: center; gap: 10px; margin-right: auto; font-weight: 600; text-decoration: none; }
+.fs-brand img { border-radius: 8px; }
+.fs-header nav { display: flex; gap: 28px; }
+.fs-header nav a { color: var(--fs-muted); font-size: .9375rem; text-decoration: none; white-space: nowrap; }
+.fs-header nav a:hover { color: #fff; }
+
+/* Titles and figures */
+.fs-title { font-family: var(--fs-display); font-stretch: 75%; font-variation-settings: 'wdth' 75; font-weight: 800; line-height: 1; letter-spacing: -.008em; word-spacing: .06em; text-wrap: balance; }
+h1.fs-title { font-size: clamp(3.1rem, 6.4vw, 5.5rem); }
+h2.fs-title { font-size: clamp(2.6rem, 5vw, 4.25rem); }
+.fs-lead { color: var(--fs-muted); font-size: clamp(1.0625rem, 1.5vw, 1.25rem); line-height: 1.55; text-wrap: pretty; }
+.fs-problem { color: var(--fs-muted); font-size: clamp(1.0625rem, 1.5vw, 1.25rem); font-weight: 500; text-wrap: balance; }
+
+/* Hero */
+.fs-hero { --glow: var(--fs-glow-distance); position: relative; isolation: isolate; margin-top: -64px; padding: 128px 0 88px; }
+.fs-hero::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgb(var(--glow) / 24%), rgb(var(--glow) / 8%) 48%, transparent); }
+.fs-hero[data-metric='duration'] { --glow: var(--fs-glow-duration); }
+.fs-hero[data-metric='energy'] { --glow: var(--fs-glow-energy); }
+.fs-hero[data-metric='elevation'] { --glow: var(--fs-glow-elevation); }
+.fs-hero .fs-wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 56px; }
+.fs-hero .fs-lead { margin: 24px 0 32px; max-width: 30em; }
+.fs-store { display: inline-block; }
+.fs-store img { width: 180px; }
+
+/* The dial. Rays are plain lines, so it reads without JavaScript. */
+.fs-dial { position: relative; width: 100%; max-width: 520px; margin-inline: auto; }
+.fs-dial svg { width: 100%; }
+.fs-dial line { stroke: currentColor; stroke-width: 6.5; stroke-linecap: round; }
+.fs-dial text { fill: var(--fs-muted); font-size: 11.5px; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+.fs-dial-center { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; pointer-events: none; }
+.fs-dial-name { font-size: clamp(.875rem, 1.7vw, 1.125rem); font-weight: 600; line-height: 1.3; }
+.fs-dial-number { color: #fff; font-family: var(--fs-display); font-stretch: 75%; font-variation-settings: 'wdth' 75; font-weight: 800; font-size: clamp(2.6rem, 6vw, 4.4rem); line-height: 1.05; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fs-dial-number small { margin-left: .14em; color: var(--fs-muted); font-size: .46em; }
+.fs-dial-number.is-long { font-size: clamp(2rem, 4.6vw, 3.3rem); }
+.fs-dial-note { color: var(--fs-muted); font-size: .875rem; }
+[data-tint='distance'] { color: var(--fs-distance); }
+[data-tint='duration'] { color: var(--fs-duration); }
+[data-tint='energy'] { color: var(--fs-energy); }
+[data-tint='elevation'] { color: var(--fs-elevation); }
+.fs-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; max-width: 520px; margin: 20px auto 0; }
+.fs-tile { padding: 12px 14px; border: 1.5px solid transparent; border-radius: 18px; background: var(--fs-card); font: inherit; text-align: left; line-height: 1.25; cursor: pointer; }
+.fs-tile[aria-pressed='true'] { border-color: currentColor; }
+.fs-tile span { display: block; color: #fff; font-size: .8125rem; font-weight: 500; }
+.fs-tile strong { font-family: var(--fs-display); font-stretch: 75%; font-variation-settings: 'wdth' 75; font-weight: 800; font-size: 1.375rem; white-space: nowrap; }
+.fs-tile strong small { font-size: .66em; }
+.fs-sample { margin-top: 14px !important; color: var(--fs-muted); font-size: .8125rem; text-align: center; }
+
+/* One message per section: the problem, the answer, then the thing itself. */
+.fs-section { position: relative; isolation: isolate; padding: 104px 0; }
+.fs-section::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(transparent, rgb(var(--glow) / 15%) 50%, transparent); }
+.fs-section--recap { --glow: var(--fs-glow-count); }
+.fs-section--workout { --glow: var(--fs-glow-map); }
+.fs-section--share { --glow: var(--fs-glow-energy); }
+.fs-section--history { --glow: var(--fs-glow-distance); }
+.fs-section--once { --glow: 0 0 0; }
+.fs-copy { display: grid; gap: 18px; max-width: 34em; }
+.fs-copy--center { margin-inline: auto; text-align: center; justify-items: center; }
+.fs-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; gap: 72px; }
+.fs-phone { position: relative; overflow: hidden; width: 100%; border-radius: 13.5% / 6.3%; border: 1px solid rgb(255 255 255 / 22%); background: #000; }
+.fs-phone > :not(button) { width: 100%; }
+/* The whole phone plays or pauses it. */
+.fs-play { position: absolute; inset: 0; width: 100%; padding: 0; border: 0; border-radius: inherit; background: none; cursor: pointer; }
+.fs-play::before { content: ''; position: absolute; left: 50%; bottom: 4.5%; width: 19%; aspect-ratio: 1; transform: translateX(-50%); border-radius: 50%; background: #fff; box-shadow: 0 6px 28px rgb(0 0 0 / 50%); transition: transform .2s; }
+.fs-play::after { content: ''; position: absolute; left: 50%; bottom: 4.5%; width: 19%; aspect-ratio: 1; transform: translateX(-50%); background: #000; clip-path: polygon(38% 31%, 71% 50%, 38% 69%); }
+.fs-play:hover::before { transform: translateX(-50%) scale(1.06); }
+.fs-play.is-playing::before, .fs-play.is-playing::after { opacity: 0; }
+.fs .fs-play:focus-visible { outline-offset: -4px; }
+.fs-phones { display: grid; grid-template-columns: repeat(3, minmax(0, 290px)); justify-content: center; align-items: center; gap: 32px; margin-top: 56px; }
+.fs-phones > :not(:nth-child(2)) { padding-inline: 14px; }
+.fs-phones figcaption, .fs-caption { margin-top: 14px; color: var(--fs-muted); font-size: .9375rem; text-align: center; }
+.fs-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.fs-pair > :last-child { margin-top: 56px; }
+
+/* Ready-made images: a row on a computer, a swipe on a phone. */
+.fs-shares { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; margin-top: 56px; padding: 0; list-style: none; }
+.fs-shares img, .fs-shares video { width: 100%; border-radius: 22px; border: 1px solid rgb(255 255 255 / 14%); }
+
+/* Three years side by side, swiped on a phone like the app's dial. */
+.fs-years { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; margin-top: 56px; }
+.fs-years .fs-dial-number { font-size: clamp(1.9rem, 3.5vw, 2.75rem); }
+.fs-years .fs-dial-name { color: #fff; font-size: 1rem; }
+.fs-years .fs-dial-note { font-size: .8125rem; }
+
+.fs-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 48px; padding: 0; list-style: none; }
+.fs-facts li { padding: 28px; border-radius: 24px; background: var(--fs-card); }
+.fs-facts h3 { margin-bottom: 8px; font-size: 1.1875rem; line-height: 1.3; }
+.fs-facts p { color: var(--fs-muted); font-size: 1rem; }
+
+.fs-faq { max-width: 760px; margin: 0 auto; }
+.fs-faq h2 { margin-bottom: 32px; text-align: center; }
+.fs-faq details { border-bottom: 1px solid var(--fs-line); }
+.fs-faq summary { display: flex; justify-content: space-between; gap: 20px; padding: 20px 0; font-weight: 600; cursor: pointer; list-style: none; }
+.fs-faq summary::-webkit-details-marker { display: none; }
+.fs-faq summary::after { content: '+'; color: var(--fs-muted); font-size: 1.5rem; font-weight: 400; line-height: 1; }
+.fs-faq details[open] summary::after { content: '–'; }
+.fs-faq details p { padding: 0 36px 22px 0; color: var(--fs-muted); }
+
+.fs-final { padding: 72px 0 112px; text-align: center; }
+.fs-final .fs-lead { margin: 18px 0 28px; }
+
+.fs-footer { padding: 32px 0 40px; border-top: 1px solid var(--fs-line); color: var(--fs-muted); font-size: .875rem; }
+.fs-footer .fs-wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 32px; }
+.fs-footer nav { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.fs-footer a { text-decoration: none; }
+.fs-footer a:hover { color: #fff; }
+
+@media (max-width: 860px) {
+    .fs-header nav { display: none; }
+    .fs-hero { padding: 96px 0 56px; }
+    .fs-hero .fs-wrap { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+    .fs-hero .fs-lead { margin: 18px 0 24px; }
+    .fs-section { padding: 72px 0; }
+    .fs-split { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+    .fs-dial-number { font-size: clamp(2.6rem, 13vw, 4.4rem); }
+    .fs-dial-number.is-long { font-size: clamp(1.9rem, 9.4vw, 3.3rem); }
+    .fs-tiles { grid-template-columns: 1fr 1fr; }
+    .fs-facts { grid-template-columns: minmax(0, 1fr); }
+    .fs-pair { gap: 14px; }
+    .fs-pair > :last-child { margin-top: 32px; }
+    /* Swiped sideways, the next one showing at the edge. */
+    .fs-phones, .fs-shares, .fs-years { display: flex; justify-content: flex-start; align-items: flex-start; gap: 16px; width: 100vw; margin-inline: calc(50% - 50vw); padding-inline: 20px; margin-top: 36px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 20px; scrollbar-width: none; }
+    .fs-phones::-webkit-scrollbar, .fs-shares::-webkit-scrollbar, .fs-years::-webkit-scrollbar { display: none; }
+    .fs-phones > *, .fs-shares > * { flex: 0 0 66%; padding: 0 !important; scroll-snap-align: start; }
+    .fs-phones > :has(video) { order: -1; }
+    .fs-years > * { flex: 0 0 82%; scroll-snap-align: center; }
+    .fs-years .fs-dial-number { font-size: 11vw; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .fs * { transition: none !important; scroll-behavior: auto !important; }
+}

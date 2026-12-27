@@ -26,6 +26,17 @@ en:
   home_aria: FitnessStats home
   icon_alt: FitnessStats app icon
   language_label: Language
+  skip: Skip to content
+  sample: Sample data
+  play: "Play the video"
+  pause: "Pause the video"
+  metrics_label: Metric shown on the dial
+  metrics:
+    distance: Distance
+    duration: Duration
+    energy: Calories
+    elevation: Elevation
+  months: [Jan, Feb, Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
 fr:
   home_url: "/fitnessstats/"
   app_store_url: "https://apps.apple.com/fr/app/id6445907634?pt=2162580&ct=cafournier&mt=8"

@@ -1,0 +1,10 @@
+{% comment %}
+The app's dial, a ray a week. include.rays: 52 lengths from 0 to 1, include.months: month initials around it.
+Same geometry as DialMetrics in the app: 350 square, rays from radius 96, 54 long at most, 7 at least.
+{% endcomment %}
+<svg viewBox="0 0 350 350" aria-hidden="true" focusable="false">
+    {% for ray in include.rays %}{% assign turn = forloop.index0 | plus: 0.5 | times: 360.0 | divided_by: 52 %}{% if ray == 0 %}<line x1="175" y1="79" x2="175" y2="72" stroke="#fff" stroke-opacity=".2" transform="rotate({{ turn | round: 2 }} 175 175)"/>{% else %}<line x1="175" y1="79" x2="175" y2="{{ ray | times: 47 | plus: 7 | times: -1 | plus: 79 | round: 1 }}" transform="rotate({{ turn | round: 2 }} 175 175)"/>{% endif %}
+    {% endfor %}
+    {% if include.months %}{% for month in include.months %}{% assign turn = forloop.index0 | times: 30 | plus: 15 %}<text x="175" y="10" transform="rotate({{ turn }} 175 175) rotate(-{{ turn }} 175 10)">{{ month }}</text>
+    {% endfor %}{% endif %}
+</svg>

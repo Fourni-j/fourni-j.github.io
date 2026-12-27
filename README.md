@@ -36,13 +36,14 @@ The output is `_site/`. GitHub Actions deploys it to GitHub Pages on pushes to `
 - `_apps-pages/` contains app landing pages, guides, and legal pages. `apps.md` redirects the legacy `/apps/` URL to `/#apps`; the homepage is the only app catalog to maintain.
 - `_layouts/modern-app-*` and `_includes/app-head.html` share the modern app design and static metadata.
 - FridgeBuddy has dedicated layouts, SEO includes, and English/French/German content under `_apps-pages/fridgebuddy/`. Shared translations and comparison data live in `_data/`.
-- FitnessStats has an English landing page, `_apps-pages/fitnessstats/index.md`, on `_layouts/fitnessstats-landing.html`. It reuses FridgeBuddy's landing styles with its own accent colors; App Store version and rating data live in `_data/fitnessstats.yml`.
+- FitnessStats has an English landing page, `_apps-pages/fitnessstats/index.md`, on `_layouts/fitnessstats-landing.html`, with its own dark styles in `assets/css/fitnessstats.css` (the look of the app's 3.0). App Store version and rating data live in `_data/fitnessstats.yml`. The dials draw `_data/fitnessstats_dial.yml`: fictional workouts from the app's screenshot data, never real ones. Captures and videos are in `assets/fitnessstats/<language>/`.
+- What to write next for FitnessStats, and why: `fitnessstats-seo-plan.md` (not published).
 - `_data/rides.yml` and `assets/rides/` supply the Leaflet bike-rides map.
 - `teletravail/` is the standalone telework planner. Run `node tests/teletravail-core.test.js` when changing its logic.
 
 Deployment builds refresh the app release dates from Apple's public US lookup API using `bundle exec ruby scripts/update-app-dates.rb`. Run that command before a local build to refresh the saved dates too. The script preserves authored names, descriptions, icons, and featured order, and keeps the saved dates if the API is unavailable. Updates appear on the next site deployment; there is no scheduled refresh or visitor-side lookup.
 
-FridgeBuddy download links use the App Store Connect campaign `cafournier` (`pt=2162580`, `ct=cafournier`, `mt=8`). Keep the three landing-page `app_store_url` fields, `_data/fridgebuddy_i18n.yml`, and the original FridgeBuddy blog post aligned when changing campaigns. The Safari Smart App Banner derives its `affiliate-data` from the localized App Store URL. Results are available in FridgeBuddy's App Store Connect Analytics under Acquisition → Campaigns. The FitnessStats landing page and its blog posts use the same campaign.
+FridgeBuddy download links use the App Store Connect campaign `cafournier` (`pt=2162580`, `ct=cafournier`, `mt=8`). Keep the three landing-page `app_store_url` fields, `_data/fridgebuddy_i18n.yml`, and the original FridgeBuddy blog post aligned when changing campaigns. The Safari Smart App Banner derives its `affiliate-data` from the localized App Store URL. Results are available in FridgeBuddy's App Store Connect Analytics under Acquisition → Campaigns. FitnessStats blog posts use the same campaign; its landing page has one `ct` per placement (`landing-banner`, `landing-header`, `landing-hero`, `landing-bottom`).
 
 ## Dependency maintenance
 
