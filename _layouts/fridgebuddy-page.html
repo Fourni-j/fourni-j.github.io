@@ -2,7 +2,7 @@
 <html lang="{{ page.lang | default: 'en-US' }}">
 {% assign fb_lang = 'en' %}{% if page.lang contains 'fr' %}{% assign fb_lang = 'fr' %}{% elsif page.lang contains 'de' %}{% assign fb_lang = 'de' %}{% endif %}
 {% assign t = site.data.fridgebuddy_i18n[fb_lang] %}
-{% if page.storage_guide %}{% assign banner_token = 'guide-banner' %}{% assign header_token = 'guide-header' %}{% endif %}
+{% if page.storage_guide %}{% assign banner_token = 'guide-banner' %}{% assign header_token = 'guide-header' %}{% assign bottom_token = 'guide-bottom' %}{% elsif page.ct %}{% assign banner_token = page.ct | append: '-banner' %}{% assign header_token = page.ct | append: '-header' %}{% assign bottom_token = page.ct | append: '-bottom' %}{% endif %}
 {% include app-head.html app=site.data.fridgebuddy strings=t type=page.og_type banner_ct=banner_token extras='fridgebuddy-head-extras.html' %}
 
 <body class="modern-layout modern-subpage">
@@ -42,7 +42,7 @@
                     {% unless page.hide_hero_cta %}
                     <div class="fb-page-cta">
                         <p>{{ t.cta_text }}</p>
-                        {% assign cta_store_url = t.app_store_url %}{% if page.storage_guide %}{% assign cta_store_url = t.app_store_url | replace: 'ct=cafournier', 'ct=guide-bottom' %}{% endif %}
+                        {% assign cta_store_url = t.app_store_url %}{% if bottom_token %}{% assign bottom_ct = bottom_token | prepend: 'ct=' %}{% assign cta_store_url = t.app_store_url | replace: 'ct=cafournier', bottom_ct %}{% endif %}
                         <a class="modern-download-btn" href="{{ cta_store_url | escape }}" target="_blank" rel="noopener">
                             <img src="/assets/app-pages/appstore.svg" alt="{{ t.download_alt }}">
                         </a>
