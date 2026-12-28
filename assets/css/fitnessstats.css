@@ -175,6 +175,18 @@ h2.fs-title { font-size: clamp(2.6rem, 5vw, 4.25rem); }
 .fs-article :is(th, td) { padding: 14px 16px 14px 0; border-bottom: 1px solid var(--fs-line); text-align: left; vertical-align: top; }
 .fs-article td { color: rgb(255 255 255 / 82%); }
 .fs-article td:first-child { width: 38%; color: #fff; font-weight: 600; }
+.fs-article > .fs-compare { max-width: 1000px; overflow-x: auto; }
+.fs-compare table { min-width: 900px; table-layout: fixed; }
+.fs-compare :is(th, td) { padding-right: 20px; font-size: .9375rem; line-height: 1.45; }
+.fs-compare tbody th { color: var(--fs-muted); font-weight: 500; }
+.fs-compare tr > :nth-child(2) { padding-left: 20px; background: rgb(160 140 255 / 16%); color: #fff; font-weight: 600; }
+.fs-compare tr > :nth-child(3) { padding-left: 24px; }
+.fs-compare thead th:nth-child(2) { border-radius: 18px 18px 0 0; }
+.fs-compare tbody tr:last-child > :nth-child(2) { border-radius: 0 0 18px 18px; }
+@media (max-width: 700px) {
+    .fs-compare table { min-width: 0; width: 712px; }
+    .fs-compare tr > :first-child { width: 104px; position: sticky; left: 0; background: #000; }
+}
 .fs-note { padding: 22px 24px; border-radius: 22px; background: var(--fs-card); }
 .fs-related { padding-bottom: 88px; }
 .fs-related h2 { margin-bottom: 20px; font-size: 1.1875rem; }

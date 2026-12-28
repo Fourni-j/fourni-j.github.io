@@ -26,6 +26,7 @@
           "description": {{ meta_description | jsonify }},
           "inLanguage": "{{ page.lang | default: 'en-US' }}",
           "url": "{{ canonical_url }}",
+          "sameAs": {{ site.data.fitnessstats.store_url | jsonify }},
           "downloadUrl": {{ t.app_store_url | jsonify }},
           "installUrl": {{ t.app_store_url | jsonify }},
           "image": "{{ social_image_url }}",

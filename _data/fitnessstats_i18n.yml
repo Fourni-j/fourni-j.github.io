@@ -15,6 +15,8 @@ en:
     url: "/fitnessstats/strava-year-in-review/"
   - text: Garmin year in review
     url: "/fitnessstats/garmin-year-in-review/"
+  - text: Recap apps compared
+    url: "/fitnessstats/apple-watch-recap-apps/"
   download_alt: Download FitnessStats on the App Store
   byline_prefix: By
   byline_role: iOS developer and creator of FitnessStats
@@ -56,6 +58,8 @@ fr:
     url: "/fitnessstats/fr/bilan-annuel-strava/"
   - text: Bilan annuel Garmin
     url: "/fitnessstats/fr/bilan-annuel-garmin/"
+  - text: Comparatif des apps
+    url: "/fitnessstats/fr/comparatif-apps-bilan-apple-watch/"
   download_alt: Télécharger FitnessStats sur l'App Store
   byline_prefix: Par
   byline_role: développeur iOS et créateur de FitnessStats
@@ -97,6 +101,8 @@ de:
     url: "/fitnessstats/de/strava-jahresrueckblick/"
   - text: Garmin-Jahresrückblick
     url: "/fitnessstats/de/garmin-jahresrueckblick/"
+  - text: Apps im Vergleich
+    url: "/fitnessstats/de/apple-watch-rueckblick-apps/"
   download_alt: FitnessStats im App Store laden
   byline_prefix: Von
   byline_role: iOS-Entwickler und Macher von FitnessStats

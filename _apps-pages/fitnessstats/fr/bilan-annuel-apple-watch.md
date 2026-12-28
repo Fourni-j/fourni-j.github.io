@@ -132,6 +132,8 @@ En partie. Santé et Forme ont tout, mais en morceaux.
 
 Il manque l’addition : combien de séances, combien d’heures, quelle distance en tout, quel meilleur mois. À la main, il faut remonter toute l’année avec une calculatrice.
 
+FitnessStats n’est pas la seule app à faire l’addition. Voici [ce qui la distingue de Fitness Wrapped, Gentler Streak et Health Stats](/fitnessstats/fr/comparatif-apps-bilan-apple-watch/).
+
 ## S’il manque quelque chose
 
 FitnessStats compte ce qui se trouve dans Apple Santé. C’est donc là qu’il faut regarder.

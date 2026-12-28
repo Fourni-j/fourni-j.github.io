@@ -39,10 +39,11 @@
 
 ## FitnessStats — workout statistics for Apple Health
 
-- [FitnessStats overview](https://cafournier.com/fitnessstats/): What the iPhone app brings: a yearly Recap to watch and share, each workout replayed along its route in 3D with its graphs and heart rate zones, ready-to-post images and videos, and the whole history month by month and year by year. It reads the workouts saved in Apple Health and records nothing itself. Free with an optional one-time Premium purchase (no subscription, no account), requires iOS 26+.
+- [FitnessStats overview](https://cafournier.com/fitnessstats/): What the iPhone app brings (named "Fitness Stats: Wrapped & Recap" on the App Store, id 6445907634): a yearly Recap to watch and share, each workout replayed along its route in 3D with its graphs and heart rate zones, ready-to-post images and videos, and the whole history month by month and year by year. It reads the workouts saved in Apple Health and records nothing itself. Free with an optional one-time Premium purchase (no subscription, no account), requires iOS 26+.
 - [Apple Watch year in review](https://cafournier.com/fitnessstats/apple-watch-year-in-review/): How to get a recap of 2026 from Apple Watch workouts when Apple offers none: the steps, what the Recap shows, what the Health and Fitness apps can do, and why something may be missing. Free for the current year and, in January, for the year that just ended.
 - [Strava year in review without a subscription](https://cafournier.com/fitnessstats/strava-year-in-review/): What Strava shows free accounts, which activities it sends to Apple Health and with what data, how to get a 2026 recap from them, and how to avoid counting a workout twice.
 - [Garmin year in review without Connect+](https://cafournier.com/fitnessstats/garmin-year-in-review/): Where Garmin Connect adds up the year, what it shares with Apple Health (two weeks of past data at most, no GPS route), and when that is enough for a full recap.
+- [Apple Watch year in review apps compared](https://cafournier.com/fitnessstats/apple-watch-recap-apps/): FitnessStats, Fitness Wrapped, Gentler Streak and Health Stats: when the 2026 recap is ready, what is free, subscriptions and one-time prices, routes, 3D and video. FitnessStats is the only one of the four without a subscription ($3.99 once). Written by its maker, with the sources and the date they were read.
 - [FitnessStats privacy policy](https://cafournier.com/fitnessstats/privacypolicy): Health data stays on the iPhone; what RevenueCat and the feature request board receive.
 
 ## FitnessStats en français
@@ -51,6 +52,7 @@
 - [Récap 2026 avec l'Apple Watch](https://cafournier.com/fitnessstats/fr/bilan-annuel-apple-watch/): Obtenir le bilan de son année à partir des séances de l'Apple Watch.
 - [Bilan annuel Strava sans abonnement](https://cafournier.com/fitnessstats/fr/bilan-annuel-strava/): Ce que montre un compte gratuit, et ce qu'Apple Santé peut ajouter.
 - [Bilan annuel Garmin sans Connect+](https://cafournier.com/fitnessstats/fr/bilan-annuel-garmin/): Les totaux de l'année dans Garmin Connect, et ce qui arrive dans Apple Santé.
+- [Comparatif des apps de bilan](https://cafournier.com/fitnessstats/fr/comparatif-apps-bilan-apple-watch/): FitnessStats, Fitness Wrapped, Gentler Streak et Health Stats, avec dates, gratuité et prix en France.
 
 ## FitnessStats auf Deutsch
 
@@ -58,6 +60,7 @@
 - [Apple-Watch-Rückblick 2026](https://cafournier.com/fitnessstats/de/apple-watch-jahresrueckblick/): So entsteht der Jahresrückblick aus den Trainings der Apple Watch.
 - [Strava-Jahresrückblick ohne Abo](https://cafournier.com/fitnessstats/de/strava-jahresrueckblick/): Was ein kostenloses Konto zeigt und was Apple Health ergänzt.
 - [Garmin-Jahresrückblick ohne Connect+](https://cafournier.com/fitnessstats/de/garmin-jahresrueckblick/): Die Jahressummen in Garmin Connect und was in Apple Health ankommt.
+- [Rückblick-Apps im Vergleich](https://cafournier.com/fitnessstats/de/apple-watch-rueckblick-apps/): FitnessStats, Fitness Wrapped, Gentler Streak und Health Stats, mit Terminen, Preisen in Deutschland und dem, was kostenlos ist.
 
 ## Apps
 

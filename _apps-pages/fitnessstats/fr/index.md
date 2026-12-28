@@ -89,6 +89,10 @@ faq:
 - question: Est-ce que ça marche avec Garmin, Strava ou d’autres apps ?
   answer: Oui, à condition que l’app enregistre ses entraînements dans Apple Santé. FitnessStats
     lit Apple Santé, pas ces services directement.
+- question: Quel est son nom sur l’App Store ?
+  answer: >-
+    Son nom complet y est « Fitness Stats: Récap Sport », par Charles-Adrien Fournier.
+    D’autres apps portent un nom proche, alors vérifiez le développeur.
 - question: FitnessStats est-elle gratuite ?
   answer: Le téléchargement est gratuit, avec ce mois-ci, le mois dernier et le récap de
     l’année en cours. FitnessStats Premium est un achat unique, pas un abonnement. Il ajoute

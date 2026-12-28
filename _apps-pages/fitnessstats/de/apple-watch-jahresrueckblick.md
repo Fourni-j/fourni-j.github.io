@@ -132,6 +132,8 @@ Teilweise. Health und Fitness haben alles, aber in Einzelteilen.
 
 Was fehlt, ist die Summe: wie viele Trainings, wie viele Stunden, wie weit insgesamt, dein bester Monat. Von Hand heißt das, mit dem Taschenrechner durch das ganze Jahr zu scrollen.
 
+FitnessStats ist nicht die einzige App, die das für dich zusammenzählt. Hier steht, [was sie von Fitness Wrapped, Gentler Streak und Health Stats unterscheidet](/fitnessstats/de/apple-watch-rueckblick-apps/).
+
 ## Wenn etwas fehlt
 
 FitnessStats zählt, was in Apple Health steht. Schau also dort nach.
