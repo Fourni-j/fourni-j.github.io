@@ -11,7 +11,7 @@ hreflang:
   fr: /fridgebuddy/fr/comparatif/
   de: /fridgebuddy/de/vergleich/
 eyebrow: "Vorrats-App-Vergleich · Aktualisiert im Dezember 2026"
-intro: "Ich entwickle FridgeBuddy, eine der vier Apps in diesem Vergleich. Hier lesen Sie, was sie am besten kann und welche App ich mir für andere Küchen ansehen würde."
+intro: "Ich entwickle FridgeBuddy, eine der vier Apps in diesem Vergleich. Hier lesen Sie, wann ich sie Ihnen empfehle und wie sie im Vergleich zu den drei anderen abschneidet."
 schema_type: web_page
 ios_app_id: 1500190823
 app_name: FridgeBuddy
@@ -45,12 +45,14 @@ faq:
     answer: "Alle vier sind kostenlos im Download. Jede, auch FridgeBuddy, bietet kostenpflichtige Erweiterungen. Aktuelle Preise für Ihr Land stehen im App Store."
 ---
 
-## Die kurze Antwort
+## FridgeBuddy passt zu Ihnen, wenn
 
-- **Ihr Haushalt nutzt iPhone und iPad:** FridgeBuddy. Die App zeigt, was zuerst gegessen werden sollte, erinnert rechtzeitig und arbeitet mit Widgets, Siri und iCloud.
-- **Sie nutzen iPhone und Android gemischt:** NoWaste.
-- **Sie gehen von Rezepten aus:** KitchenPal.
-- **Sie erfassen mehr als Lebensmittel:** Your Food.
+- **Ihr Haushalt iPhone und iPad nutzt:** Die App arbeitet mit Widgets, Siri und iCloud.
+- **Sie vergessen, was bald abläuft:** Die App zeigt, was zuerst gegessen werden sollte, und erinnert rechtzeitig.
+- **Sie Einkäufe schnell erfassen wollen:** Scannen Sie einen Barcode oder importieren Sie den Kassenbon.
+- **Sie sich die Küche teilen:** Eine einzige Einladung teilt alle Lagerorte und Einkaufslisten.
+
+Nutzt bei Ihnen jemand Android? Dann sehen Sie sich lieber NoWaste an.
 
 ## Die vier Apps auf einen Blick
 
@@ -78,6 +80,11 @@ faq:
 ## Warum FridgeBuddy?
 
 FridgeBuddy beantwortet eine Frage besonders gut: Was sollten wir essen, bevor es im Müll landet?
+
+<div class="fb-shots">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-de-use-first.webp" alt="Kühlschrank in FridgeBuddy, sortiert nach dem, was zuerst gegessen werden sollte: Erdbeeren morgen, Hähnchen in 2 Tagen" width="600" height="1199" loading="lazy">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-de-receipt-import.webp" alt="In FridgeBuddy importierter Kassenbon: 6 Produkte gefunden, vor dem Hinzufügen zu prüfen" width="600" height="1199" loading="lazy">
+</div>
 
 - **Lebensmittel sind schnell erfasst.** Scannen Sie einen Barcode, lesen Sie das aufgedruckte Datum mit der Kamera oder importieren Sie einen ganzen Kassenbon aus einem Foto oder PDF. Unter iOS 27 mit Apple Intelligence fotografieren Sie ein Regal und fügen mehrere Artikel auf einmal hinzu.
 - **Auch Frisches bekommt ein Datum.** Wählen Sie Obst und Gemüse aus einer Liste und erhalten Sie ein vorgeschlagenes Datum auf Basis der USDA-FoodKeeper-Lagerzeiten.

@@ -11,7 +11,7 @@ hreflang:
   fr: /fridgebuddy/fr/comparatif/
   de: /fridgebuddy/de/vergleich/
 eyebrow: "Comparatif d'apps · Mis à jour en décembre 2026"
-intro: "Je développe FridgeBuddy, l'une des quatre apps ci-dessous. Voici ce qu'elle fait de mieux, et l'app que je regarderais pour d'autres cuisines."
+intro: "Je développe FridgeBuddy, l'une des quatre apps ci-dessous. Voici dans quels cas je vous la conseille, et comment elle se compare aux trois autres."
 schema_type: web_page
 ios_app_id: 1500190823
 app_name: FridgeBuddy
@@ -45,12 +45,14 @@ faq:
     answer: "Toutes les quatre sont gratuites au téléchargement. Chacune, FridgeBuddy comprise, propose des options payantes. L'App Store affiche les prix en vigueur dans votre pays."
 ---
 
-## La réponse courte
+## FridgeBuddy est faite pour vous si
 
-- **Votre foyer est sur iPhone et iPad :** FridgeBuddy. Elle montre quoi manger en premier, vous prévient à temps, et fonctionne avec les widgets, Siri et iCloud.
-- **Vous mélangez iPhone et Android :** NoWaste.
-- **Vous partez des recettes :** KitchenPal.
-- **Vous suivez plus que la nourriture :** Your Food.
+- **Votre foyer est sur iPhone et iPad :** elle fonctionne avec les widgets, Siri et iCloud.
+- **Vous oubliez ce qui périme :** elle montre quoi manger en premier et vous prévient à temps.
+- **Vous voulez ajouter vos courses vite :** scannez un code-barres ou importez le ticket de caisse.
+- **Vous partagez la cuisine :** une seule invitation partage tous les lieux de stockage et les listes de courses.
+
+Quelqu'un est sur Android chez vous ? Regardez plutôt NoWaste.
 
 ## Les quatre apps en un coup d'œil
 
@@ -78,6 +80,11 @@ faq:
 ## Pourquoi choisir FridgeBuddy
 
 FridgeBuddy répond bien à une question : que faut-il manger avant de devoir le jeter ?
+
+<div class="fb-shots">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-fr-use-first.webp" alt="Le frigo dans FridgeBuddy, trié par ce qu'il faut manger en premier : fraises demain, poulet dans 2 jours" width="600" height="1199" loading="lazy">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-fr-receipt-import.webp" alt="Ticket de caisse importé dans FridgeBuddy : 6 produits trouvés, à vérifier avant de les ajouter" width="600" height="1199" loading="lazy">
+</div>
 
 - **L'ajout est rapide.** Scannez un code-barres, lisez la date imprimée avec l'appareil photo, ou importez tout un ticket de caisse depuis une photo ou un PDF. Sous iOS 27 avec Apple Intelligence, photographiez une étagère pour ajouter plusieurs produits d'un coup.
 - **Les produits frais ont aussi une date.** Choisissez des fruits et légumes dans une liste et recevez une date suggérée, basée sur les durées de conservation USDA FoodKeeper.

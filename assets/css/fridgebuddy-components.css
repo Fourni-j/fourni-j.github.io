@@ -85,7 +85,7 @@
     margin: 0;
 }
 
-/* --- Two screenshots side by side (shared pantry page) --- */
+/* --- Two screenshots side by side (shared pantry and comparison pages) --- */
 .fb-shots {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 260px));
