@@ -50,9 +50,9 @@ Pas besoin de partager vos listes une par une. Un foyer FridgeBuddy comprend :
 - **Les dates de péremption**, avec des listes qui montrent ce qui périme bientôt et ce qui est déjà ouvert
 - **Toutes les listes de courses**, pour que la personne au magasin voie la dernière version
 
-<div class="fb-shots">
-  <img src="/assets/app-pages/screenshots/fridgebuddy-fr-inventory.webp" alt="Inventaire FridgeBuddy d'un frigo partagé, avec les jours restants pour chaque produit" width="598" height="1300" loading="lazy">
-  <img src="/assets/app-pages/screenshots/fridgebuddy-fr-shopping.webp" alt="Liste de courses FridgeBuddy partagée par le foyer" width="598" height="1300" loading="lazy">
+<div class="fb-guide-shots">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-fr-use-first.webp" alt="Inventaire FridgeBuddy d'un frigo partagé, avec les jours restants pour chaque produit" width="640" height="1319" loading="lazy">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-fr-shopping-list.webp" alt="Liste de courses FridgeBuddy partagée par le foyer, avec 3 articles cochés, prêts à passer dans l'inventaire" width="640" height="1319" loading="lazy">
 </div>
 
 ## Comment partager votre inventaire
