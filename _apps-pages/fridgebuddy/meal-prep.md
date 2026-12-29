@@ -17,9 +17,9 @@ ios_app_id: 1500190823
 app_name: FridgeBuddy
 app_icon: /assets/app-pages/fridgebuddy-icon.png
 social_image: /assets/app-pages/fridgebuddy-icon.png
-date_published: 2027-01-06
-date_modified: 2027-01-06
-date_modified_display: "January 6, 2027"
+date_published: 2026-12-29
+date_modified: 2026-12-29
+date_modified_display: "December 29, 2026"
 related_links:
   - title: "Leftovers"
     description: "Fridge and freezer storage times."
@@ -57,8 +57,8 @@ The plan depends on one small habit, and it is easy to forget: on Wednesday even
 You no longer open the freezer to guess what is left: every box is in one list, with its day. Share your household, and the people you live with see the same list.
 
 <div class="fb-guide-shots">
-<img src="/assets/app-pages/screenshots/fridgebuddy-en-meal-prep-list.webp" alt="Five meal prep boxes in FridgeBuddy, in the fridge and freezer, sorted by the day to eat them" width="800" height="1075" loading="lazy">
-<img src="/assets/app-pages/screenshots/fridgebuddy-en-meal-prep-reminder.webp" alt="FridgeBuddy reminder on the iPhone lock screen: Chili expires soon" width="800" height="1075" loading="lazy">
+<img src="/assets/app-pages/screenshots/fridgebuddy-en-meal-prep-list.webp" alt="Five meal prep boxes in FridgeBuddy, in the fridge and freezer, sorted by the day to eat them" width="640" height="1319" loading="lazy">
+<img src="/assets/app-pages/screenshots/fridgebuddy-en-meal-prep-reminder.webp" alt="FridgeBuddy reminder on the iPhone lock screen: Chili expires soon" width="640" height="1319" loading="lazy">
 </div>
 
 {% assign card_t = site.data.fridgebuddy_i18n.en %}

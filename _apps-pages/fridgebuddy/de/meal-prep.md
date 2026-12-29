@@ -17,9 +17,9 @@ ios_app_id: 1500190823
 app_name: FridgeBuddy
 app_icon: /assets/app-pages/fridgebuddy-icon.png
 social_image: /assets/app-pages/fridgebuddy-icon.png
-date_published: 2027-01-06
-date_modified: 2027-01-06
-date_modified_display: "6. Januar 2027"
+date_published: 2026-12-29
+date_modified: 2026-12-29
+date_modified_display: "29. Dezember 2026"
 related_links:
   - title: "Essensreste"
     description: "Lagerzeiten im Kühlschrank und Gefrierschrank."
@@ -57,8 +57,8 @@ Der Plan hängt an einem Handgriff, den man leicht vergisst: Am Mittwochabend mu
 So müssen Sie nicht mehr im Gefrierfach raten, was noch da ist: Alle Boxen stehen in einer Liste, jede mit ihrem Tag. Teilen Sie Ihren Haushalt, dann sehen Ihre Mitbewohner dieselbe Liste.
 
 <div class="fb-guide-shots">
-<img src="/assets/app-pages/screenshots/fridgebuddy-de-meal-prep-list.webp" alt="Fünf vorgekochte Gerichte in FridgeBuddy, im Kühlschrank und Gefrierschrank, nach Tag sortiert" width="800" height="1075" loading="lazy">
-<img src="/assets/app-pages/screenshots/fridgebuddy-de-meal-prep-reminder.webp" alt="FridgeBuddy-Erinnerung auf dem Sperrbildschirm des iPhone: Chili läuft bald ab" width="800" height="1075" loading="lazy">
+<img src="/assets/app-pages/screenshots/fridgebuddy-de-meal-prep-list.webp" alt="Fünf vorgekochte Gerichte in FridgeBuddy, im Kühlschrank und Gefrierschrank, nach Tag sortiert" width="640" height="1319" loading="lazy">
+<img src="/assets/app-pages/screenshots/fridgebuddy-de-meal-prep-reminder.webp" alt="FridgeBuddy-Erinnerung auf dem Sperrbildschirm des iPhone: Chili läuft bald ab" width="640" height="1319" loading="lazy">
 </div>
 
 {% assign card_t = site.data.fridgebuddy_i18n.de %}
@@ -76,7 +76,7 @@ FridgeBuddy folgt dem Datum, das Sie eingeben. Ob das Essen noch gut ist, sagt d
 - **Vereinigtes Königreich (Food Standards Agency):** 48 Stunden für Essensreste.
 - **USA (USDA):** 3 bis 4 Tage.
 
-Unsere anderen Leitfäden nennen die Zeiten des USDA. Für eine ganze Woche Vorrat folgt dieser Plan dem BfR.
+Die anderen Leitfäden auf dieser Website nennen die Zeiten des USDA. Für eine ganze Woche Vorrat folgt dieser Plan dem BfR.
 
 ## Im Gefrierfach
 

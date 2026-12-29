@@ -17,9 +17,9 @@ ios_app_id: 1500190823
 app_name: FridgeBuddy
 app_icon: /assets/app-pages/fridgebuddy-icon.png
 social_image: /assets/app-pages/fridgebuddy-icon.png
-date_published: 2027-01-06
-date_modified: 2027-01-06
-date_modified_display: "6 janvier 2027"
+date_published: 2026-12-29
+date_modified: 2026-12-29
+date_modified_display: "29 décembre 2026"
 related_links:
   - title: "Restes de repas"
     description: "Durées de conservation au frigo et au congélateur."
@@ -50,7 +50,7 @@ Les soupes, ragoûts et gratins peuvent aussi passer du congélateur à la casse
 
 Tout le plan tient à un geste facile à oublier : mardi soir, la boîte de mercredi doit quitter le congélateur. Je développe [FridgeBuddy](/fridgebuddy/fr/suivi-date-peremption/), une app pour iPhone et iPad qui peut vous le rappeler. À régler pendant que les plats refroidissent :
 
-1. **Ajoutez chaque boîte le dimanche**, au frigo ou au congélateur. Saisissez la première, puis utilisez « Dupliquer » pour les autres.
+1. **Ajoutez chaque boîte le dimanche**, au frigo ou au congélateur. Saisissez la première, puis utilisez « Dupliquer » pour les autres.
 2. **Comme date, entrez le jour où vous comptez la manger.** Mercredi pour la première boîte congelée.
 3. **Dans Réglages > Notifications, choisissez une alerte 1 jour avant, à 18 h.** Mardi à 18 h, votre iPhone vous signale la boîte de mercredi. C'est le moment de la sortir.
 4. **Déplacez aussi la boîte du congélateur au frigo dans l'app.** Elle garde sa date, et la liste de votre frigo montre toujours quoi manger en premier.
@@ -58,8 +58,8 @@ Tout le plan tient à un geste facile à oublier : mardi soir, la boîte de merc
 Plus besoin d'ouvrir le congélateur pour deviner ce qu'il reste : toutes les boîtes sont dans une seule liste, avec leur jour. Partagez votre foyer, et les personnes qui vivent avec vous voient la même.
 
 <div class="fb-guide-shots">
-<img src="/assets/app-pages/screenshots/fridgebuddy-fr-meal-prep-list.webp" alt="Cinq plats préparés dans FridgeBuddy, au frigo et au congélateur, triés par jour où les manger" width="800" height="1075" loading="lazy">
-<img src="/assets/app-pages/screenshots/fridgebuddy-fr-meal-prep-reminder.webp" alt="Rappel FridgeBuddy sur l'écran verrouillé de l'iPhone : Lasagnes va bientôt expirer" width="800" height="1075" loading="lazy">
+<img src="/assets/app-pages/screenshots/fridgebuddy-fr-meal-prep-list.webp" alt="Cinq plats préparés dans FridgeBuddy, au frigo et au congélateur, triés par jour où les manger" width="640" height="1319" loading="lazy">
+<img src="/assets/app-pages/screenshots/fridgebuddy-fr-meal-prep-reminder.webp" alt="Rappel FridgeBuddy sur l'écran verrouillé de l'iPhone : Lasagnes va bientôt expirer" width="640" height="1319" loading="lazy">
 </div>
 
 {% assign card_t = site.data.fridgebuddy_i18n.fr %}
@@ -78,7 +78,7 @@ FridgeBuddy suit la date que vous entrez. Elle ne dit pas si l'aliment est encor
 - **Royaume-Uni (Food Standards Agency) :** 48 heures pour les restes, ou congélation.
 - **États-Unis (USDA) :** 3 à 4 jours.
 
-Nos autres guides citent les durées de l'USDA, les plus longues de cette liste. Pour une semaine entière de repas, ce plan prend la marge la plus prudente.
+Les autres guides de ce site citent les durées de l'USDA, les plus longues de cette liste. Pour une semaine entière de repas, ce plan prend la marge la plus prudente.
 
 ## Au congélateur
 
