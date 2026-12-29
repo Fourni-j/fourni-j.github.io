@@ -48,9 +48,9 @@ You don't have to share lists one by one. A FridgeBuddy household includes:
 - **Expiration dates**, with lists that show what expires soon and what is already open
 - **Every shopping list**, so whoever is at the store sees the latest version
 
-<div class="fb-shots">
-  <img src="/assets/app-pages/screenshots/fridgebuddy-en-inventory.webp" alt="FridgeBuddy inventory of a shared fridge, with the days left for each item" width="598" height="1300" loading="lazy">
-  <img src="/assets/app-pages/screenshots/fridgebuddy-en-shopping.webp" alt="FridgeBuddy shopping list shared by the household" width="598" height="1300" loading="lazy">
+<div class="fb-guide-shots">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-en-use-first.webp" alt="FridgeBuddy inventory of a shared fridge, with the days left for each item" width="640" height="1319" loading="lazy">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-en-shopping-list.webp" alt="FridgeBuddy shopping list shared by the household, with 3 items checked and ready to add to the inventory" width="640" height="1319" loading="lazy">
 </div>
 
 ## How to share your inventory

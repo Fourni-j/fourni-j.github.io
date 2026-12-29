@@ -50,9 +50,9 @@ Sie müssen Listen nicht einzeln freigeben. Zu einem FridgeBuddy-Haushalt gehör
 - **Mindesthaltbarkeitsdaten**, mit Listen für alles, was bald abläuft oder schon geöffnet ist
 - **Alle Einkaufslisten**, damit im Laden immer der aktuelle Stand zu sehen ist
 
-<div class="fb-shots">
-  <img src="/assets/app-pages/screenshots/fridgebuddy-de-inventory.webp" alt="FridgeBuddy-Bestand eines geteilten Kühlschranks mit den verbleibenden Tagen je Artikel" width="598" height="1300" loading="lazy">
-  <img src="/assets/app-pages/screenshots/fridgebuddy-de-shopping.webp" alt="Vom Haushalt geteilte FridgeBuddy-Einkaufsliste" width="598" height="1300" loading="lazy">
+<div class="fb-guide-shots">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-de-use-first.webp" alt="FridgeBuddy-Bestand eines geteilten Kühlschranks mit den verbleibenden Tagen je Artikel" width="640" height="1319" loading="lazy">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-de-shopping-list.webp" alt="Vom Haushalt geteilte FridgeBuddy-Einkaufsliste mit 3 abgehakten Artikeln, bereit für das Inventar" width="640" height="1319" loading="lazy">
 </div>
 
 ## So teilen Sie Ihren Bestand
