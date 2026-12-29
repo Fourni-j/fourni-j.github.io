@@ -85,6 +85,23 @@
     margin: 0;
 }
 
+/* --- Two screenshots side by side (shared pantry and comparison pages) --- */
+.fb-shots {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 260px));
+    justify-content: center;
+    gap: 16px;
+    margin: 32px 0;
+}
+
+.modern-content .fb-shots img {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border: 1px solid var(--modern-border);
+    border-radius: 16px;
+}
+
 /* --- Choice cards (alternatives page) --- */
 .fb-choice-grid {
     display: grid;

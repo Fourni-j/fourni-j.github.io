@@ -2,24 +2,24 @@
 layout: fridgebuddy-page
 permalink: /fridgebuddy/de/geteilter-vorrat/
 lang: de
-title: "Ein gemeinsamer Kühlschrank- und Vorratsbestand für den ganzen Haushalt"
+title: "Kühlschrank und Vorrat mit dem ganzen Haushalt teilen"
 page_title: "Geteilter Vorrat für Familie & WG | FridgeBuddy"
-meta_description: "Teilen Sie Vorratsschrank, Kühlschrank, Gefrierschrank und Einkaufslisten mit Familie oder Mitbewohnern – über einen gemeinsamen FridgeBuddy-Haushalt auf iPhone und iPad."
+meta_description: "Ein gemeinsamer Bestand für Kühlschrank, Gefrierschrank und Vorrat, dazu geteilte Einkaufslisten. Eine Einladung genügt, synchronisiert über iCloud."
 canonical_path: /fridgebuddy/de/geteilter-vorrat/
 hreflang:
   en: /fridgebuddy/shared-pantry-app/
   fr: /fridgebuddy/fr/inventaire-partage/
   de: /fridgebuddy/de/geteilter-vorrat/
 eyebrow: "Lebensmittelvorrat für den Haushalt"
-intro: "Wenn mehrere Personen dieselben Lebensmittel kaufen und verbrauchen, wird eine private Liste schnell falsch. FridgeBuddy gibt dem Haushalt eine gemeinsame Sicht auf Lagerorte und Einkäufe."
+intro: "FridgeBuddy führt einen gemeinsamen Bestand und dieselben Einkaufslisten für alle zu Hause. Eine Einladung genügt, und iCloud hält jedes iPhone und iPad aktuell."
 schema_type: web_page
 ios_app_id: 1500190823
 app_name: FridgeBuddy
 app_icon: /assets/app-pages/fridgebuddy-icon.png
 social_image: /assets/app-pages/fridgebuddy-icon.png
 date_published: 2026-08-30
-date_modified: 2026-08-30
-date_modified_display: "30. August 2026"
+date_modified: 2026-12-28
+date_modified_display: "28. Dezember 2026"
 related_links:
   - title: "MHD-Tracker"
     description: "Erinnerungen, die ankommen, solange noch Zeit zum Handeln bleibt."
@@ -30,71 +30,57 @@ related_links:
   - title: "App-Vergleich"
     description: "FridgeBuddy im Vergleich mit anderen Vorrats-Apps."
     url: /fridgebuddy/de/vergleich/
+ct: page-shared
 faq:
   - question: "Wie teile ich meinen Vorrat mit Familie oder Mitbewohnern?"
-    answer: "Senden Sie eine Haushalts-Einladung aus FridgeBuddy. Nach der Annahme bleiben geteilte Lagerorte und Einkaufslisten für alle über iCloud synchron."
-  - question: "Müssen die Haushaltsmitglieder für die App bezahlen?"
-    answer: "FridgeBuddy ist für alle kostenlos im Download. Optionale In-App-Käufe lassen sich zudem über die Apple-Familienfreigabe mit Ihrer Familiengruppe teilen."
+    answer: "Öffnen Sie in FridgeBuddy die Einstellungen, dann Haushalt, und tippen Sie auf Personen einladen. Nach der Annahme bleiben Lagerorte und Einkaufslisten für alle über iCloud synchron."
+  - question: "Kann ich mit jemandem teilen, der nicht zu meiner Apple-Familiengruppe gehört?"
+    answer: "Ja. Die Einladung funktioniert mit Partner oder Partnerin, Mitbewohnern und allen anderen, die iCloud nutzen. Sie ist unabhängig von der Apple-Familienfreigabe."
+  - question: "Kann ich jemanden aus dem Haushalt entfernen?"
+    answer: "Ja. Wer den Haushalt teilt, kann auf der Seite Haushalt einzelne Mitglieder entfernen oder die Freigabe für alle beenden."
+  - question: "Was braucht jede Person?"
+    answer: "Ein iPhone oder iPad mit iOS 26 oder iPadOS 26 oder neuer und iCloud. FridgeBuddy ist kostenlos im Download, mit optionalen In-App-Käufen."
 ---
 
-## Das Problem ist nicht die Liste – sondern dass alle dieselbe haben
+## Eine Einladung teilt die ganze Küche
 
-Eine Person räumt den Einkauf ein. Eine andere verbraucht die letzte Packung. Eine dritte kauft ein Duplikat, weil keine der Änderungen sie erreicht hat. Ein geteilter Küchenvorrat funktioniert nur, wenn Bestands- und Einkaufsänderungen gemeinsam ankommen.
+Sie müssen Listen nicht einzeln freigeben. Zu einem FridgeBuddy-Haushalt gehören:
 
-Das Haushaltsmodell von FridgeBuddy ist genau für diese Routine gebaut: Eine einzige Einladung gibt Familienmitgliedern oder Mitbewohnern Zugriff auf die Lagerorte und Einkaufslisten des Haushalts – ohne jede Liste einzeln teilen zu müssen.
+- **Alle Lagerorte**: Kühlschrank, Gefrierschrank, Vorratsschrank und eigene Orte wie die Gefriertruhe in der Garage oder der Snack-Schrank
+- **Mindesthaltbarkeitsdaten**, mit Listen für alles, was bald abläuft oder schon geöffnet ist
+- **Alle Einkaufslisten**, damit im Laden immer der aktuelle Stand zu sehen ist
 
-## Was ein FridgeBuddy-Haushalt teilt
+<div class="fb-shots">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-de-inventory.webp" alt="FridgeBuddy-Bestand eines geteilten Kühlschranks mit den verbleibenden Tagen je Artikel" width="598" height="1300" loading="lazy">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-de-shopping.webp" alt="Vom Haushalt geteilte FridgeBuddy-Einkaufsliste" width="598" height="1300" loading="lazy">
+</div>
 
-Haushaltsmitglieder bleiben auf demselben Stand bei:
+## So teilen Sie Ihren Bestand
 
-- Lebensmitteln in Kühlschrank, Gefrierschrank, Vorratsschrank oder eigenen Lagerorten
-- Mindesthaltbarkeitsdaten und smarten Listen
-- geteilten Einkaufslisten
-- neuen Artikeln und Bestandsänderungen
-- den Produkten, die als Nächstes Aufmerksamkeit brauchen
+1. Öffnen Sie **Einstellungen**, dann **Haushalt**, und tippen Sie auf **Personen einladen**.
+2. Senden Sie die Einladung in Nachrichten oder teilen Sie den Link auf einem anderen Weg.
+3. Die andere Person öffnet sie auf ihrem iPhone oder iPad und tritt bei.
 
-Die Synchronisierung läuft über iCloud – passend zu den Apple-Geräten, die Ihr Haushalt ohnehin nutzt.
+Was eine Person hinzufügt, isst oder kauft, sehen danach alle.
 
-## Ein Haushalts-Workflow, der funktioniert
+## Im Laden
 
-### 1. Lagerorte gemeinsam festlegen
+Durchsuchen Sie Ihren Bestand direkt am Regal und sehen Sie, ob noch Butter zu Hause ist. Haken Sie Artikel auf der geteilten Liste ab und übernehmen Sie sie danach in einem Schritt in den Bestand.
 
-Benennen Sie Orte so, wie alle sie kennen: „Küchen-Kühlschrank“, „Gefriertruhe Garage“ oder „Snack-Schrank“ ist nützlicher als ein System, das nur eine Person versteht.
+Das Einkaufslisten-Widget zeigt die Liste auf dem Home-Bildschirm. Dort haken Sie Artikel ab, ohne die App zu öffnen.
 
-### 2. Mit den gemeinsamen Ärgernissen starten
+## Zu Hause
 
-Erfassen Sie die Artikel, die oft doppelt gekauft, vergessen oder teuer sind. Der Haushalt sieht den Nutzen schneller – und die Gewohnheit hält leichter.
+Alle sehen, was zuerst gegessen werden sollte: Das Abendessen kann mit dem Hähnchen beginnen, das morgen abläuft. Markieren Sie Lebensmittel als verbraucht oder notieren Sie, wie viel in einer offenen Packung übrig ist, und die nächste Person weiß Bescheid.
 
-### 3. Artikel austragen, wenn sie verbraucht sind
+Erinnerungen kommen vor dem Ablaufdatum, mit dem Vorlauf und zu der Uhrzeit, die Sie für jeden Lagerort wählen.
 
-Markieren Sie Lebensmittel beim Verbrauch als verbraucht oder weggeworfen. Ein kleinerer, aktueller Bestand ist verlässlicher als ein großer veralteter.
+## Gemacht für iPhone und iPad
 
-### 4. Nachkaufen direkt am Vorrat halten
+- **iCloud-Synchronisierung**, ganz ohne FridgeBuddy-Konto
+- **Widgets** für Home-Bildschirm und Sperrbildschirm
+- **Siri**: Fragen Sie, was bald abläuft, oder setzen Sie Milch auf die Liste, wenn Sie keine Hand frei haben
+- **Schnell gefüllt**: Barcode scannen, Kassenbon importieren oder Obst und Gemüse mit vorgeschlagenem Datum auswählen
+- **Keine Werbung**
 
-Setzen Sie einen Artikel auf die geteilte Einkaufsliste, sobald er zur Neige geht. Die anderen sehen die Änderung, bevor sie einkaufen.
-
-## Weniger Doppelkäufe, weniger vergessene Ecken
-
-Ein geteilter Vorrat hilft in zwei Momenten: bei der Entscheidung, was gegessen wird, und bei der Entscheidung, was gekauft wird. FridgeBuddy unterstützt beides, weil Lagerorte, Daten und Einkäufe verbunden sind.
-
-Vor dem Einkauf durchsuchen Sie den Haushaltsbestand. Unter der Woche prüfen Sie die „Läuft bald ab“-Ansicht, statt sich auf die Erinnerung der Person zu verlassen, die zuletzt die Gefriertruhe geöffnet hat. Wird etwas verbraucht, aktualisieren Sie denselben geteilten Eintrag, den alle sehen.
-
-Das beseitigt nicht jedes Duplikat und jeden vergessenen Artikel – aber es ersetzt verstreute Erinnerungen und getrennte Notizen durch einen verlässlichen gemeinsamen Ort.
-
-## Für wen sich der geteilte Vorrat am besten eignet
-
-FridgeBuddy passt besonders gut, wenn:
-
-- die Haushaltsmitglieder iPhone oder iPad nutzen
-- Sie Vorrat und Einkaufslisten zusammen haben möchten
-- MHD-Erinnerungen im Zentrum der Routine stehen
-- Sie die iCloud-Synchronisierung bevorzugen
-- Sie Widgets, Siri, Kurzbefehle und Spotlight nutzen möchten
-
-Braucht Ihr Haushalt Android- oder Browser-Zugriff, vergleichen Sie die plattformübergreifenden Optionen im [App-Vergleich](/fridgebuddy/de/vergleich/).
-
-## Datenschutz und Konten
-
-FridgeBuddy nutzt Apples iCloud-Freigabe für die Haushaltsdaten. Jede Person tritt von ihrem Apple-Gerät aus bei; es gibt kein separates FridgeBuddy-Webkonto zu pflegen.
-
-Die vollständige, aktuelle Richtlinie finden Sie in der [FridgeBuddy-Datenschutzerklärung](/fridgebuddy/de/datenschutz/).
+Mehr dazu in der [FridgeBuddy-Datenschutzerklärung](/fridgebuddy/de/datenschutz/).
