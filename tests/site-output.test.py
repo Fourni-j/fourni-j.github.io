@@ -133,7 +133,8 @@ class SiteOutputTests(unittest.TestCase):
     def test_storage_guides_answer_first_and_tag_store_links(self):
         hubs = [ROOT / "fridgebuddy/food-storage", ROOT / "fridgebuddy/fr/conservation-aliments", ROOT / "fridgebuddy/de/haltbarkeit"]
         seasonal = {"christmas-dinner", "repas-de-noel", "weihnachtsessen"}
-        guides = [path for hub in hubs for path in hub.glob("*/index.html") if path.parent.name not in seasonal]
+        articles = {"meal-prep", "batch-cooking"}
+        guides = [path for hub in hubs for path in hub.glob("*/index.html") if path.parent.name not in seasonal | articles]
         self.assertEqual(len(guides), 93)
         for path in guides:
             with self.subTest(page=path.relative_to(ROOT)):
@@ -160,6 +161,21 @@ class SiteOutputTests(unittest.TestCase):
                 linked = set(re.findall(rf'href="/{hub}/([^"/]+)/"', html)) - {slug}
                 self.assertEqual(len(linked), 13)
                 self.assertIn(url, (ROOT / hub / "index.html").read_text(encoding="utf-8"))
+
+    def test_meal_prep_article_is_linked_and_tags_store_links(self):
+        pages = {
+            "fridgebuddy/food-storage": "meal-prep",
+            "fridgebuddy/fr/conservation-aliments": "batch-cooking",
+            "fridgebuddy/de/haltbarkeit": "meal-prep",
+        }
+        for hub, slug in pages.items():
+            with self.subTest(hub=hub):
+                html = (ROOT / hub / slug / "index.html").read_text(encoding="utf-8")
+                self.assertEqual(html.count('class="fb-guide-shots"'), 1)
+                self.assertNotIn("ct=cafournier", html)
+                for placement in ("guide-banner", "guide-header", "guide-card", "guide-bottom"):
+                    self.assertEqual(html.count(f"ct={placement}"), 1, placement)
+                self.assertIn(f"/{hub}/{slug}/", (ROOT / hub / "index.html").read_text(encoding="utf-8"))
 
     def test_fridgebuddy_translations_are_reciprocal(self):
         pages = [page for page in self.pages if page.path.is_relative_to(ROOT / "fridgebuddy")]

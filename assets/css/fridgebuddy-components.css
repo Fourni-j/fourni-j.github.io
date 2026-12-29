@@ -675,6 +675,21 @@
     color: var(--modern-text-tertiary);
 }
 
+.fb-guide-shots {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 32px 0;
+}
+
+.modern-content .fb-guide-shots img {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border: 1px solid var(--modern-border);
+    border-radius: 16px;
+}
+
 .fb-app-card {
     display: flex;
     flex-direction: column;

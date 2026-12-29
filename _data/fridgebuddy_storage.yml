@@ -28,6 +28,21 @@ hubs:
   fr: /fridgebuddy/fr/conservation-aliments/
   de: /fridgebuddy/de/haltbarkeit/
 
+# Hand-written guides (in _apps-pages/fridgebuddy) linked from the hub of each language.
+articles:
+  - en:
+      title: "How long does meal prep last in the fridge?"
+      description: "What to refrigerate and what to freeze when you cook on Sunday."
+      url: /fridgebuddy/food-storage/meal-prep/
+    fr:
+      title: "Batch cooking : combien de temps au frigo ?"
+      description: "Ce qui va au frigo et ce qu'il faut congeler quand on cuisine le dimanche."
+      url: /fridgebuddy/fr/conservation-aliments/batch-cooking/
+    de:
+      title: "Meal Prep: Wie lange im Kühlschrank haltbar?"
+      description: "Was in den Kühlschrank kommt und was ins Gefrierfach, wenn Sie am Sonntag kochen."
+      url: /fridgebuddy/de/haltbarkeit/meal-prep/
+
 categories: [poultry, meat, deli, seafood, eggs, cooked, sweets]
 
 # English guides whose search title and description promise the date checker,
