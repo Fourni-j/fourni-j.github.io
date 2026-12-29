@@ -85,7 +85,7 @@
     margin: 0;
 }
 
-/* --- Two screenshots side by side (shared pantry and comparison pages) --- */
+/* --- Two screenshots side by side (shared pantry pages) --- */
 .fb-shots {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 260px));
@@ -675,7 +675,7 @@
     color: var(--modern-text-tertiary);
 }
 
-/* Two framed iPhones side by side: the bezel is in the image. */
+/* Two framed iPhones side by side (meal prep and comparison pages): the bezel is in the image. */
 .fb-guide-shots {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 260px));
