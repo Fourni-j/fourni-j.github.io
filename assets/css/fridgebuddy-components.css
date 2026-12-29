@@ -675,6 +675,24 @@
     color: var(--modern-text-tertiary);
 }
 
+/* Two framed iPhones side by side: the bezel is in the image. */
+.fb-guide-shots {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 260px));
+    justify-content: center;
+    gap: clamp(16px, 5vw, 40px);
+    margin: 32px 0;
+}
+
+.modern-content .fb-guide-shots img {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
 .fb-app-card {
     display: flex;
     flex-direction: column;

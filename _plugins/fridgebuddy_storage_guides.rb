@@ -73,7 +73,7 @@ module FridgeBuddy
         "meta_description" => t["hub_meta"],
         "intro" => t["hub_intro"],
         "storage_groups" => groups,
-        "related_links" => seasonal_links(lang, t) + [
+        "related_links" => seasonal_links(lang, t) + @data.fetch("articles", []).map { |article| article.fetch(lang) } + [
           { "title" => t["related_tracker"], "description" => t["related_tracker_desc"], "url" => t["tracker_url"] }
         ],
         "hreflang" => @data["hubs"].dup)
