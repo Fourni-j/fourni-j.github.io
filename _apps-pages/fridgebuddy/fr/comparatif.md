@@ -81,9 +81,9 @@ Quelqu'un est sur Android chez vous ? Regardez plutôt NoWaste.
 
 FridgeBuddy répond bien à une question : que faut-il manger avant de devoir le jeter ?
 
-<div class="fb-shots">
-  <img src="/assets/app-pages/screenshots/fridgebuddy-fr-use-first.webp" alt="Le frigo dans FridgeBuddy, trié par ce qu'il faut manger en premier : fraises demain, poulet dans 2 jours" width="600" height="1199" loading="lazy">
-  <img src="/assets/app-pages/screenshots/fridgebuddy-fr-receipt-import.webp" alt="Ticket de caisse importé dans FridgeBuddy : 6 produits trouvés, à vérifier avant de les ajouter" width="600" height="1199" loading="lazy">
+<div class="fb-guide-shots">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-fr-use-first.webp" alt="Le frigo dans FridgeBuddy, trié par ce qu'il faut manger en premier : fraises demain, poulet dans 2 jours" width="640" height="1319" loading="lazy">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-fr-receipt-import.webp" alt="Ticket de caisse importé dans FridgeBuddy : 6 produits trouvés, à vérifier avant de les ajouter" width="640" height="1319" loading="lazy">
 </div>
 
 - **L'ajout est rapide.** Scannez un code-barres, lisez la date imprimée avec l'appareil photo, ou importez tout un ticket de caisse depuis une photo ou un PDF. Sous iOS 27 avec Apple Intelligence, photographiez une étagère pour ajouter plusieurs produits d'un coup.

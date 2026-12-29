@@ -81,9 +81,9 @@ Nutzt bei Ihnen jemand Android? Dann sehen Sie sich lieber NoWaste an.
 
 FridgeBuddy beantwortet eine Frage besonders gut: Was sollten wir essen, bevor es im Müll landet?
 
-<div class="fb-shots">
-  <img src="/assets/app-pages/screenshots/fridgebuddy-de-use-first.webp" alt="Kühlschrank in FridgeBuddy, sortiert nach dem, was zuerst gegessen werden sollte: Erdbeeren morgen, Hähnchen in 2 Tagen" width="600" height="1199" loading="lazy">
-  <img src="/assets/app-pages/screenshots/fridgebuddy-de-receipt-import.webp" alt="In FridgeBuddy importierter Kassenbon: 6 Produkte gefunden, vor dem Hinzufügen zu prüfen" width="600" height="1199" loading="lazy">
+<div class="fb-guide-shots">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-de-use-first.webp" alt="Kühlschrank in FridgeBuddy, sortiert nach dem, was zuerst gegessen werden sollte: Erdbeeren morgen, Hähnchen in 2 Tagen" width="640" height="1319" loading="lazy">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-de-receipt-import.webp" alt="In FridgeBuddy importierter Kassenbon: 6 Produkte gefunden, vor dem Hinzufügen zu prüfen" width="640" height="1319" loading="lazy">
 </div>
 
 - **Lebensmittel sind schnell erfasst.** Scannen Sie einen Barcode, lesen Sie das aufgedruckte Datum mit der Kamera oder importieren Sie einen ganzen Kassenbon aus einem Foto oder PDF. Unter iOS 27 mit Apple Intelligence fotografieren Sie ein Regal und fügen mehrere Artikel auf einmal hinzu.

@@ -78,9 +78,9 @@ Does someone at home use Android? Look at NoWaste instead.
 
 FridgeBuddy answers one question well: what should we eat before it goes to waste?
 
-<div class="fb-shots">
-  <img src="/assets/app-pages/screenshots/fridgebuddy-en-use-first.webp" alt="Fridge list in FridgeBuddy, sorted by what to eat first: strawberries tomorrow, chicken in 2 days" width="600" height="1199" loading="lazy">
-  <img src="/assets/app-pages/screenshots/fridgebuddy-en-receipt-import.webp" alt="Grocery receipt imported in FridgeBuddy: 6 items found, ready to check and add" width="600" height="1199" loading="lazy">
+<div class="fb-guide-shots">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-en-use-first.webp" alt="Fridge list in FridgeBuddy, sorted by what to eat first: strawberries tomorrow, chicken in 2 days" width="640" height="1319" loading="lazy">
+  <img src="/assets/app-pages/screenshots/fridgebuddy-en-receipt-import.webp" alt="Grocery receipt imported in FridgeBuddy: 6 items found, ready to check and add" width="640" height="1319" loading="lazy">
 </div>
 
 - **Adding food is quick.** Scan a barcode, read the printed date with the camera, or import a whole grocery receipt from a photo or a PDF. On iOS 27 with Apple Intelligence, photograph a shelf to add several items at once.
