@@ -41,7 +41,6 @@ The output is `_site/`. GitHub Actions deploys it to GitHub Pages on pushes to `
 - Every app page has the same header, `_includes/app-header.html`: icon, name, links, App Store URL and campaign token are its parameters. Its styles are in `assets/css/app-header.css` and its scroll state in `assets/js/app-header.js`, for all apps at once; an app only brings its colours, by the `--modern-*` variables.
 - FitnessStats guides, its privacy policy and its terms use `_layouts/fitnessstats-page.html` and the same stylesheet. `hero_shot` is the phone beside the title, `ct` the App Store campaign of the page, and `fitnessstats-shots.html` lays out captures in the text. Their captures come from `assets/fitnessstats/<language>/` too, all from the app's 3.0. The header's pages (`nav`) and the footer's guides (`guides`) are in `_data/fitnessstats_i18n.yml`.
 - The wide FitnessStats card on the homepage is `spotlight` in `_data/home_apps.yml`.
-- What to write next for FitnessStats, and why: `fitnessstats-seo-plan.md` (not published).
 - `_data/rides.yml` and `assets/rides/` supply the Leaflet bike-rides map.
 - `teletravail/` is the standalone telework planner. Run `node tests/teletravail-core.test.js` when changing its logic.
 
