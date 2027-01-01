@@ -25,7 +25,8 @@
       "Bash(npm install:*)",
       "Bash(sass-migrator module:*)",
       "Bash(grep:*)",
-      "Bash(bundle:*)"
+      "Bash(bundle:*)",
+      "Bash(python3 tests/site-output.test.py)"
     ],
     "deny": [],
     "defaultMode": "acceptEdits"
